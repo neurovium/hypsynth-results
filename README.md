@@ -20,6 +20,10 @@ These are pilot runs of a system in active development. Each project's scientifi
 
 The HypSynth code is not public yet; it will be released once the system is finalized. This repository contains results only.
 
+## License
+
+The results are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see [`LICENSE`](LICENSE). Passages quoted from published papers remain under their publishers' terms.
+
 ## People
 
 Nima Dehghani — McGovern Institute for Brain Research, MIT. Supported by the MIT Generative AI Impact Consortium (MGAIC).
