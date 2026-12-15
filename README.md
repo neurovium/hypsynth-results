@@ -22,6 +22,6 @@ The HypSynth code is not public yet; it will be released once the system is fina
 
 ## People
 
-Nima Dehghani · Satrajit Ghosh — McGovern Institute for Brain Research, MIT. Supported by the MIT Generative AI Impact Consortium (MGAIC).
+Nima Dehghani — McGovern Institute for Brain Research, MIT. Supported by the MIT Generative AI Impact Consortium (MGAIC).
 
 The design follows Dehghani & Wimmer, *A computational perspective of the role of the thalamus in cognition*, Neural Computation (2019), [doi:10.1162/neco_a_01197](https://doi.org/10.1162/neco_a_01197).
