@@ -1,0 +1,50 @@
+{
+  "project": "hyp_transition_predicts_flexibility_002",
+  "hypothesis_id": "hyp_transition_predicts_flexibility_002",
+  "run": "pilot2b",
+  "model": "gpt-5.4",
+  "provider": "openai",
+  "started_at": "2026-12-13T21:51:27.160444+00:00",
+  "ended_at": "2026-12-13T22:36:49.088577+00:00",
+  "rounds": 4,
+  "converged": false,
+  "total_cost_usd": 9.714974999999999,
+  "papers": [
+    {
+      "code": "P1",
+      "name": "Baker et al. 2014",
+      "title": "Fast transient networks in spontaneous human brain activity",
+      "journal": "eLife",
+      "year": 2014,
+      "tier": 0,
+      "url": "https://doi.org/10.7554/eLife.01867"
+    },
+    {
+      "code": "P2",
+      "name": "Vidaurre, Smith & Woolrich 2017",
+      "title": "Brain network dynamics are hierarchically organized in time",
+      "journal": "Proceedings of the National Academy of Sciences (PNAS)",
+      "year": 2017,
+      "tier": 0,
+      "url": "https://doi.org/10.1073/pnas.1705120114"
+    },
+    {
+      "code": "P3",
+      "name": "Allen et al. 2014",
+      "title": "Tracking whole-brain connectivity dynamics in the resting state",
+      "journal": "Cerebral Cortex",
+      "year": 2014,
+      "tier": 1,
+      "url": "https://doi.org/10.1093/cercor/bhs352"
+    },
+    {
+      "code": "P4",
+      "name": "Calhoun et al. 2014",
+      "title": "The chronnectome: time-varying connectivity networks as the next frontier in fMRI data discovery",
+      "journal": "Neuron",
+      "year": 2014,
+      "tier": 1,
+      "url": "https://doi.org/10.1016/j.neuron.2014.10.015"
+    }
+  ]
+}

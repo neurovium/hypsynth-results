@@ -1,0 +1,881 @@
+{
+  "hypothesis_id": "hyp_thalamic_state_activation_004",
+  "version": 3,
+  "types": [
+    {
+      "type_id": "T_ent_motor_thalamus",
+      "label": "an aLM-linked motor thalamus",
+      "source": "entity",
+      "entity_id": "ent_motor_thalamus",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "thalamic_selective_persistent_delay_activity",
+        "thalamus_necessary_for_alm_preparation_activity",
+        "cortical_circuits_alone_insufficient",
+        "alm_major_source_to_higher_order_thalamus",
+        "thalamus_required_for_motor_preparation",
+        "thalamus_is_key_circuit_node_in_motor_preparation",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "motor_thalamus_receives_motor_cortex_feedback"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_cortical_state",
+      "label": "an ALM cortical preparatory state",
+      "source": "entity",
+      "entity_id": "ent_cortical_state",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "thal_alm_powerful_driving_influence",
+        "thal_alm_major_driver_of_alm_neurons",
+        "thalamus_photoinhibition_collapse_alm_activity",
+        "remaining_neurons_lost_selectivity",
+        "thal_alm_photoinhibition_hyperpolarizes_alm"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_persistent_recurrent_interactions",
+      "label": "a reciprocal thalamocortical interaction",
+      "source": "entity",
+      "entity_id": "ent_persistent_recurrent_interactions",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "cortical_circuits_alone_insufficient",
+        "persistent_activity_requires_reciprocal_excitation",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "motor_thalamus_receives_motor_cortex_feedback",
+        "direct_cortex_thalamus_loop",
+        "focus_on_recurrent_system"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_preparatory_activity",
+      "label": "a delay-period preparatory activity",
+      "source": "entity",
+      "entity_id": "ent_preparatory_activity",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "alm_persistent_preparatory_activity",
+        "alm_direction_selective_preparatory_activity",
+        "movement_selectivity_emerges_and_increases",
+        "thalamic_selective_persistent_delay_activity",
+        "preparatory_activity_criteria",
+        "error_trials_reflect_future_movement",
+        "preparatory_activity_signature"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_cortex",
+      "label": "an ALM or related motor cortex",
+      "source": "entity",
+      "entity_id": "ent_cortex",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "cortical_circuits_alone_insufficient",
+        "motor_thalamus_receives_motor_cortex_feedback",
+        "alm_major_source_to_higher_order_thalamus",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "direct_cortex_thalamus_loop",
+        "focus_on_recurrent_system"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_motor_preparation",
+      "label": "a delayed-response motor preparation",
+      "source": "entity",
+      "entity_id": "ent_motor_preparation",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "thalamus_required_for_motor_preparation",
+        "thalamus_necessary_for_alm_preparation_activity",
+        "alm_and_thal_alm_contribute_to_motor_preparation",
+        "thalamus_is_key_circuit_node_in_motor_preparation",
+        "distributed_network_supports_motor_planning",
+        "motor_planning_studies_probe_persistent_states"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_passive_relay_station",
+      "label": "a passive relay view",
+      "source": "entity",
+      "entity_id": "ent_passive_relay_station",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "motor_thalamus_considered_relay"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_central_thalamus",
+      "label": "a clinical central thalamic target region",
+      "source": "entity",
+      "entity_id": "ent_central_thalamus",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "central_thalamic_dbs_behavioral_responsiveness",
+        "bilateral_central_thalamus_dbs_implantation",
+        "dbs_implantation_targeting_thalamic_regions",
+        "electrode_contacts_positioned_central_thalamic_regions",
+        "midline_thalamic_nuclei",
+        "surrounding_thalamic_neuron_contributions_cannot_be_excluded"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_targeted_deep_brain_stimulation",
+      "label": "a targeted central thalamic DBS",
+      "source": "entity",
+      "entity_id": "ent_targeted_deep_brain_stimulation",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "central_thalamus_dbs_study",
+        "dbs_implantation_central_thalamus_patient",
+        "dbs_implantation_targeting_thalamic_regions",
+        "bilateral_central_thalamus_dbs_implantation",
+        "deep_brain_electrical_stimulation_administered",
+        "double_blinded_crossover_phase"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_goal_directed_behavior",
+      "label": "an improved behavioral responsiveness and some purposeful behavior",
+      "source": "entity",
+      "entity_id": "ent_goal_directed_behavior",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "dbs_modulates_behavioural_responsiveness",
+        "behaviours_increased_when_dbs_on",
+        "dbs_improved_functional_limb_sequences",
+        "dbs_improved_chewing_swallowing",
+        "recovered_consistent_meaningful_interaction",
+        "restoration_of_communication_active_role",
+        "stimulation_produced_acute_arousal_changes",
+        "no_fully_executed_movement_sequences",
+        "no_difference_object_naming"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_short_term_memory",
+      "label": "a motor-planning short-term memory",
+      "source": "entity",
+      "entity_id": "ent_short_term_memory",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "motor_preparation_particular_short_term_memory",
+        "motor_planning_as_short_term_memory",
+        "short_term_memory_internal_spike_rates",
+        "stm_persistent_spike_rate_changes",
+        "cortical_circuits_alone_insufficient",
+        "cortical_thalamic_network_persistent_activity"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_patients_with_severe_disorders_of_consciousness",
+      "label": "a chronic upper-end minimally conscious state patient",
+      "source": "entity",
+      "entity_id": "ent_patients_with_severe_disorders_of_consciousness",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "mcs_patient_enrolled_central_thalamic_dbs_trial",
+        "central_thalamus_dbs_study",
+        "patient_selection_chronic_mcs_with_preserved_structure",
+        "study_focus_plateaued_upper_mcs_patients",
+        "patient_remained_mcs_after_tbi",
+        "patient_mcs_status",
+        "generalizability_unknown",
+        "characteristics_not_shared_by_all_mcs"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_rel_1",
+      "label": "a case of ALM-linked motor thalamus acts as a major active driver of ALM cortical preparatory state",
+      "source": "reified",
+      "entity_id": null,
+      "relationship_id": "rel_1",
+      "evidence_nodes": [
+        "thalamus_necessary_for_alm_preparation_activity",
+        "thal_alm_powerful_driving_influence",
+        "thalamus_photoinhibition_collapse_alm_activity",
+        "remaining_neurons_lost_selectivity",
+        "thal_alm_major_driver_of_alm_neurons",
+        "thalamus_to_alm_delay",
+        "latency_components_explain_measured_latency",
+        "thal_alm_photoinhibition_hyperpolarizes_alm",
+        "photoinhibition_indirectly_reduced_alm_neuron_activity",
+        "hyperpolarization_due_to_reduced_excitation",
+        "thal_alm_drives_alm_directly",
+        "m1_photoinhibition_effect_on_alm",
+        "thalamus_m1_alm_latency_claim",
+        "thalm1alm_pathway_cannot_explain_alm_vm_changes"
+      ],
+      "confidence": 7
+    },
+    {
+      "type_id": "T_rel_3",
+      "label": "a case of ALM-linked motor thalamus is required through reciprocal interactions to maintain delay-period preparatory activity",
+      "source": "reified",
+      "entity_id": null,
+      "relationship_id": "rel_3",
+      "evidence_nodes": [
+        "cortical_circuits_alone_insufficient",
+        "thalamus_necessary_for_alm_preparation_activity",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "persistent_activity_requires_reciprocal_excitation",
+        "motor_thalamus_receives_motor_cortex_feedback",
+        "direct_cortex_thalamus_loop",
+        "thalamus_photoinhibition_collapse_alm_activity",
+        "photoinhibition_abolished_thal_alm_activity",
+        "photoinhibition_indirectly_reduced_alm_neuron_activity",
+        "focus_on_recurrent_system"
+      ],
+      "confidence": 7
+    },
+    {
+      "type_id": "T_rel_8",
+      "label": "a case of reciprocal thalamocortical interactions are required for delayed-response motor preparation",
+      "source": "reified",
+      "entity_id": null,
+      "relationship_id": "rel_8",
+      "evidence_nodes": [
+        "thalamus_necessary_for_alm_preparation_activity",
+        "cortical_circuits_alone_insufficient",
+        "thalamus_required_for_motor_preparation",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "persistent_activity_requires_reciprocal_excitation",
+        "direct_cortex_thalamus_loop",
+        "thalamus_is_key_circuit_node_in_motor_preparation",
+        "distributed_network_supports_motor_planning"
+      ],
+      "confidence": 6
+    },
+    {
+      "type_id": "T_rel_9",
+      "label": "a case of reciprocal thalamocortical interactions are required for motor-planning short-term memory",
+      "source": "reified",
+      "entity_id": null,
+      "relationship_id": "rel_9",
+      "evidence_nodes": [
+        "motor_planning_as_short_term_memory",
+        "motor_preparation_particular_short_term_memory",
+        "short_term_memory_internal_spike_rates",
+        "stm_persistent_spike_rate_changes",
+        "cortical_circuits_alone_insufficient",
+        "persistent_activity_requires_reciprocal_excitation",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "direct_cortex_thalamus_loop"
+      ],
+      "confidence": 4
+    },
+    {
+      "type_id": "T_rel_6",
+      "label": "a case of targeted central thalamic DBS was associated with improved improved behavioral responsiveness and some purposeful behaviors",
+      "source": "reified",
+      "entity_id": null,
+      "relationship_id": "rel_6",
+      "evidence_nodes": [
+        "dbs_modulates_behavioural_responsiveness",
+        "behaviours_increased_when_dbs_on",
+        "logistic_regression_links_improvement_to_stimulation",
+        "dbs_improved_functional_limb_sequences",
+        "dbs_improved_chewing_swallowing",
+        "dbs_on_increased_max_arousal_scores",
+        "central_thalamic_dbs_behavioral_responsiveness"
+      ],
+      "confidence": 6
+    },
+    {
+      "type_id": "T_rel_11",
+      "label": "a case of targeted central thalamic DBS was applied to clinical central thalamic target region",
+      "source": "reified",
+      "entity_id": null,
+      "relationship_id": "rel_11",
+      "evidence_nodes": [
+        "central_thalamus_dbs_study",
+        "dbs_implantation_targeting_thalamic_regions",
+        "bilateral_central_thalamus_dbs_implantation",
+        "electrode_contacts_positioned_central_thalamic_regions"
+      ],
+      "confidence": 7
+    },
+    {
+      "type_id": "T_rel_12",
+      "label": "a case of improved behavioral responsiveness and some purposeful behaviors was observed in one chronic upper-end minimally conscious state patient",
+      "source": "reified",
+      "entity_id": null,
+      "relationship_id": "rel_12",
+      "evidence_nodes": [
+        "dbs_modulates_behavioural_responsiveness",
+        "behaviours_increased_when_dbs_on",
+        "central_thalamus_dbs_study",
+        "mcs_patient_enrolled_central_thalamic_dbs_trial",
+        "study_focus_plateaued_upper_mcs_patients",
+        "patient_mcs_status",
+        "patient_selection_chronic_mcs_with_preserved_structure"
+      ],
+      "confidence": 6
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "A_rel_1_source",
+      "source": "T_rel_1",
+      "target": "T_ent_motor_thalamus",
+      "label": "has as source",
+      "role": "span_source",
+      "relationship_id": "rel_1",
+      "functional": true,
+      "evidence_nodes": [
+        "thalamus_necessary_for_alm_preparation_activity",
+        "thal_alm_powerful_driving_influence",
+        "thalamus_photoinhibition_collapse_alm_activity",
+        "remaining_neurons_lost_selectivity",
+        "thal_alm_major_driver_of_alm_neurons",
+        "thalamus_to_alm_delay",
+        "latency_components_explain_measured_latency",
+        "thal_alm_photoinhibition_hyperpolarizes_alm",
+        "photoinhibition_indirectly_reduced_alm_neuron_activity",
+        "hyperpolarization_due_to_reduced_excitation",
+        "thal_alm_drives_alm_directly",
+        "m1_photoinhibition_effect_on_alm",
+        "thalamus_m1_alm_latency_claim",
+        "thalm1alm_pathway_cannot_explain_alm_vm_changes"
+      ],
+      "confidence": 7
+    },
+    {
+      "aspect_id": "A_rel_1_target",
+      "source": "T_rel_1",
+      "target": "T_ent_cortical_state",
+      "label": "has as target",
+      "role": "span_target",
+      "relationship_id": "rel_1",
+      "functional": true,
+      "evidence_nodes": [
+        "thalamus_necessary_for_alm_preparation_activity",
+        "thal_alm_powerful_driving_influence",
+        "thalamus_photoinhibition_collapse_alm_activity",
+        "remaining_neurons_lost_selectivity",
+        "thal_alm_major_driver_of_alm_neurons",
+        "thalamus_to_alm_delay",
+        "latency_components_explain_measured_latency",
+        "thal_alm_photoinhibition_hyperpolarizes_alm",
+        "photoinhibition_indirectly_reduced_alm_neuron_activity",
+        "hyperpolarization_due_to_reduced_excitation",
+        "thal_alm_drives_alm_directly",
+        "m1_photoinhibition_effect_on_alm",
+        "thalamus_m1_alm_latency_claim",
+        "thalm1alm_pathway_cannot_explain_alm_vm_changes"
+      ],
+      "confidence": 7
+    },
+    {
+      "aspect_id": "A_rel_1_s1",
+      "source": "T_ent_motor_thalamus",
+      "target": "T_ent_cortex",
+      "label": "reciprocally interacts with",
+      "role": "step",
+      "relationship_id": "rel_1",
+      "functional": false,
+      "evidence_nodes": [
+        "motor_thalamus_receives_motor_cortex_feedback",
+        "direct_cortex_thalamus_loop",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "alm_drives_thalamus"
+      ],
+      "confidence": 7
+    },
+    {
+      "aspect_id": "A_rel_1_s2",
+      "source": "T_ent_cortex",
+      "target": "T_ent_cortical_state",
+      "label": "maintains",
+      "role": "step",
+      "relationship_id": "rel_1",
+      "functional": false,
+      "evidence_nodes": [
+        "thalamus_photoinhibition_collapse_alm_activity",
+        "thal_alm_major_driver_of_alm_neurons",
+        "remaining_neurons_lost_selectivity",
+        "thalamus_to_alm_delay"
+      ],
+      "confidence": 7
+    },
+    {
+      "aspect_id": "A_rel_3_source",
+      "source": "T_rel_3",
+      "target": "T_ent_motor_thalamus",
+      "label": "has as source",
+      "role": "span_source",
+      "relationship_id": "rel_3",
+      "functional": true,
+      "evidence_nodes": [
+        "cortical_circuits_alone_insufficient",
+        "thalamus_necessary_for_alm_preparation_activity",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "persistent_activity_requires_reciprocal_excitation",
+        "motor_thalamus_receives_motor_cortex_feedback",
+        "direct_cortex_thalamus_loop",
+        "thalamus_photoinhibition_collapse_alm_activity",
+        "photoinhibition_abolished_thal_alm_activity",
+        "photoinhibition_indirectly_reduced_alm_neuron_activity",
+        "focus_on_recurrent_system"
+      ],
+      "confidence": 7
+    },
+    {
+      "aspect_id": "A_rel_3_target",
+      "source": "T_rel_3",
+      "target": "T_ent_preparatory_activity",
+      "label": "has as target",
+      "role": "span_target",
+      "relationship_id": "rel_3",
+      "functional": true,
+      "evidence_nodes": [
+        "cortical_circuits_alone_insufficient",
+        "thalamus_necessary_for_alm_preparation_activity",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "persistent_activity_requires_reciprocal_excitation",
+        "motor_thalamus_receives_motor_cortex_feedback",
+        "direct_cortex_thalamus_loop",
+        "thalamus_photoinhibition_collapse_alm_activity",
+        "photoinhibition_abolished_thal_alm_activity",
+        "photoinhibition_indirectly_reduced_alm_neuron_activity",
+        "focus_on_recurrent_system"
+      ],
+      "confidence": 7
+    },
+    {
+      "aspect_id": "A_rel_3_s1",
+      "source": "T_ent_motor_thalamus",
+      "target": "T_ent_persistent_recurrent_interactions",
+      "label": "interacts with",
+      "role": "step",
+      "relationship_id": "rel_3",
+      "functional": false,
+      "evidence_nodes": [
+        "cortical_circuits_alone_insufficient",
+        "persistent_activity_requires_reciprocal_excitation",
+        "motor_thalamus_receives_motor_cortex_feedback",
+        "direct_cortex_thalamus_loop"
+      ],
+      "confidence": 7
+    },
+    {
+      "aspect_id": "A_rel_3_s2",
+      "source": "T_ent_persistent_recurrent_interactions",
+      "target": "T_ent_preparatory_activity",
+      "label": "maintain",
+      "role": "step",
+      "relationship_id": "rel_3",
+      "functional": false,
+      "evidence_nodes": [
+        "thalamus_photoinhibition_collapse_alm_activity",
+        "photoinhibition_abolished_thal_alm_activity",
+        "photoinhibition_indirectly_reduced_alm_neuron_activity",
+        "cortical_circuits_alone_insufficient"
+      ],
+      "confidence": 7
+    },
+    {
+      "aspect_id": "A_rel_8_source",
+      "source": "T_rel_8",
+      "target": "T_ent_persistent_recurrent_interactions",
+      "label": "has as source",
+      "role": "span_source",
+      "relationship_id": "rel_8",
+      "functional": true,
+      "evidence_nodes": [
+        "thalamus_necessary_for_alm_preparation_activity",
+        "cortical_circuits_alone_insufficient",
+        "thalamus_required_for_motor_preparation",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "persistent_activity_requires_reciprocal_excitation",
+        "direct_cortex_thalamus_loop",
+        "thalamus_is_key_circuit_node_in_motor_preparation",
+        "distributed_network_supports_motor_planning"
+      ],
+      "confidence": 6
+    },
+    {
+      "aspect_id": "A_rel_8_target",
+      "source": "T_rel_8",
+      "target": "T_ent_motor_preparation",
+      "label": "has as target",
+      "role": "span_target",
+      "relationship_id": "rel_8",
+      "functional": true,
+      "evidence_nodes": [
+        "thalamus_necessary_for_alm_preparation_activity",
+        "cortical_circuits_alone_insufficient",
+        "thalamus_required_for_motor_preparation",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "persistent_activity_requires_reciprocal_excitation",
+        "direct_cortex_thalamus_loop",
+        "thalamus_is_key_circuit_node_in_motor_preparation",
+        "distributed_network_supports_motor_planning"
+      ],
+      "confidence": 6
+    },
+    {
+      "aspect_id": "A_rel_8_s1",
+      "source": "T_ent_persistent_recurrent_interactions",
+      "target": "T_ent_preparatory_activity",
+      "label": "maintain",
+      "role": "step",
+      "relationship_id": "rel_8",
+      "functional": false,
+      "evidence_nodes": [
+        "cortical_circuits_alone_insufficient",
+        "persistent_activity_requires_reciprocal_excitation",
+        "thalamus_photoinhibition_collapse_alm_activity"
+      ],
+      "confidence": 6
+    },
+    {
+      "aspect_id": "A_rel_8_s2",
+      "source": "T_ent_preparatory_activity",
+      "target": "T_ent_motor_preparation",
+      "label": "supports",
+      "role": "step",
+      "relationship_id": "rel_8",
+      "functional": false,
+      "evidence_nodes": [
+        "thalamus_required_for_motor_preparation",
+        "thalamus_necessary_for_alm_preparation_activity",
+        "alm_and_thal_alm_contribute_to_motor_preparation"
+      ],
+      "confidence": 6
+    },
+    {
+      "aspect_id": "A_rel_9_source",
+      "source": "T_rel_9",
+      "target": "T_ent_persistent_recurrent_interactions",
+      "label": "has as source",
+      "role": "span_source",
+      "relationship_id": "rel_9",
+      "functional": true,
+      "evidence_nodes": [
+        "motor_planning_as_short_term_memory",
+        "motor_preparation_particular_short_term_memory",
+        "short_term_memory_internal_spike_rates",
+        "stm_persistent_spike_rate_changes",
+        "cortical_circuits_alone_insufficient",
+        "persistent_activity_requires_reciprocal_excitation",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "direct_cortex_thalamus_loop"
+      ],
+      "confidence": 4
+    },
+    {
+      "aspect_id": "A_rel_9_target",
+      "source": "T_rel_9",
+      "target": "T_ent_short_term_memory",
+      "label": "has as target",
+      "role": "span_target",
+      "relationship_id": "rel_9",
+      "functional": true,
+      "evidence_nodes": [
+        "motor_planning_as_short_term_memory",
+        "motor_preparation_particular_short_term_memory",
+        "short_term_memory_internal_spike_rates",
+        "stm_persistent_spike_rate_changes",
+        "cortical_circuits_alone_insufficient",
+        "persistent_activity_requires_reciprocal_excitation",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "direct_cortex_thalamus_loop"
+      ],
+      "confidence": 4
+    },
+    {
+      "aspect_id": "A_rel_9_s1",
+      "source": "T_ent_persistent_recurrent_interactions",
+      "target": "T_ent_motor_preparation",
+      "label": "support",
+      "role": "step",
+      "relationship_id": "rel_9",
+      "functional": false,
+      "evidence_nodes": [
+        "cortical_circuits_alone_insufficient",
+        "persistent_activity_requires_reciprocal_excitation",
+        "direct_cortex_thalamus_loop"
+      ],
+      "confidence": 4
+    },
+    {
+      "aspect_id": "A_rel_9_s2",
+      "source": "T_ent_motor_preparation",
+      "target": "T_ent_short_term_memory",
+      "label": "is framed as",
+      "role": "step",
+      "relationship_id": "rel_9",
+      "functional": false,
+      "evidence_nodes": [
+        "motor_planning_as_short_term_memory",
+        "motor_preparation_particular_short_term_memory",
+        "stm_persistent_spike_rate_changes"
+      ],
+      "confidence": 4
+    },
+    {
+      "aspect_id": "A_rel_6_source",
+      "source": "T_rel_6",
+      "target": "T_ent_targeted_deep_brain_stimulation",
+      "label": "has as source",
+      "role": "span_source",
+      "relationship_id": "rel_6",
+      "functional": true,
+      "evidence_nodes": [
+        "dbs_modulates_behavioural_responsiveness",
+        "behaviours_increased_when_dbs_on",
+        "logistic_regression_links_improvement_to_stimulation",
+        "dbs_improved_functional_limb_sequences",
+        "dbs_improved_chewing_swallowing",
+        "dbs_on_increased_max_arousal_scores",
+        "central_thalamic_dbs_behavioral_responsiveness"
+      ],
+      "confidence": 6
+    },
+    {
+      "aspect_id": "A_rel_6_target",
+      "source": "T_rel_6",
+      "target": "T_ent_goal_directed_behavior",
+      "label": "has as target",
+      "role": "span_target",
+      "relationship_id": "rel_6",
+      "functional": true,
+      "evidence_nodes": [
+        "dbs_modulates_behavioural_responsiveness",
+        "behaviours_increased_when_dbs_on",
+        "logistic_regression_links_improvement_to_stimulation",
+        "dbs_improved_functional_limb_sequences",
+        "dbs_improved_chewing_swallowing",
+        "dbs_on_increased_max_arousal_scores",
+        "central_thalamic_dbs_behavioral_responsiveness"
+      ],
+      "confidence": 6
+    },
+    {
+      "aspect_id": "A_rel_11_source",
+      "source": "T_rel_11",
+      "target": "T_ent_targeted_deep_brain_stimulation",
+      "label": "has as source",
+      "role": "span_source",
+      "relationship_id": "rel_11",
+      "functional": true,
+      "evidence_nodes": [
+        "central_thalamus_dbs_study",
+        "dbs_implantation_targeting_thalamic_regions",
+        "bilateral_central_thalamus_dbs_implantation",
+        "electrode_contacts_positioned_central_thalamic_regions"
+      ],
+      "confidence": 7
+    },
+    {
+      "aspect_id": "A_rel_11_target",
+      "source": "T_rel_11",
+      "target": "T_ent_central_thalamus",
+      "label": "has as target",
+      "role": "span_target",
+      "relationship_id": "rel_11",
+      "functional": true,
+      "evidence_nodes": [
+        "central_thalamus_dbs_study",
+        "dbs_implantation_targeting_thalamic_regions",
+        "bilateral_central_thalamus_dbs_implantation",
+        "electrode_contacts_positioned_central_thalamic_regions"
+      ],
+      "confidence": 7
+    },
+    {
+      "aspect_id": "A_rel_12_source",
+      "source": "T_rel_12",
+      "target": "T_ent_goal_directed_behavior",
+      "label": "has as source",
+      "role": "span_source",
+      "relationship_id": "rel_12",
+      "functional": true,
+      "evidence_nodes": [
+        "dbs_modulates_behavioural_responsiveness",
+        "behaviours_increased_when_dbs_on",
+        "central_thalamus_dbs_study",
+        "mcs_patient_enrolled_central_thalamic_dbs_trial",
+        "study_focus_plateaued_upper_mcs_patients",
+        "patient_mcs_status",
+        "patient_selection_chronic_mcs_with_preserved_structure"
+      ],
+      "confidence": 6
+    },
+    {
+      "aspect_id": "A_rel_12_target",
+      "source": "T_rel_12",
+      "target": "T_ent_patients_with_severe_disorders_of_consciousness",
+      "label": "has as target",
+      "role": "span_target",
+      "relationship_id": "rel_12",
+      "functional": true,
+      "evidence_nodes": [
+        "dbs_modulates_behavioural_responsiveness",
+        "behaviours_increased_when_dbs_on",
+        "central_thalamus_dbs_study",
+        "mcs_patient_enrolled_central_thalamic_dbs_trial",
+        "study_focus_plateaued_upper_mcs_patients",
+        "patient_mcs_status",
+        "patient_selection_chronic_mcs_with_preserved_structure"
+      ],
+      "confidence": 6
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "F_rel_1",
+      "relationship_id": "rel_1",
+      "label": "acts as a major active driver of = maintains ∘ reciprocally interacts with",
+      "path_direct": [
+        "A_rel_1_source",
+        "A_rel_1_target"
+      ],
+      "path_mechanism": [
+        "A_rel_1_s1",
+        "A_rel_1_s2"
+      ],
+      "composes": true,
+      "evidence_nodes": [
+        "thalamus_necessary_for_alm_preparation_activity",
+        "thal_alm_powerful_driving_influence",
+        "thalamus_photoinhibition_collapse_alm_activity",
+        "remaining_neurons_lost_selectivity",
+        "thal_alm_major_driver_of_alm_neurons",
+        "thalamus_to_alm_delay",
+        "latency_components_explain_measured_latency",
+        "thal_alm_photoinhibition_hyperpolarizes_alm",
+        "photoinhibition_indirectly_reduced_alm_neuron_activity",
+        "hyperpolarization_due_to_reduced_excitation",
+        "thal_alm_drives_alm_directly",
+        "m1_photoinhibition_effect_on_alm",
+        "thalamus_m1_alm_latency_claim",
+        "thalm1alm_pathway_cannot_explain_alm_vm_changes",
+        "motor_thalamus_receives_motor_cortex_feedback",
+        "direct_cortex_thalamus_loop",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "alm_drives_thalamus"
+      ],
+      "confidence": 7
+    },
+    {
+      "fact_id": "F_rel_3",
+      "relationship_id": "rel_3",
+      "label": "is required through reciprocal interactions to maintain = maintain ∘ interacts with",
+      "path_direct": [
+        "A_rel_3_source",
+        "A_rel_3_target"
+      ],
+      "path_mechanism": [
+        "A_rel_3_s1",
+        "A_rel_3_s2"
+      ],
+      "composes": true,
+      "evidence_nodes": [
+        "cortical_circuits_alone_insufficient",
+        "thalamus_necessary_for_alm_preparation_activity",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "persistent_activity_requires_reciprocal_excitation",
+        "motor_thalamus_receives_motor_cortex_feedback",
+        "direct_cortex_thalamus_loop",
+        "thalamus_photoinhibition_collapse_alm_activity",
+        "photoinhibition_abolished_thal_alm_activity",
+        "photoinhibition_indirectly_reduced_alm_neuron_activity",
+        "focus_on_recurrent_system"
+      ],
+      "confidence": 7
+    },
+    {
+      "fact_id": "F_rel_8",
+      "relationship_id": "rel_8",
+      "label": "are required for = supports ∘ maintain",
+      "path_direct": [
+        "A_rel_8_source",
+        "A_rel_8_target"
+      ],
+      "path_mechanism": [
+        "A_rel_8_s1",
+        "A_rel_8_s2"
+      ],
+      "composes": true,
+      "evidence_nodes": [
+        "thalamus_necessary_for_alm_preparation_activity",
+        "cortical_circuits_alone_insufficient",
+        "thalamus_required_for_motor_preparation",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "persistent_activity_requires_reciprocal_excitation",
+        "direct_cortex_thalamus_loop",
+        "thalamus_is_key_circuit_node_in_motor_preparation",
+        "distributed_network_supports_motor_planning",
+        "thalamus_photoinhibition_collapse_alm_activity",
+        "alm_and_thal_alm_contribute_to_motor_preparation"
+      ],
+      "confidence": 6
+    },
+    {
+      "fact_id": "F_rel_9",
+      "relationship_id": "rel_9",
+      "label": "are required for = is framed as ∘ support",
+      "path_direct": [
+        "A_rel_9_source",
+        "A_rel_9_target"
+      ],
+      "path_mechanism": [
+        "A_rel_9_s1",
+        "A_rel_9_s2"
+      ],
+      "composes": true,
+      "evidence_nodes": [
+        "motor_planning_as_short_term_memory",
+        "motor_preparation_particular_short_term_memory",
+        "short_term_memory_internal_spike_rates",
+        "stm_persistent_spike_rate_changes",
+        "cortical_circuits_alone_insufficient",
+        "persistent_activity_requires_reciprocal_excitation",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "direct_cortex_thalamus_loop"
+      ],
+      "confidence": 4
+    }
+  ],
+  "notes": [
+    {
+      "note_id": "N_rel_5",
+      "kind": "negation",
+      "text": "ALM-linked motor thalamus is not merely passive relay view",
+      "relationship_id": "rel_5",
+      "statement_id": null,
+      "evidence_nodes": [
+        "thalamic_selective_persistent_delay_activity",
+        "cortical_circuits_alone_insufficient",
+        "thalamus_required_for_motor_preparation",
+        "thalamus_necessary_for_alm_preparation_activity",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "alm_drives_thalamus",
+        "alm_major_source_to_higher_order_thalamus",
+        "motor_thalamus_receives_motor_cortex_feedback"
+      ],
+      "confidence": 8
+    }
+  ],
+  "issues": [
+    {
+      "level": "warning",
+      "element_id": "N_rel_5",
+      "message": "a negation is not an arrow; state it as a condition statement"
+    }
+  ]
+}

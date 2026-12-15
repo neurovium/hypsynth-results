@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HypSynth · Results</title>
+<meta name="description" content="HypSynth: bio-inspired multi-agent refinement of scientific hypotheses. Interactive results for each project, with every claim traced to its paper.">
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --muted: #666666; --faint: #8a8a8a;
+  --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,0.10); --wash: rgba(37,125,224,0.08);
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --t0: #1757ac; --t1: #338ced;
+  --good: #0aac23; --good-ink: #006c10; --warn: #fbb315; --crit: #dc3c3d;
+  --hero-a: #0e3d7e; --hero-b: #1757ac; --hero-ink: #ffffff; --hero-muted: rgba(255,255,255,0.78);
+}
+@media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) {
+  color-scheme: dark;
+  --page: #0b0b0b; --surface: #191919; --ink: #efefef; --muted: #9c9c9c; --faint: #7a7a7a;
+  --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10); --wash: rgba(51,140,237,0.14);
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --t0: #9dc8f7; --t1: #519ced;
+  --good: #53c556; --good-ink: #53c556; --hero-a: #071d3d; --hero-b: #0f4a96;
+} }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0b0b0b; --surface: #191919; --ink: #efefef; --muted: #9c9c9c; --faint: #7a7a7a;
+  --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10); --wash: rgba(51,140,237,0.14);
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --t0: #9dc8f7; --t1: #519ced;
+  --good: #53c556; --good-ink: #53c556; --hero-a: #071d3d; --hero-b: #0f4a96;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--page); color: var(--ink); font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+a { color: var(--s1); }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+
+/* top bar */
+.top { position: sticky; top: 0; z-index: 10; backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px);
+  background: color-mix(in srgb, var(--page) 82%, transparent); border-bottom: 1px solid var(--border); }
+.top .wrap { display: flex; align-items: center; gap: 22px; height: 56px; }
+.brand { display: flex; align-items: center; gap: 9px; font-weight: 700; font-size: 17px; color: var(--ink); text-decoration: none; letter-spacing: -0.01em; }
+.top nav { display: flex; gap: 4px; }
+.top nav a { color: var(--muted); text-decoration: none; padding: 6px 10px; border-radius: 7px; font-size: 14px; }
+.top nav a:hover { color: var(--ink); background: var(--wash); }
+.sp { flex: 1; }
+button.theme { font: inherit; font-size: 13px; color: var(--muted); background: transparent; border: 1px solid var(--border); border-radius: 7px; padding: 4px 10px; cursor: pointer; }
+button.theme:hover { color: var(--ink); }
+@media (max-width: 700px) { .top nav { display: none; } }
+
+/* hero */
+.hero { position: relative; overflow: hidden; color: var(--hero-ink);
+  background: radial-gradient(1200px 500px at 80% -10%, rgba(51,140,237,0.55), transparent 60%),
+              linear-gradient(160deg, var(--hero-a), var(--hero-b)); }
+.hero svg.net { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.55; pointer-events: none; }
+.hero .wrap { position: relative; padding-top: 84px; padding-bottom: 72px; }
+.eyebrow { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 650; opacity: 0.85; }
+.hero h1 { font-size: clamp(34px, 5vw, 56px); line-height: 1.07; margin: 12px 0 16px; letter-spacing: -0.02em; max-width: 880px; font-weight: 720; }
+.hero p.lead { font-size: 19px; color: var(--hero-muted); max-width: 760px; margin: 0 0 30px; }
+.cta { display: inline-flex; gap: 10px; flex-wrap: wrap; }
+.btn { display: inline-block; text-decoration: none; font-weight: 600; font-size: 15px; padding: 11px 18px; border-radius: 9px; }
+.btn.primary { background: #fff; color: #0e3d7e; }
+.btn.ghost { color: #fff; border: 1px solid rgba(255,255,255,0.45); }
+.btn:hover { filter: brightness(1.06); }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; margin-top: 56px; background: rgba(255,255,255,0.18);
+  border: 1px solid rgba(255,255,255,0.18); border-radius: 14px; overflow: hidden; }
+.stat { padding: 18px 20px; background: rgba(5,20,45,0.35); }
+.stat .n { font-size: 30px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+.stat .l { font-size: 13px; color: var(--hero-muted); }
+@media (max-width: 800px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* sections */
+section.block { padding: 72px 0 8px; }
+section.block h2 { font-size: 30px; letter-spacing: -0.015em; margin: 0 0 8px; }
+section.block p.intro { color: var(--muted); font-size: 16px; max-width: 760px; margin: 0 0 26px; }
+
+/* project cards */
+.projects { display: grid; gap: 22px; }
+.proj { display: grid; grid-template-columns: 300px minmax(0, 1fr); background: var(--surface); border: 1px solid var(--border);
+  border-radius: 16px; overflow: hidden; text-decoration: none; color: inherit; transition: border-color .15s, box-shadow .15s, transform .15s; }
+.proj:hover { border-color: var(--s1); box-shadow: 0 10px 30px rgba(14,61,126,0.12); transform: translateY(-2px); }
+@media (prefers-reduced-motion: reduce) { .proj, .proj:hover { transition: none; transform: none; } }
+.proj .thumb { background: linear-gradient(160deg, var(--wash), transparent), var(--page); border-right: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center; padding: 14px; }
+.proj .thumb svg { width: 100%; height: auto; max-height: 260px; }
+.proj .body { padding: 24px 28px 24px; }
+.proj .dom { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--s1); font-weight: 650; }
+.proj h3 { font-size: 23px; line-height: 1.25; margin: 6px 0 6px; letter-spacing: -0.01em; }
+.proj .q { color: var(--muted); margin: 0 0 16px; }
+.journey { display: grid; grid-template-columns: minmax(0, 1fr) 28px minmax(0, 1fr); gap: 0; align-items: stretch; }
+.journey .side { border: 1px solid var(--grid); border-radius: 10px; padding: 10px 12px; font-size: 13.5px; }
+.journey .side.end { border-color: var(--s1); background: var(--wash); }
+.journey .k { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 650; margin-bottom: 3px; }
+.journey .arr { display: flex; align-items: center; justify-content: center; color: var(--axis); font-size: 20px; }
+.meta { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 16px; align-items: center; }
+.chip { font-size: 12px; border-radius: 999px; padding: 3px 10px; border: 1px solid var(--border); color: var(--muted); background: var(--surface); }
+.chip.ok { border-color: var(--good); color: var(--good-ink); }
+.chip.warn { border-color: var(--warn); color: var(--ink); }
+.open { margin-left: auto; font-weight: 600; color: var(--s1); font-size: 14px; white-space: nowrap; }
+@media (max-width: 900px) { .proj { grid-template-columns: 1fr; } .proj .thumb { border-right: 0; border-bottom: 1px solid var(--border); }
+  .journey { grid-template-columns: 1fr; } .journey .arr { transform: rotate(90deg); padding: 4px; } }
+
+/* how it works */
+.how { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 34px; align-items: center; }
+@media (max-width: 960px) { .how { grid-template-columns: 1fr; } }
+.diagram { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+.diagram svg { width: 100%; height: auto; display: block; }
+.diagram svg text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.steps { list-style: none; margin: 0; padding: 0; counter-reset: s; }
+.steps li { position: relative; padding: 0 0 20px 50px; counter-increment: s; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%;
+  background: var(--wash); color: var(--s1); font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.steps b { display: block; font-size: 16px; margin-bottom: 2px; }
+.steps span { color: var(--muted); }
+
+/* principles */
+.principles { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+.pr { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; }
+.pr .ic { width: 34px; height: 34px; border-radius: 9px; background: var(--wash); color: var(--s1); display: flex; align-items: center; justify-content: center; margin-bottom: 10px; }
+.pr b { display: block; margin-bottom: 4px; }
+.pr span { color: var(--muted); font-size: 14px; }
+
+/* about */
+.about { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 30px; }
+@media (max-width: 860px) { .about { grid-template-columns: 1fr; } }
+.note { border-left: 3px solid var(--warn); padding: 8px 14px; color: var(--muted); background: var(--surface); border-radius: 0 10px 10px 0; margin: 0 0 12px; }
+.note.code { border-left-color: var(--s1); }
+.people { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; }
+.people .names { font-size: 17px; font-weight: 600; }
+.people .aff, .people .fund { color: var(--muted); font-size: 14px; margin-top: 4px; }
+footer { margin-top: 80px; border-top: 1px solid var(--border); padding: 26px 0 40px; color: var(--muted); font-size: 13px; }
+footer .wrap { display: flex; gap: 16px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="4" cy="5" r="2.6" fill="var(--s1)"/><circle cx="4" cy="12" r="2.6" fill="var(--s2)"/><circle cx="4" cy="19" r="2.6" fill="var(--s3)"/>
+    <path d="M6.5 5.5 L15 12 M6.5 12 L15 12 M6.5 18.5 L15 12" stroke="var(--axis)" stroke-width="1.4" fill="none"/>
+    <polygon points="19,8.5 22.2,10.3 22.2,13.7 19,15.5 15.8,13.7 15.8,10.3" fill="var(--ink)"/></svg><span id="brand">HypSynth</span></a>
+  <nav aria-label="Sections"><a href="#projects">Projects</a><a href="#how">How it works</a><a href="#principles">Principles</a><a href="#about">About</a></nav>
+  <span class="sp"></span>
+  <button class="theme" id="theme" type="button" title="Toggle light or dark">Theme</button>
+</div></header>
+
+<section class="hero">
+  <svg class="net" id="net" aria-hidden="true"></svg>
+  <div class="wrap">
+    <div class="eyebrow" id="subtitle"></div>
+    <h1>Refining scientific hypotheses, with every claim traced to its source.</h1>
+    <p class="lead" id="tagline"></p>
+    <div class="cta"><a class="btn primary" href="#projects">Explore the projects</a><a class="btn ghost" href="#how">How it works</a></div>
+    <div class="stats" id="stats"></div>
+  </div>
+</section>
+
+<main>
+<section class="block" id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <p class="intro">Each project starts from a scientist's hypothesis and a small set of papers. Open one for the full interactive report: the refined hypothesis, its map, every decision and its reason, and the passage behind every piece of evidence.</p>
+  <div class="projects" id="cards"></div>
+</div></section>
+
+<section class="block" id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <p class="intro">HypSynth is modeled on thalamocortical loops: independent cortical auditors, and a thalamus-like moderator that is the only place their work comes together.</p>
+  <div class="how">
+    <div class="diagram"><svg viewBox="0 0 560 360" role="img" aria-label="Papers become an evidence graph. Three auditors read it independently and report only to ThalMod, which decides every proposal and writes the refined hypothesis, then broadcasts guidance back to the auditors.">
+      <defs>
+        <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--axis)"/></marker>
+        <marker id="arb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--s1)"/></marker>
+      </defs>
+      <!-- papers -->
+      <g><rect x="14" y="40" width="92" height="64" rx="8" fill="var(--surface)" stroke="var(--t0)" stroke-width="1.5"/>
+        <rect x="20" y="34" width="92" height="64" rx="8" fill="var(--surface)" stroke="var(--t1)" stroke-width="1.5"/>
+        <text x="66" y="62" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)">Papers</text>
+        <text x="66" y="80" text-anchor="middle" font-size="11" fill="var(--muted)">tier 0 · tier 1 …</text></g>
+      <path d="M66 104 L66 142" stroke="var(--axis)" stroke-width="1.5" marker-end="url(#ar)"/>
+      <!-- evidence graph -->
+      <g><rect x="12" y="148" width="108" height="92" rx="10" fill="var(--wash)" stroke="var(--s1)" stroke-width="1.2"/>
+        <g stroke="var(--axis)" stroke-width="1"><line x1="36" y1="176" x2="62" y2="168"/><line x1="62" y1="168" x2="92" y2="182"/><line x1="36" y1="176" x2="52" y2="204"/><line x1="52" y1="204" x2="86" y2="210"/><line x1="92" y1="182" x2="86" y2="210"/><line x1="62" y1="168" x2="52" y2="204"/></g>
+        <g fill="var(--s1)"><circle cx="36" cy="176" r="4"/><circle cx="62" cy="168" r="4"/><circle cx="92" cy="182" r="4"/><circle cx="52" cy="204" r="4"/><circle cx="86" cy="210" r="4"/></g>
+        <text x="66" y="258" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)">Evidence graph</text>
+        <text x="66" y="274" text-anchor="middle" font-size="11" fill="var(--muted)">with provenance</text></g>
+      <!-- auditors -->
+      <g font-size="12" text-anchor="middle">
+        <path d="M120 180 C 160 180, 170 82, 208 82" stroke="var(--axis)" stroke-width="1.3" fill="none" marker-end="url(#ar)"/>
+        <path d="M120 194 L 208 194" stroke="var(--axis)" stroke-width="1.3" fill="none" marker-end="url(#ar)"/>
+        <path d="M120 208 C 160 208, 170 306, 208 306" stroke="var(--axis)" stroke-width="1.3" fill="none" marker-end="url(#ar)"/>
+        <rect x="212" y="60" width="128" height="44" rx="22" fill="var(--surface)" stroke="var(--s1)" stroke-width="1.6"/><text x="276" y="87" fill="var(--ink)" font-weight="600">Methodology</text>
+        <rect x="212" y="172" width="128" height="44" rx="22" fill="var(--surface)" stroke="var(--s2)" stroke-width="1.6"/><text x="276" y="199" fill="var(--ink)" font-weight="600">Theoretical</text>
+        <rect x="212" y="284" width="128" height="44" rx="22" fill="var(--surface)" stroke="var(--s3)" stroke-width="1.6"/><text x="276" y="311" fill="var(--ink)" font-weight="600">Empirical</text>
+        <text x="276" y="140" fill="var(--muted)" font-size="11">independent: they never</text>
+        <text x="276" y="154" fill="var(--muted)" font-size="11">see each other's work</text>
+      </g>
+      <!-- to ThalMod -->
+      <path d="M340 82 C 380 82, 380 178, 412 186" stroke="var(--axis)" stroke-width="1.3" fill="none" marker-end="url(#ar)"/>
+      <path d="M340 194 L 410 194" stroke="var(--axis)" stroke-width="1.3" fill="none" marker-end="url(#ar)"/>
+      <path d="M340 306 C 380 306, 380 210, 412 202" stroke="var(--axis)" stroke-width="1.3" fill="none" marker-end="url(#ar)"/>
+      <!-- ThalMod -->
+      <g><polygon points="462,146 506,170 506,218 462,242 418,218 418,170" fill="var(--ink)"/>
+        <text x="462" y="190" text-anchor="middle" font-size="14" font-weight="700" fill="var(--page)">ThalMod</text>
+        <text x="462" y="207" text-anchor="middle" font-size="10" fill="var(--page)" opacity="0.8">receive · decide</text>
+        <text x="462" y="220" text-anchor="middle" font-size="10" fill="var(--page)" opacity="0.8">synthesize</text></g>
+      <!-- broadcast back -->
+      <path d="M440 140 C 430 40, 380 26, 344 64" stroke="var(--s1)" stroke-width="1.2" stroke-dasharray="5 4" fill="none" marker-end="url(#arb)"/>
+      <text x="446" y="44" font-size="11" fill="var(--s1)">broadcast to all</text>
+      <!-- hypothesis -->
+      <path d="M462 242 L 462 282" stroke="var(--axis)" stroke-width="1.5" marker-end="url(#ar)"/>
+      <g><rect x="386" y="288" width="160" height="56" rx="10" fill="var(--surface)" stroke="var(--s1)" stroke-width="2"/>
+        <text x="466" y="312" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)">Refined hypothesis</text>
+        <text x="466" y="330" text-anchor="middle" font-size="11" fill="var(--muted)">core · tree · olog · gaps</text></g>
+    </svg></div>
+    <ol class="steps">
+      <li><b>An evidence graph, built for the hypothesis</b><span>Papers are parsed and read with the hypothesis as a guide. Findings become nodes, linked within and across papers and tiers; each keeps its paper, section and the passage it came from.</span></li>
+      <li><b>Three independent auditors</b><span>Methodology, theory and empirics each audit the whole graph on their own and rate every finding on method, statistics and the logic of the inference. They never see each other's work.</span></li>
+      <li><b>ThalMod decides every proposal</b><span>The moderator bundles what the auditors propose, checks each confidence against the evidence, and decides every bundle with a reason. Nothing is decided by default, and it never adds evidence of its own.</span></li>
+      <li><b>One refined hypothesis, round after round</b><span>ThalMod writes the next version from its decisions only and sends the same guidance to all three auditors. The loop runs until the hypothesis stops changing or the round limit is reached.</span></li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="block" id="principles"><div class="wrap">
+  <h2>Principles</h2>
+  <p class="intro">What the system holds to, and what you can check in every report.</p>
+  <div class="principles">
+    <div class="pr"><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></div><b>Every claim has a source</b><span>Every node, edge and decision traces back to a paper, a section and a passage, with a link to the paper.</span></div>
+    <div class="pr"><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="6" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="12" r="3"/><path d="M7.5 6.5 16 11M7.5 17.5 16 13"/></svg></div><b>Independence by design</b><span>The auditors cannot see each other. ThalMod is the only place their findings meet, so no one auditor can steer the others.</span></div>
+    <div class="pr"><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><b>Confidence follows the science</b><span>A finding's confidence comes from its method, statistics and logic, not from which paper it is in or how often it is repeated.</span></div>
+    <div class="pr"><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h5M15 12h5"/><circle cx="12" cy="12" r="2" stroke-dasharray="2 2"/></svg></div><b>Gaps are shown, not hidden</b><span>Where the evidence does not connect two parts of a hypothesis, the gap stays visible, with what was searched and not found.</span></div>
+  </div>
+</div></section>
+
+<section class="block" id="about"><div class="wrap">
+  <h2>About</h2>
+  <div class="about">
+    <div>
+      <p class="note" id="status"></p>
+      <p class="note code" id="codenote"></p>
+      <p style="color:var(--muted)">The design follows a computational account of the thalamus in cognition: Dehghani &amp; Wimmer, <i>A computational perspective of the role of the thalamus in cognition</i>, Neural Computation (2019), <a href="https://doi.org/10.1162/neco_a_01197" target="_blank" rel="noopener">doi:10.1162/neco_a_01197</a>.</p>
+    </div>
+    <div class="people"><div class="names" id="team"></div><div class="aff" id="aff"></div><div class="fund" id="fund"></div><div class="fund" id="contact"></div></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span id="foot"></span><span class="sp"></span><span id="built"></span></div></footer>
+
+<script type="application/json" id="site">{"site": {"title": "HypSynth", "subtitle": "Bio-inspired multi-agent hypothesis refinement", "tagline": "Three AI auditors read the same evidence independently. A moderator modeled on the thalamus weighs what they find, decides every proposal, and writes one refined hypothesis in which every claim traces back to a passage in a paper.", "team": ["Nima Dehghani", "Satrajit Ghosh"], "affiliation": "McGovern Institute for Brain Research, MIT", "funding": "MIT Generative AI Impact Consortium (MGAIC)", "contact": "@neurovium", "code_note": "The HypSynth code is not public yet; it will be released once the system is finalized. This site shows results only.", "status_note": "These are pilot runs of a system in active development. Each project's scientific review is in progress, and the reports will be updated as reviews are completed and new runs are made.", "cname": null}, "projects": [{"path": "thalamic-drive", "title": "Does the motor thalamus drive cortical state?", "question": "Is the motor thalamus an active driver of cortical preparatory activity and sequence initiation, or a passive relay?", "domain": "Systems neuroscience", "review": "Scientific review in progress", "hypothesis_text": "The motor thalamus functions as an active driver of cortical state and sequence initiation rather than a passive relay station, providing necessary persistent recurrent interactions to maintain preparatory activity and goal-directed sequences.", "core": "In mouse ALM delayed-response preparation, ALM-linked motor thalamus acts as a major active driver of ALM preparatory state and is not merely a passive relay, while reciprocal thalamocortical interactions are supported as the circuit-level architecture required to maintain preparatory activity.", "core_qualifier": "contested", "papers": 4, "tiers": [0, 1], "nodes": 706, "edges": 710, "rounds": 3, "converged": true, "decisions": 107, "entities": 12, "relationships": 8, "date": "2026-12-13", "model": "gpt-5.4", "map": {"nodes": [{"id": "ent_motor_thalamus", "ring": 0}, {"id": "ent_cortical_state", "ring": 0}, {"id": "ent_persistent_recurrent_interactions", "ring": 1}, {"id": "ent_preparatory_activity", "ring": 0}, {"id": "ent_cortex", "ring": 1}, {"id": "ent_motor_preparation", "ring": 1}, {"id": "ent_passive_relay_station", "ring": 0}, {"id": "ent_central_thalamus", "ring": 2}, {"id": "ent_targeted_deep_brain_stimulation", "ring": 2}, {"id": "ent_goal_directed_behavior", "ring": 2}, {"id": "ent_short_term_memory", "ring": 1}, {"id": "ent_patients_with_severe_disorders_of_consciousness", "ring": 2}], "edges": [{"s": "ent_motor_thalamus", "t": "ent_cortical_state", "q": "contested"}, {"s": "ent_motor_thalamus", "t": "ent_preparatory_activity", "q": "contested"}, {"s": "ent_motor_thalamus", "t": "ent_passive_relay_station", "q": "established"}, {"s": "ent_persistent_recurrent_interactions", "t": "ent_motor_preparation", "q": "proposed"}, {"s": "ent_persistent_recurrent_interactions", "t": "ent_short_term_memory", "q": "speculative"}, {"s": "ent_targeted_deep_brain_stimulation", "t": "ent_goal_directed_behavior", "q": "contested"}, {"s": "ent_targeted_deep_brain_stimulation", "t": "ent_central_thalamus", "q": "proposed"}, {"s": "ent_goal_directed_behavior", "t": "ent_patients_with_severe_disorders_of_consciousness", "q": "contested"}]}}, {"path": "brain-state-transitions", "title": "Do brain-state transitions predict cognitive flexibility?", "question": "Is the entropy of transitions between large-scale brain states a better predictor of cognitive flexibility than the time spent in any one state?", "domain": "Cognitive neuroscience", "review": "Scientific review in progress", "hypothesis_text": "Across transdiagnostic dimensions of cognitive flexibility (ASD repetitive behaviour, ADHD inattention, depressive rumination), transition-graph entropy of HMM-derived brain states during naturalistic viewing is a stronger predictor of dimensional trait variation than fractional occupancy of any single state. The reason is theoretical: flexibility is by construction a property of how the brain *moves between* configurations, not which configuration it visits most.", "core": "In resting-state fMRI, metastate-level occupancy/profile measures can show stronger behavioral prediction than the best single-state occupancy measure in the tested HCP-style framework.", "core_qualifier": "established", "papers": 4, "tiers": [0, 1], "nodes": 596, "edges": 683, "rounds": 4, "converged": false, "decisions": 162, "entities": 15, "relationships": 11, "date": "2026-12-13", "model": "gpt-5.4", "map": {"nodes": [{"id": "ent_transdiagnostic_dimensions_of_cognitive_flexibility", "ring": 2}, {"id": "ent_hmm_transitions_between_large_scale_brain_networks", "ring": 0}, {"id": "ent_metastates", "ring": 0}, {"id": "ent_metastate_transition_profiles", "ring": 2}, {"id": "ent_subject_identity", "ring": 2}, {"id": "ent_heritability", "ring": 2}, {"id": "ent_behavioural_traits", "ring": 2}, {"id": "ent_whole_brain_neural_activity", "ring": 2}, {"id": "ent_fast_transient_states", "ring": 2}, {"id": "ent_sub_second_dwell_times", "ring": 1}, {"id": "ent_meg", "ring": 2}, {"id": "ent_temporal_granularity_of_state_transitions", "ring": 1}, {"id": "ent_meaningful_neural_signal", "ring": 1}, {"id": "ent_intelligence", "ring": 2}, {"id": "ent_personality", "ring": 2}], "edges": [{"s": "ent_hmm_transitions_between_large_scale_brain_networks", "t": "ent_metastates", "q": "established"}, {"s": "ent_meg", "t": "ent_whole_brain_neural_activity", "q": "established"}, {"s": "ent_whole_brain_neural_activity", "t": "ent_fast_transient_states", "q": "proposed"}, {"s": "ent_fast_transient_states", "t": "ent_sub_second_dwell_times", "q": "proposed"}, {"s": "ent_metastate_transition_profiles", "t": "ent_behavioural_traits", "q": "proposed"}, {"s": "ent_temporal_granularity_of_state_transitions", "t": "ent_meaningful_neural_signal", "q": "speculative"}, {"s": "ent_metastate_transition_profiles", "t": "ent_subject_identity", "q": "proposed"}, {"s": "ent_metastate_transition_profiles", "t": "ent_heritability", "q": "speculative"}, {"s": "ent_transdiagnostic_dimensions_of_cognitive_flexibility", "t": "ent_behavioural_traits", "q": "speculative"}, {"s": "ent_intelligence", "t": "ent_behavioural_traits", "q": "speculative"}, {"s": "ent_personality", "t": "ent_behavioural_traits", "q": "speculative"}]}}, {"path": "cardiac-causal-scale", "title": "Is there a scale at which cardiac rotors cause spiral waves?", "question": "Do rotors drive spiral waves at every scale, or is there a macroscopic scale of peak causation beyond which they lose that power?", "domain": "Cardiac dynamics and causal emergence", "review": "Scientific review in progress", "hypothesis_text": "The rotating centers (rotors) of spiral waves in a cardiac system do not act as a universal macro-scale mechanism across all spatiotemporal scales; instead, the system exhibits a specific macroscopic scale of peak causation beyond which rotors lose their causal power to maintain spiral waves.", "core": "In the Ashikaga modified FitzHugh-Nagumo cardiac model, rotor count is not a uniformly scale-invariant positive associate of downward inter-scale information flow, while separately the Hoel framework shows that in some simple systems macro descriptions can maximize effective information and causal informativeness.", "core_qualifier": "contested", "papers": 9, "tiers": [0, 1], "nodes": 1324, "edges": 1449, "rounds": 4, "converged": false, "decisions": 163, "entities": 25, "relationships": 18, "date": "2026-12-14", "model": "gpt-5.4", "map": {"nodes": [{"id": "ent_rotors", "ring": 0}, {"id": "ent_universal_macro_scale_mechanism", "ring": 0}, {"id": "ent_number_of_rotors", "ring": 0}, {"id": "ent_downward_information_flow", "ring": 0}, {"id": "ent_healthy_ventricular_myocardium", "ring": 2}, {"id": "ent_continuous_excitable_medium", "ring": 2}, {"id": "ent_phase_singularity", "ring": 2}, {"id": "ent_defibrillation", "ring": 2}, {"id": "ent_reentrant_tachycardias", "ring": 2}, {"id": "ent_ventricular_fibrillation", "ring": 2}, {"id": "ent_macro_level", "ring": 0}, {"id": "ent_effective_information", "ring": 0}, {"id": "ent_causal_emergence", "ring": 0}, {"id": "ent_macro_mechanisms", "ring": 1}, {"id": "ent_micro_mechanisms_description", "ring": 2}, {"id": "ent_causal_capacity", "ring": 0}, {"id": "ent_macroscale_descriptions", "ring": 0}, {"id": "ent_full_microscale_description", "ring": 0}, {"id": "ent_modified_fitzhugh_nagumo_model", "ring": 2}, {"id": "ent_transfer_entropy", "ring": 2}, {"id": "ent_downward_causation_surrogate", "ring": 2}, {"id": "ent_multiple_scales", "ring": 2}, {"id": "ent_bvp_model", "ring": 2}, {"id": "ent_hodgkin_huxley_model", "ring": 2}, {"id": "ent_excitable_and_oscillatory_behavior", "ring": 2}], "edges": [{"s": "ent_rotors", "t": "ent_universal_macro_scale_mechanism", "q": "proposed"}, {"s": "ent_healthy_ventricular_myocardium", "t": "ent_continuous_excitable_medium", "q": "proposed"}, {"s": "ent_continuous_excitable_medium", "t": "ent_rotors", "q": "established"}, {"s": "ent_phase_singularity", "t": "ent_defibrillation", "q": "speculative"}, {"s": "ent_rotors", "t": "ent_reentrant_tachycardias", "q": "contested"}, {"s": "ent_reentrant_tachycardias", "t": "ent_ventricular_fibrillation", "q": "proposed"}, {"s": "ent_macro_level", "t": "ent_effective_information", "q": "established"}, {"s": "ent_effective_information", "t": "ent_causal_emergence", "q": "established"}, {"s": "ent_macro_mechanisms", "t": "ent_micro_mechanisms_description", "q": "established"}, {"s": "ent_macroscale_descriptions", "t": "ent_causal_capacity", "q": "contested"}, {"s": "ent_macroscale_descriptions", "t": "ent_full_microscale_description", "q": "established"}, {"s": "ent_transfer_entropy", "t": "ent_downward_information_flow", "q": "proposed"}, {"s": "ent_downward_information_flow", "t": "ent_downward_causation_surrogate", "q": "speculative"}, {"s": "ent_multiple_scales", "t": "ent_downward_information_flow", "q": "proposed"}, {"s": "ent_number_of_rotors", "t": "ent_downward_information_flow", "q": "contested"}, {"s": "ent_number_of_rotors", "t": "ent_downward_information_flow", "q": "contested"}, {"s": "ent_bvp_model", "t": "ent_excitable_and_oscillatory_behavior", "q": "established"}, {"s": "ent_bvp_model", "t": "ent_hodgkin_huxley_model", "q": "established"}]}}], "built": "December 14, 2026"}</script>
+<script>
+(function () {
+"use strict";
+const S = JSON.parse(document.getElementById("site").textContent);
+const SVGNS = "http://www.w3.org/2000/svg";
+function el(tag, attrs, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) { if (v === null || v === undefined || v === false) continue;
+    if (k === "class") n.className = v; else n.setAttribute(k, v); }
+  for (const k of kids.flat()) { if (k === null || k === undefined || k === false) continue;
+    n.appendChild(typeof k === "string" || typeof k === "number" ? document.createTextNode(String(k)) : k); }
+  return n;
+}
+function sv(tag, attrs, ...kids) {
+  const n = document.createElementNS(SVGNS, tag);
+  for (const [k, v] of Object.entries(attrs || {})) if (v !== null && v !== undefined) n.setAttribute(k, v);
+  for (const k of kids.flat()) if (k) n.appendChild(k);
+  return n;
+}
+const fmt = (n) => Number(n).toLocaleString("en-US");
+function short(t, n) { t = String(t || ""); if (t.length <= n) return t; const c = t.slice(0, n - 1), sp = c.lastIndexOf(" ");
+  return (sp > n * 0.6 ? c.slice(0, sp) : c).replace(/[\s,;:.]+$/, "") + "…"; }
+
+// text
+const site = S.site;
+document.getElementById("brand").textContent = site.title || "HypSynth";
+document.getElementById("subtitle").textContent = site.subtitle || "";
+document.getElementById("tagline").textContent = site.tagline || "";
+document.getElementById("status").textContent = site.status_note || "";
+document.getElementById("codenote").textContent = site.code_note || "";
+document.getElementById("team").textContent = (site.team || []).join(" · ");
+document.getElementById("aff").textContent = site.affiliation || "";
+document.getElementById("fund").textContent = site.funding ? "Supported by the " + site.funding : "";
+document.getElementById("contact").textContent = site.contact || "";
+document.getElementById("foot").textContent = `${site.title} · ${site.affiliation}`;
+document.getElementById("built").textContent = "Updated " + S.built;
+
+// hero stats
+const P = S.projects;
+const sum = (k) => P.reduce((a, p) => a + (p[k] || 0), 0);
+const stats = [[P.length, "projects"], [sum("papers"), "papers read"], [sum("nodes"), "evidence nodes, each with its passage"], [sum("decisions"), "decisions by ThalMod, each with a reason"]];
+document.getElementById("stats").append(...stats.map(([n, l]) => el("div", { class: "stat" }, el("div", { class: "n" }, fmt(n)), el("div", { class: "l" }, l))));
+
+// hero background: a quiet network
+(function net() {
+  const svg = document.getElementById("net"), W = 1200, H = 520; svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svg.setAttribute("preserveAspectRatio", "xMidYMid slice");
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const pts = Array.from({ length: 46 }, () => ({ x: 380 + rnd() * 820, y: rnd() * H }));
+  for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
+    const d = Math.hypot(pts[i].x - pts[j].x, pts[i].y - pts[j].y);
+    if (d < 120) svg.appendChild(sv("line", { x1: pts[i].x, y1: pts[i].y, x2: pts[j].x, y2: pts[j].y, stroke: "#9dc8f7", "stroke-opacity": (1 - d / 120) * 0.6, "stroke-width": 1 }));
+  }
+  for (const p of pts) svg.appendChild(sv("circle", { cx: p.x, cy: p.y, r: 1.6 + rnd() * 2.2, fill: "#cce3fd", "fill-opacity": 0.8 }));
+})();
+
+// project thumbnail: the final hypothesis map, entities by ring
+const QCOL = { established: "var(--s1)", proposed: "var(--s3)", speculative: "var(--s2)", contested: "var(--crit)" };
+function thumb(m) {
+  const W = 280, H = 240, cx = W / 2, cy = H / 2, R = [0, 58, 104];
+  const byRing = [[], [], []]; for (const n of m.nodes) byRing[Math.min(2, n.ring)].push(n.id);
+  const pos = {};
+  byRing.forEach((ids, r) => ids.forEach((id, i) => {
+    const a = (i / Math.max(1, ids.length)) * Math.PI * 2 + (r === 0 ? 0 : r * 0.6) - Math.PI / 2;
+    // the core ring grows with its size so core entities never overlap
+    const rad = r === 0 ? (ids.length > 1 ? Math.min(40, 8 + ids.length * 4) : 0) : R[r] + (r === 1 && byRing[0].length > 4 ? 10 : 0);
+    pos[id] = { x: cx + Math.cos(a) * rad * 1.18, y: cy + Math.sin(a) * rad };
+  }));
+  const svg = sv("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `Map of the refined hypothesis: ${m.nodes.length} entities, ${m.edges.length} relationships` });
+  for (const r of [R[1], R[2]]) svg.appendChild(sv("ellipse", { cx, cy, rx: r * 1.18, ry: r, fill: "none", stroke: "var(--grid)", "stroke-dasharray": "3 4" }));
+  for (const e of m.edges) { const a = pos[e.s], b = pos[e.t]; if (!a || !b) continue;
+    svg.appendChild(sv("line", { x1: a.x, y1: a.y, x2: b.x, y2: b.y, stroke: QCOL[e.q] || "var(--axis)", "stroke-width": 1.6, "stroke-opacity": 0.85 })); }
+  for (const n of m.nodes) { const p = pos[n.id];
+    svg.appendChild(sv("circle", { cx: p.x, cy: p.y, r: n.ring === 0 ? 9 : n.ring === 1 ? 6.5 : 5,
+      fill: n.ring === 0 ? "var(--ink)" : "var(--surface)", stroke: n.ring === 0 ? "var(--ink)" : "var(--s1)", "stroke-width": 1.8 })); }
+  return svg;
+}
+
+// project cards
+const cards = document.getElementById("cards");
+for (const p of P) {
+  const tiers = p.tiers.map((t) => "tier " + t).join(" + ");
+  cards.appendChild(el("a", { class: "proj", href: `projects/${p.path}/` },
+    el("div", { class: "thumb" }, thumb(p.map)),
+    el("div", { class: "body" },
+      el("div", { class: "dom" }, p.domain),
+      el("h3", {}, p.title),
+      el("p", { class: "q" }, p.question),
+      el("div", { class: "journey" },
+        el("div", { class: "side" }, el("div", { class: "k" }, "Started with"), short(p.hypothesis_text, 230)),
+        el("div", { class: "arr", "aria-hidden": "true" }, "→"),
+        el("div", { class: "side end" }, el("div", { class: "k" }, "Refined to"), short(p.core, 230))),
+      el("div", { class: "meta" },
+        el("span", { class: "chip" }, `${p.papers} papers · ${tiers}`),
+        el("span", { class: "chip" }, `${fmt(p.nodes)} evidence nodes`),
+        el("span", { class: "chip" }, `${p.entities} entities · ${p.relationships} relationships`),
+        el("span", { class: "chip " + (p.converged ? "ok" : "warn") }, p.converged ? `converged in ${p.rounds} rounds` : `${p.rounds} rounds, not converged`),
+        el("span", { class: "chip" }, p.review),
+        el("span", { class: "open" }, "Open the report →")))));
+}
+
+// theme
+document.getElementById("theme").addEventListener("click", () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  root.dataset.theme = dark ? "light" : "dark";
+});
+document.documentElement.dataset.ready = "1";
+})();
+</script>
+</body>
+</html>

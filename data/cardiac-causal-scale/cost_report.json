@@ -1,0 +1,260 @@
+{
+  "max_cost_usd": 16.0,
+  "total_cost_usd": 9.0964025,
+  "remaining_usd": 6.9035975,
+  "stages": {
+    "cross_document": {
+      "input_tokens": 2290,
+      "output_tokens": 338,
+      "cost_usd": 0.010794999999999999,
+      "calls": 1,
+      "approximate_calls": 0,
+      "cost_by_tier": {
+        "standard": 0.010794999999999999
+      },
+      "calls_by_tier": {
+        "standard": 1
+      }
+    },
+    "agent_refinement": {
+      "input_tokens": 1721340,
+      "output_tokens": 111791,
+      "cost_usd": 5.980215,
+      "calls": 12,
+      "approximate_calls": 0,
+      "cost_by_tier": {
+        "standard": 5.980215
+      },
+      "calls_by_tier": {
+        "standard": 12
+      }
+    },
+    "thalmod_decision": {
+      "input_tokens": 255444,
+      "output_tokens": 19799,
+      "cost_usd": 0.9355950000000001,
+      "calls": 4,
+      "approximate_calls": 0,
+      "cost_by_tier": {
+        "standard": 0.9355950000000001
+      },
+      "calls_by_tier": {
+        "standard": 4
+      }
+    },
+    "thalmod_synthesis": {
+      "input_tokens": 407599,
+      "output_tokens": 76720,
+      "cost_usd": 2.1697975,
+      "calls": 5,
+      "approximate_calls": 0,
+      "cost_by_tier": {
+        "standard": 2.1697975
+      },
+      "calls_by_tier": {
+        "standard": 5
+      }
+    }
+  },
+  "records": [
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2290,
+      "output_tokens": 338,
+      "cost_usd": 0.010794999999999999,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 137045,
+      "output_tokens": 9161,
+      "cost_usd": 0.48002749999999994,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 137050,
+      "output_tokens": 8417,
+      "cost_usd": 0.46888,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 137055,
+      "output_tokens": 9201,
+      "cost_usd": 0.4806525,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_decision",
+      "model": "gpt-5.4",
+      "input_tokens": 69344,
+      "output_tokens": 4856,
+      "cost_usd": 0.24620000000000003,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_synthesis",
+      "model": "gpt-5.4",
+      "input_tokens": 85367,
+      "output_tokens": 15338,
+      "cost_usd": 0.44348750000000003,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_synthesis",
+      "model": "gpt-5.4",
+      "input_tokens": 106643,
+      "output_tokens": 15374,
+      "cost_usd": 0.4972175,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 137623,
+      "output_tokens": 7829,
+      "cost_usd": 0.4614925,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 137395,
+      "output_tokens": 7724,
+      "cost_usd": 0.4593475,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 137987,
+      "output_tokens": 12033,
+      "cost_usd": 0.5254625,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_decision",
+      "model": "gpt-5.4",
+      "input_tokens": 59719,
+      "output_tokens": 4616,
+      "cost_usd": 0.21853750000000002,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_synthesis",
+      "model": "gpt-5.4",
+      "input_tokens": 68843,
+      "output_tokens": 14789,
+      "cost_usd": 0.3939425,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 145689,
+      "output_tokens": 5855,
+      "cost_usd": 0.4520475,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 145204,
+      "output_tokens": 6129,
+      "cost_usd": 0.454945,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 149302,
+      "output_tokens": 10858,
+      "cost_usd": 0.536125,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_decision",
+      "model": "gpt-5.4",
+      "input_tokens": 54808,
+      "output_tokens": 4430,
+      "cost_usd": 0.20347,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_synthesis",
+      "model": "gpt-5.4",
+      "input_tokens": 65417,
+      "output_tokens": 15304,
+      "cost_usd": 0.3931025,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 150520,
+      "output_tokens": 11840,
+      "cost_usd": 0.5539000000000001,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 150284,
+      "output_tokens": 6174,
+      "cost_usd": 0.46831999999999996,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 156186,
+      "output_tokens": 16570,
+      "cost_usd": 0.639015,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_decision",
+      "model": "gpt-5.4",
+      "input_tokens": 71573,
+      "output_tokens": 5897,
+      "cost_usd": 0.2673875,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_synthesis",
+      "model": "gpt-5.4",
+      "input_tokens": 81329,
+      "output_tokens": 15915,
+      "cost_usd": 0.4420475,
+      "approximate": false,
+      "service_tier": "standard"
+    }
+  ],
+  "dry_run": false
+}

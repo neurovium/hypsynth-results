@@ -1,0 +1,3006 @@
+{
+  "hypothesis_id": "hyp_transition_predicts_flexibility_002",
+  "hypothesis_text": "In resting-state fMRI, metastate-level occupancy/profile measures can show stronger behavioral prediction than the best single-state occupancy measure in the tested HCP-style framework. The strongest directly supported comparative claim in this corpus is the resting-state fMRI result that metastate-level occupancy/profile measures can outperform the best single-state occupancy measure in the tested HCP-style behavioral prediction framework. This corpus does not define or test transition-graph entropy, naturalistic viewing, or the specified transdiagnostic symptom dimensions, and cross-paper fractional-occupancy equivalence should not be assumed beyond the tested comparison because FO is operationalized differently across papers.\n\nMechanisms:\n\nTemporal structure may carry informative content beyond static network identity. A weak interpretive synthesis is supported across the accepted evidence: temporal granularity or transition structure may carry informative content beyond static network identity. Within the MEG framework, real-versus-control contrasts support sub-second structure that is absent in surrogate or low-pass controls. Separately, resting-state fMRI findings show that transition probabilities depend more on functional-connectivity similarity than on activation-pattern similarity. However, the corpus does not establish a unified modality-general construct or a causal link across timescales. (speculative)\n\nConditions:\n\nThe supported trait target is broad trait variation, not a validated transdiagnostic flexibility construct. The corpus supports broad behavioral and cognitive trait variation related to dynamic brain-state properties. Flexibility remains an interpretive framing only, and the corpus does not operationalize or validate a single transdiagnostic construct spanning ASD repetitive behaviour, ADHD inattention, and depressive rumination.\n\nThe main comparative and metastate claims are scoped to resting-state fMRI HMM analyses, especially the HCP dataset. The occupancy-based comparative claim and the metastate-organization findings are grounded primarily in resting-state fMRI HMM analyses, especially the large HCP group-level dataset, and should not be generalized here to naturalistic viewing or other task contexts.\n\nfractional occupancy is operationalized differently across papers, so cross-paper equivalence should not be assumed without testing a common representation in the same resting-state fMRI HMM dataset.\n\nClaims:\n\nResting-state fMRI HMM transitions are non-random and structured into two metastates, and metastate occupancy/profile summaries carry narrower person-level support. The transition-to-metastate result is the strongest structural finding in the resting-state fMRI corpus: HMM transitions among large-scale brain networks are non-random and organized into two metastates, with more within- than between-metastate cycling. Separately, metastate occupancy/profile summaries are supported as subject-specific across sessions, showing familial/heritable structure and association with broad behavioral and cognitive traits. These person-level supports come from separate analyses and apply directly to occupancy/profile summaries; the corpus does not directly test whether full transition profiles show the same person-level properties. (speculative)\n\nResting-state MEG reveals fast transient inferred HMM states with sub-second lifetimes, under qualified interpretation. In resting-state MEG HMM analyses, whole-brain activity can be decomposed into fast transient inferred states with sub-second lifetimes. Control contrasts support informative fine temporal structure within this MEG framework. Any broader link to resting-state fMRI transition organization is indirect in this corpus, explicitly non-causal across timescales, and additionally limited by the HMM mutual-exclusivity assumption when interpreting fast switching literally. (speculative)\n\n  The transient-state findings are specific to resting-state MEG HMM analyses. The fast transient-state and sub-second lifetime findings are supported specifically in resting-state MEG HMM analyses, not as a modality-general result established by this corpus.\n\nIntelligence-like and personality-like labels remain subordinate to the broader supported trait space. The accepted synthesis supports broad behavioral and cognitive trait variation as the direct target. Intelligence-like and personality-like labels are retained only as weak illustrative glosses within that broader trait space and are not separately operationalized outcomes in this corpus. Flexibility remains an interpretive framing rather than a validated construct. (speculative)\n\nGaps (what the evidence does not connect):\n\nHMM transitions between large-scale brain networks and metastates is not connected to the core (transdiagnostic dimensions of cognitive flexibility, transition-graph entropy, fractional occupancy of a single state and 1 more) by any grounded link in this corpus (a conjectured link is recorded for the scientist to check). Decision (round 1): Candidate link: transition-based summary measures such as transition-graph entropy could connect the core transition-dynamics side to metastate structure, because the graph shows non-random transitions and more within- than between-metastate cycling. This is worth checking empirically by computing subject-level transition entropy and testing whether it tracks metastate organization and predicts traits beyond single-state occupancy. The Searchlight found 3 graph path(s) of at most 4 edges between the sides, e.g. anticorrelation_may_arise_from_inability_to_transition_directly; no auditor has filed one as a connection. Conjectured link (Theoretical, round 1; not evidence): A possible link is that transition-based summary measures of HMM dynamics could connect broad brain-state transition dynamics to metastate structure more strongly than single-state occupancy does. Would be established by: Compute subject-level transition metrics such as entropy from the HMM transition matrix and test whether they predict the same behavioral traits better than single-state occupancy and whether they align with metastate organization. Conjectured link (Empirical, round 1; not evidence): A transition-based summary such as transition-graph entropy could relate to metastate structure because non-random within- versus between-metastate cycling constrains transition diversity. Would be established by: Compute subject-level transition-graph entropy from HMM transition sequences or matrices and test whether it varies systematically with within-versus-between metastate cycling and predicts traits beyond single-state occupancy.\n\nwhole-brain neural activity, fast transient states, sub-second dwell times and 3 more is not connected to the core (HMM transitions between large-scale brain networks and metastates) by any grounded link in this corpus (no link could be established from this corpus). Decision (round 1): No auditor supplied a grounded conjectured bridge here, and the current graph does not join the core claim components to whole-brain neural activity / fast transient states / sub-second dwell times in a way that bears directly on the proposed predictor comparison. The Searchlight paths are only pointers, not evidence.\n\ntemporal granularity of state transitions and meaningful neural signal is not connected to the core (transdiagnostic dimensions of cognitive flexibility, transition-graph entropy, fractional occupancy of a single state and 1 more) by any grounded link in this corpus (a conjectured link is recorded for the scientist to check). Decision (round 1): Candidate link: fine temporal granularity may be one mechanism by which transition structure carries behaviorally relevant information beyond occupancy. The graph supports meaningful sub-second timing structure in MEG and behavioral relevance of occupancy/metastate measures in fMRI, so testing whether timing metrics add predictive value is a worthwhile next step, though unestablished here. The Searchlight found 3 graph path(s) of at most 4 edges between the sides, e.g. brain_transitions_stochastic_not_random; no auditor has filed one as a connection. Conjectured link (Methodology, round 1; not evidence): Sub-second temporal granularity observed in MEG may be the electrophysiological substrate of the slower transition structure and metastate organization observed in fMRI. Would be established by: Concurrent or matched MEG-fMRI HMM analyses showing that subjects or conditions with stronger fast transition structure in MEG also show corresponding metastate organization in fMRI. Conjectured link (Theoretical, round 1; not evidence): A possible link is that fine temporal granularity may be one mechanism by which transition structure carries behaviorally relevant information beyond occupancy. Would be established by: Test whether individual differences in transition timing metrics or state-sequence irregularity explain behavioral variance beyond occupancy or metastate membership alone. Conjectured link (Empirical, round 1; not evidence): Fine temporal granularity might be behaviorally meaningful if subjects with different transition timing statistics also differ in trait-related occupancy or behavioral scores. Would be established by: Measure subject-level timing metrics such as dwell times or transition-rate dispersion and compare their trait-prediction performance against occupancy measures in the same subjects.\n\nbroad behavioral and cognitive trait variation, metastate occupancy/profile measures, subject identity and 4 more is not connected to the core (transition-graph entropy and fractional occupancy of a single state) by any grounded link in this corpus (a conjectured link is recorded for the scientist to check). Decision (round 2): Candidate link: subject-level FO formulations may bridge the single-state occupancy side to the broader metastate/trait side at the occupancy-summary level rather than via transition-graph entropy. This is worth checking because the graph already directly links single-state FO to behavior and separately links metastate occupancy/profile measures to subject specificity, heritability, and traits; however, FO is operationalized differently across papers, so a common FO representation should be tested in the same resting-state fMRI HMM dataset. The Searchlight found 3 graph path(s) of at most 4 edges between the sides, e.g. fo_estimates_averaged_state_probabilities; no auditor has filed one as a connection. Conjectured link (Methodology, round 2; not evidence): Subject-level transition features derived from HMM transition matrices could explain additional behavioral and heritable variation beyond occupancy/profile summaries. Would be established by: Compute subject-level transition metrics from the HMM transition matrices or sequences in the same subjects, then test whether they predict behavioral traits or familial similarity beyond single-state and metastate occupancy/profile measures. Conjectured link (Theoretical, round 2; not evidence): A subject-level transition-summary metric derived from the transition matrix, distinct from occupancy, could relate to the same behavioral and heritable variation already shown for occupancy/profile measures. Would be established by: Compute subject-level transition metrics from transition matrices or sequences and test whether they predict behavioral traits or familial similarity beyond metastate occupancy/profile measures. Conjectured link (Empirical, round 2; not evidence): Subject-level FO formulations may bridge the single-state occupancy side to the broader metastate/trait side, but only at the occupancy-summary level rather than via transition-graph entropy. Would be established by: In the same resting-state fMRI HMM dataset, compute both single-state FO and metastate occupancy/profile from the same FO definition and test whether metastate summaries explain subject specificity, familial structure, or behavioral variance beyond any single-state FO measure.\n\nOpen questions:\n\nDo subject-level transition features such as transition-graph entropy link metastate structure to trait prediction beyond occupancy/profile measures? A candidate bridge remains unestablished: transition-based summary measures such as transition-graph entropy could connect the transition-dynamics side of the hypothesis to metastate structure, because the graph shows non-random transitions and more within- than between-metastate cycling. This should be tested empirically by computing subject-level transition entropy and examining whether it tracks metastate organization and predicts traits beyond single-state occupancy.\n\nDoes fine temporal granularity add predictive value beyond occupancy-based measures? A candidate bridge remains unestablished: fine temporal granularity may be one mechanism by which transition structure carries behaviorally relevant information beyond occupancy. The graph supports meaningful sub-second timing structure in MEG and behavioral relevance of occupancy/metastate measures in fMRI, but whether timing metrics add predictive value is not established here.\n\nCan a common fractional-occupancy formulation bridge the single-state occupancy side to the broader metastate and trait findings? A candidate bridge remains worth testing at the occupancy-summary level rather than via transition-graph entropy. The graph directly links single-state fractional occupancy to behavior and separately links metastate occupancy/profile measures to subject specificity, heritability, and broad trait associations, but fractional occupancy is operationalized differently across papers. A common FO representation should therefore be tested in the same resting-state fMRI HMM dataset.",
+  "key_claims": [
+    {
+      "claim_text": "HMM transitions between large-scale brain networks are non-random and structured into metastates, and metastate-transition profiles are subject-specific, heritable, and predict behavioural traits including intelligence and personality",
+      "source_paper": "Vidaurre, Smith & Woolrich 2017, PNAS, doi:10.1073/pnas.1705120114",
+      "source_section": "Results — behavioural prediction and heritability of metastate profiles"
+    },
+    {
+      "claim_text": "Whole-brain neural activity organises into fast transient states with sub-second dwell times in MEG, demonstrating that the temporal granularity of state transitions—not just static network identity—is a meaningful neural signal",
+      "source_paper": "Baker et al. 2014, eLife, doi:10.7554/eLife.01867",
+      "source_section": "Results — characterisation of fast transient networks"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_0",
+      "text": "In resting-state fMRI, metastate-level occupancy/profile measures can show stronger behavioral prediction than the best single-state occupancy measure in the tested HCP-style prediction framework; this corpus does not define or test transition-graph entropy, naturalistic viewing, or the specified transdiagnostic symptom dimensions, and the claim should not imply cross-paper fractional-occupancy equivalence beyond the tested comparison.",
+      "qualifier": "established",
+      "provenance": [],
+      "history": [
+        {
+          "edit_id": "thalmod_1_claim_0",
+          "op": "modify_claim",
+          "claim_id": "claim_0",
+          "new_text": "In resting-state fMRI, metastate-level occupancy/profile measures show stronger behavioral prediction than any single-state occupancy measure; this corpus does not establish transition-graph entropy, naturalistic viewing, or specific transdiagnostic symptom dimensions such as ASD repetitive behaviour, ADHD inattention, and depressive rumination.",
+          "new_qualifier": "established",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "metastate_prediction_higher_than_single_states",
+            "fractional_occupancy_behavior_relationship",
+            "hcp_resting_state_fmri_820_subjects",
+            "resting_state_fmri_hcp_820_subjects"
+          ],
+          "confidence": 0.5,
+          "iteration": 1,
+          "created_at": "2026-12-13T22:16:07.934731"
+        },
+        {
+          "edit_id": "thalmod_2_claim_0",
+          "op": "modify_claim",
+          "claim_id": "claim_0",
+          "new_text": "In resting-state fMRI, metastate-level occupancy/profile measures can show stronger behavioral prediction than any single-state occupancy measure; this corpus does not define or test transition-graph entropy, naturalistic viewing, or the specified transdiagnostic symptom dimensions.",
+          "new_qualifier": "established",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "metastate_prediction_higher_than_single_states",
+            "fractional_occupancy_behavior_relationship",
+            "hcp_resting_state_fmri_820_subjects",
+            "resting_state_fmri_hcp_820_subjects"
+          ],
+          "confidence": 0.5,
+          "iteration": 2,
+          "created_at": "2026-12-13T22:23:55.389380"
+        },
+        {
+          "edit_id": "thalmod_3_claim_0",
+          "op": "modify_claim",
+          "claim_id": "claim_0",
+          "new_text": "In resting-state fMRI, metastate-level occupancy/profile measures can show stronger behavioral prediction than the best single-state occupancy measure in the tested HCP-style prediction framework; this corpus does not define or test transition-graph entropy, naturalistic viewing, or the specified transdiagnostic symptom dimensions.",
+          "new_qualifier": "established",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "metastate_prediction_higher_than_single_states",
+            "fractional_occupancy_behavior_relationship",
+            "hcp_resting_state_fmri_820_subjects",
+            "resting_state_fmri_hcp_820_subjects",
+            "metastate_r2_vs_best_state_null_hypothesis"
+          ],
+          "confidence": 0.5,
+          "iteration": 3,
+          "created_at": "2026-12-13T22:30:59.249788"
+        },
+        {
+          "edit_id": "thalmod_4_claim_0",
+          "op": "modify_claim",
+          "claim_id": "claim_0",
+          "new_text": "In resting-state fMRI, metastate-level occupancy/profile measures can show stronger behavioral prediction than the best single-state occupancy measure in the tested HCP-style prediction framework; this corpus does not define or test transition-graph entropy, naturalistic viewing, or the specified transdiagnostic symptom dimensions, and the claim should not imply cross-paper fractional-occupancy equivalence beyond the tested comparison.",
+          "new_qualifier": "established",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "metastate_prediction_higher_than_single_states",
+            "fractional_occupancy_behavior_relationship",
+            "hcp_resting_state_fmri_820_subjects",
+            "resting_state_fmri_hcp_820_subjects",
+            "metastate_r2_vs_best_state_null_hypothesis",
+            "fo_estimates_averaged_state_probabilities",
+            "hard_classification_for_summary_statistics"
+          ],
+          "confidence": 0.5,
+          "iteration": 4,
+          "created_at": "2026-12-13T22:36:43.739606"
+        }
+      ],
+      "relationship_ids": [
+        "rel_5"
+      ],
+      "supporting_nodes": [
+        "metastate_prediction_higher_than_single_states",
+        "fractional_occupancy_behavior_relationship",
+        "hcp_resting_state_fmri_820_subjects",
+        "resting_state_fmri_hcp_820_subjects",
+        "metastate_r2_vs_best_state_null_hypothesis",
+        "fo_estimates_averaged_state_probabilities",
+        "hard_classification_for_summary_statistics"
+      ],
+      "merged_from": [],
+      "confidence": 8,
+      "confidence_reason": "Direct head-to-head comparison in a large HCP dataset supports this occupancy-based comparative claim, but it remains limited to the tested framework and qualified by cross-paper FO differences."
+    },
+    {
+      "claim_id": "claim_1a",
+      "text": "In resting-state fMRI, HMM transitions between large-scale brain networks are non-random and structured into two metastates, with more within- than between-metastate cycling.",
+      "qualifier": "established",
+      "provenance": [],
+      "history": [
+        {
+          "edit_id": "thalmod_2_claim_1a",
+          "op": "merge_claims",
+          "claim_id": "claim_1a",
+          "new_text": "In resting-state fMRI, HMM transitions between large-scale brain networks are non-random and structured into two metastates, with more within- than between-metastate cycling.",
+          "new_qualifier": "established",
+          "merge_with": "claim_1",
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "hierarchical_organization_two_metastates",
+            "within_metastate_cycling",
+            "temporal_hierarchy_two_metastates",
+            "hmm_reveals_hierarchical_structure",
+            "transition_probabilities_not_random",
+            "brain_transitions_stochastic_not_random",
+            "two_metastates_revealed",
+            "hierarchical_clustering_confirms_metastates"
+          ],
+          "confidence": 0.5,
+          "iteration": 2,
+          "created_at": "2026-12-13T22:23:55.389537"
+        },
+        {
+          "edit_id": "thalmod_3_claim_1a",
+          "op": "modify_claim",
+          "claim_id": "claim_1a",
+          "new_text": "In resting-state fMRI, HMM transitions between large-scale brain networks are non-random and structured into two metastates, with more within- than between-metastate cycling.",
+          "new_qualifier": "established",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "hierarchical_organization_two_metastates",
+            "within_metastate_cycling",
+            "temporal_hierarchy_two_metastates",
+            "hmm_reveals_hierarchical_structure",
+            "transition_probabilities_not_random",
+            "brain_transitions_stochastic_not_random",
+            "two_metastates_revealed",
+            "hierarchical_clustering_confirms_metastates",
+            "hmm_transition_probability_matrix"
+          ],
+          "confidence": 0.5,
+          "iteration": 3,
+          "created_at": "2026-12-13T22:30:59.249893"
+        },
+        {
+          "edit_id": "thalmod_4_claim_1a",
+          "op": "modify_claim",
+          "claim_id": "claim_1a",
+          "new_text": "In resting-state fMRI, HMM transitions between large-scale brain networks are non-random and structured into two metastates, with more within- than between-metastate cycling.",
+          "new_qualifier": "established",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "hierarchical_organization_two_metastates",
+            "within_metastate_cycling",
+            "temporal_hierarchy_two_metastates",
+            "hmm_reveals_hierarchical_structure",
+            "transition_probabilities_not_random",
+            "brain_transitions_stochastic_not_random",
+            "two_metastates_revealed",
+            "hierarchical_clustering_confirms_metastates",
+            "hmm_transition_probability_matrix"
+          ],
+          "confidence": 0.5,
+          "iteration": 4,
+          "created_at": "2026-12-13T22:36:43.739704"
+        }
+      ],
+      "relationship_ids": [
+        "rel_2"
+      ],
+      "supporting_nodes": [
+        "hierarchical_organization_two_metastates",
+        "within_metastate_cycling",
+        "temporal_hierarchy_two_metastates",
+        "hmm_reveals_hierarchical_structure",
+        "transition_probabilities_not_random",
+        "brain_transitions_stochastic_not_random",
+        "two_metastates_revealed",
+        "hierarchical_clustering_confirms_metastates",
+        "hmm_transition_probability_matrix"
+      ],
+      "merged_from": [],
+      "confidence": 8,
+      "confidence_reason": "Strong within-paper convergence from transition-matrix community discovery and FO-correlation clustering supports the claim at resting-state fMRI scope."
+    },
+    {
+      "claim_id": "claim_1b",
+      "text": "In resting-state fMRI, metastate occupancy/profile summaries are supported as subject-specific across sessions, showing familial/heritable structure and association with broad behavioral and cognitive traits; these supports come from separate analyses and apply directly to occupancy/profile summaries, and the corpus does not directly test whether full transition profiles show the same person-level properties.",
+      "qualifier": "proposed",
+      "provenance": [],
+      "history": [
+        {
+          "edit_id": "thalmod_2_claim_1b",
+          "op": "merge_claims",
+          "claim_id": "claim_1b",
+          "new_text": "In resting-state fMRI, metastate occupancy/profile measures, more directly than full transition profiles, are subject-specific across sessions, show familial/heritable structure, and are associated with broad behavioral and cognitive traits.",
+          "new_qualifier": "proposed",
+          "merge_with": "claim_1",
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "metastate_occupancy_subject_specific",
+            "metastate_fos_consistent_across_sessions",
+            "new_session_metastate_occupancy_predicted",
+            "familial_gradient_metastate_profile_similarity",
+            "metastate_profile_heritability",
+            "metastate_occupancy_heritable",
+            "time_spent_in_metastates_associated_with_behavioral_traits",
+            "metastate_occupancy_predicted_by_behavior",
+            "fractional_occupancy_behavior_relationship",
+            "metastate_prediction_higher_than_single_states"
+          ],
+          "confidence": 0.5,
+          "iteration": 2,
+          "created_at": "2026-12-13T22:23:55.389703"
+        },
+        {
+          "edit_id": "thalmod_3_claim_1b",
+          "op": "modify_claim",
+          "claim_id": "claim_1b",
+          "new_text": "In resting-state fMRI, metastate occupancy/profile measures are supported as subject-specific across sessions, showing familial/heritable structure and association with broad behavioral and cognitive traits; these person-level findings are shown directly for occupancy/profile summaries, not for full transition profiles.",
+          "new_qualifier": "proposed",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "metastate_occupancy_subject_specific",
+            "metastate_fos_consistent_across_sessions",
+            "new_session_metastate_occupancy_predicted",
+            "familial_gradient_metastate_profile_similarity",
+            "metastate_profile_heritability",
+            "metastate_occupancy_heritable",
+            "time_spent_in_metastates_associated_with_behavioral_traits",
+            "metastate_occupancy_predicted_by_behavior",
+            "fractional_occupancy_behavior_relationship",
+            "metastate_prediction_higher_than_single_states",
+            "related_subjects_more_similar_metastate_profiles"
+          ],
+          "confidence": 0.5,
+          "iteration": 3,
+          "created_at": "2026-12-13T22:30:59.250009"
+        },
+        {
+          "edit_id": "thalmod_4_claim_1b",
+          "op": "modify_claim",
+          "claim_id": "claim_1b",
+          "new_text": "In resting-state fMRI, metastate occupancy/profile summaries are supported as subject-specific across sessions, showing familial/heritable structure and association with broad behavioral and cognitive traits; these supports come from separate analyses and apply directly to occupancy/profile summaries, and the corpus does not directly test whether full transition profiles show the same person-level properties.",
+          "new_qualifier": "proposed",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "metastate_occupancy_subject_specific",
+            "metastate_fos_consistent_across_sessions",
+            "new_session_metastate_occupancy_predicted",
+            "familial_gradient_metastate_profile_similarity",
+            "metastate_profile_heritability",
+            "metastate_occupancy_heritable",
+            "time_spent_in_metastates_associated_with_behavioral_traits",
+            "metastate_occupancy_predicted_by_behavior",
+            "fractional_occupancy_behavior_relationship",
+            "metastate_prediction_higher_than_single_states",
+            "related_subjects_more_similar_metastate_profiles",
+            "transition_probabilities_vary_across_subjects"
+          ],
+          "confidence": 0.5,
+          "iteration": 4,
+          "created_at": "2026-12-13T22:36:43.739808"
+        }
+      ],
+      "relationship_ids": [
+        "rel_3",
+        "rel_4",
+        "rel_5"
+      ],
+      "supporting_nodes": [
+        "metastate_occupancy_subject_specific",
+        "metastate_fos_consistent_across_sessions",
+        "new_session_metastate_occupancy_predicted",
+        "familial_gradient_metastate_profile_similarity",
+        "metastate_profile_heritability",
+        "metastate_occupancy_heritable",
+        "time_spent_in_metastates_associated_with_behavioral_traits",
+        "metastate_occupancy_predicted_by_behavior",
+        "fractional_occupancy_behavior_relationship",
+        "metastate_prediction_higher_than_single_states",
+        "related_subjects_more_similar_metastate_profiles",
+        "transition_probabilities_vary_across_subjects"
+      ],
+      "merged_from": [],
+      "confidence": 6,
+      "confidence_reason": "Each component is supported, but they come from heterogeneous analyses within one paper and the contrast with full transition profiles is only a scope limit, not a tested negative comparison."
+    },
+    {
+      "claim_id": "claim_2",
+      "text": "In resting-state MEG HMM analyses, whole-brain activity can be decomposed into fast transient inferred states with sub-second lifetimes. Control contrasts support informative fine temporal structure within this MEG framework; any broader link to resting-state fMRI transition organization is indirect in this corpus, explicitly non-causal across timescales, and additionally limited by the HMM mutual-exclusivity assumption when interpreting fast switching literally.",
+      "qualifier": "speculative",
+      "provenance": [
+        {
+          "source_paper": "Baker et al. 2014, eLife, doi:10.7554/eLife.01867",
+          "source_section": "Results — characterisation of fast transient networks",
+          "passage": null,
+          "tier": 0
+        }
+      ],
+      "history": [
+        {
+          "edit_id": "thalmod_1_claim_2",
+          "op": "modify_claim",
+          "claim_id": "claim_2",
+          "new_text": "In resting-state MEG, whole-brain activity can be organized into fast transient HMM states with sub-second lifetimes, supporting the view that temporal transition structure carries informative neural content beyond static network identity, although lifetime interpretation is qualified by the HMM mutual-exclusivity assumption.",
+          "new_qualifier": "proposed",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "resting_state_meg_recording",
+            "short_lived_states_identified",
+            "transient_brain_states_100_200_ms",
+            "state_life_times_100_to_200_ms",
+            "resting_state_networks_stable_100_to_200_ms",
+            "sub_second_temporal_dynamics_200_400_ms",
+            "real_data_contrast_with_control",
+            "time_scales_absent_in_surrogates",
+            "transition_probability_depends_on_fc_similarity",
+            "transition_probability_weakly_depends_on_activation_similarity",
+            "caution_interpreting_fast_switching",
+            "mutual_exclusivity_may_be_oversimplification"
+          ],
+          "confidence": 0.5,
+          "iteration": 1,
+          "created_at": "2026-12-13T22:16:07.935160"
+        },
+        {
+          "edit_id": "thalmod_2_claim_2",
+          "op": "modify_claim",
+          "claim_id": "claim_2",
+          "new_text": "In resting-state MEG HMM analyses, whole-brain activity can be decomposed into fast transient inferred states with sub-second lifetimes. Control contrasts support informative fine temporal structure, but interpretation of these lifetimes and of broader transition-structure significance is qualified by the HMM mutual-exclusivity assumption and by the indirectness of some cross-modal links.",
+          "new_qualifier": "speculative",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "resting_state_meg_recording",
+            "short_lived_states_identified",
+            "transient_brain_states_100_200_ms",
+            "state_life_times_100_to_200_ms",
+            "resting_state_networks_stable_100_to_200_ms",
+            "sub_second_temporal_dynamics_200_400_ms",
+            "real_data_contrast_with_control",
+            "time_scales_absent_in_surrogates",
+            "transition_probability_depends_on_fc_similarity",
+            "transition_probability_weakly_depends_on_activation_similarity",
+            "caution_interpreting_fast_switching",
+            "mutual_exclusivity_may_be_oversimplification",
+            "causal_link_between_timescales_not_established",
+            "fast_within_state_timescale_limits_cross_network_insight"
+          ],
+          "confidence": 0.5,
+          "iteration": 2,
+          "created_at": "2026-12-13T22:23:55.389973"
+        },
+        {
+          "edit_id": "thalmod_3_claim_2",
+          "op": "modify_claim",
+          "claim_id": "claim_2",
+          "new_text": "In resting-state MEG HMM analyses, whole-brain activity can be decomposed into fast transient inferred states with sub-second lifetimes. Control contrasts support informative fine temporal structure within this MEG framework; any broader link to fMRI transition organization remains indirect and explicitly non-causal in this corpus.",
+          "new_qualifier": "speculative",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "resting_state_meg_recording",
+            "short_lived_states_identified",
+            "transient_brain_states_100_200_ms",
+            "state_life_times_100_to_200_ms",
+            "resting_state_networks_stable_100_to_200_ms",
+            "sub_second_temporal_dynamics_200_400_ms",
+            "real_data_contrast_with_control",
+            "time_scales_absent_in_surrogates",
+            "transition_probability_depends_on_fc_similarity",
+            "transition_probability_weakly_depends_on_activation_similarity",
+            "caution_interpreting_fast_switching",
+            "mutual_exclusivity_may_be_oversimplification",
+            "causal_link_between_timescales_not_established",
+            "fast_within_state_timescale_limits_cross_network_insight"
+          ],
+          "confidence": 0.5,
+          "iteration": 3,
+          "created_at": "2026-12-13T22:30:59.250179"
+        },
+        {
+          "edit_id": "thalmod_4_claim_2",
+          "op": "modify_claim",
+          "claim_id": "claim_2",
+          "new_text": "In resting-state MEG HMM analyses, whole-brain activity can be decomposed into fast transient inferred states with sub-second lifetimes. Control contrasts support informative fine temporal structure within this MEG framework; any broader link to resting-state fMRI transition organization is indirect in this corpus, explicitly non-causal across timescales, and additionally limited by the HMM mutual-exclusivity assumption when interpreting fast switching literally.",
+          "new_qualifier": "speculative",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "resting_state_meg_recording",
+            "short_lived_states_identified",
+            "transient_brain_states_100_200_ms",
+            "state_life_times_100_to_200_ms",
+            "resting_state_networks_stable_100_to_200_ms",
+            "sub_second_temporal_dynamics_200_400_ms",
+            "real_data_contrast_with_control",
+            "time_scales_absent_in_surrogates",
+            "transition_probability_depends_on_fc_similarity",
+            "transition_probability_weakly_depends_on_activation_similarity",
+            "caution_interpreting_fast_switching",
+            "mutual_exclusivity_may_be_oversimplification",
+            "causal_link_between_timescales_not_established",
+            "fast_within_state_timescale_limits_cross_network_insight"
+          ],
+          "confidence": 0.5,
+          "iteration": 4,
+          "created_at": "2026-12-13T22:36:43.739957"
+        }
+      ],
+      "relationship_ids": [
+        "rel_10",
+        "rel_6",
+        "rel_7",
+        "rel_8"
+      ],
+      "supporting_nodes": [
+        "resting_state_meg_recording",
+        "short_lived_states_identified",
+        "transient_brain_states_100_200_ms",
+        "state_life_times_100_to_200_ms",
+        "resting_state_networks_stable_100_to_200_ms",
+        "sub_second_temporal_dynamics_200_400_ms",
+        "real_data_contrast_with_control",
+        "time_scales_absent_in_surrogates",
+        "transition_probability_depends_on_fc_similarity",
+        "transition_probability_weakly_depends_on_activation_similarity",
+        "caution_interpreting_fast_switching",
+        "mutual_exclusivity_may_be_oversimplification",
+        "causal_link_between_timescales_not_established",
+        "fast_within_state_timescale_limits_cross_network_insight"
+      ],
+      "merged_from": [],
+      "confidence": 4,
+      "confidence_reason": "The within-MEG result is direct, but the broader temporal-structure synthesis is cross-modal, model-dependent, limited by small MEG sample size, and explicitly blocked from stronger causal interpretation."
+    },
+    {
+      "claim_id": "claim_4",
+      "text": "The broad-trait framing is directly supported, while intelligence-like and personality-like labels remain only weak illustrative glosses on a broader behavioral/cognitive trait space and are not separately operationalized outcomes in this corpus; flexibility remains an interpretive framing rather than a validated construct.",
+      "qualifier": "proposed",
+      "provenance": [],
+      "history": [
+        {
+          "edit_id": "thalmod_2_claim_4",
+          "op": "add_claim",
+          "claim_id": "claim_4",
+          "new_text": "The broad-trait framing is directly supported, while intelligence-like and personality-like labels remain only illustrative subtypes within that broader trait space.",
+          "new_qualifier": "speculative",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "time_in_network_and_metastate_related_to_cognitive_traits",
+            "coordination_patterns_provide_flexibility",
+            "timevarying_fc_reveals_flexibility",
+            "cognitive_metastate_occupancy_positive_traits",
+            "positive_traits_correlate_higher_order_cognitive_metastate_fo"
+          ],
+          "confidence": 0.5,
+          "iteration": 2,
+          "created_at": "2026-12-13T22:23:55.390099"
+        },
+        {
+          "edit_id": "thalmod_3_claim_4",
+          "op": "modify_claim",
+          "claim_id": "claim_4",
+          "new_text": "The broad-trait framing is directly supported, while intelligence-like and personality-like labels remain only weak illustrative glosses on a broader behavioral/cognitive trait space and are not separately operationalized outcomes in this corpus.",
+          "new_qualifier": "proposed",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "time_in_network_and_metastate_related_to_cognitive_traits",
+            "coordination_patterns_provide_flexibility",
+            "timevarying_fc_reveals_flexibility",
+            "cognitive_metastate_occupancy_positive_traits",
+            "positive_traits_correlate_higher_order_cognitive_metastate_fo"
+          ],
+          "confidence": 0.5,
+          "iteration": 3,
+          "created_at": "2026-12-13T22:30:59.250253"
+        },
+        {
+          "edit_id": "thalmod_4_claim_4",
+          "op": "modify_claim",
+          "claim_id": "claim_4",
+          "new_text": "The broad-trait framing is directly supported, while intelligence-like and personality-like labels remain only weak illustrative glosses on a broader behavioral/cognitive trait space and are not separately operationalized outcomes in this corpus; flexibility remains an interpretive framing rather than a validated construct.",
+          "new_qualifier": "proposed",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "time_in_network_and_metastate_related_to_cognitive_traits",
+            "coordination_patterns_provide_flexibility",
+            "timevarying_fc_reveals_flexibility",
+            "cognitive_metastate_occupancy_positive_traits",
+            "positive_traits_correlate_higher_order_cognitive_metastate_fo"
+          ],
+          "confidence": 0.5,
+          "iteration": 4,
+          "created_at": "2026-12-13T22:36:43.740025"
+        }
+      ],
+      "relationship_ids": [
+        "rel_9",
+        "rel_11",
+        "rel_12"
+      ],
+      "supporting_nodes": [
+        "time_in_network_and_metastate_related_to_cognitive_traits",
+        "coordination_patterns_provide_flexibility",
+        "timevarying_fc_reveals_flexibility",
+        "cognitive_metastate_occupancy_positive_traits",
+        "positive_traits_correlate_higher_order_cognitive_metastate_fo"
+      ],
+      "merged_from": [],
+      "confidence": 5,
+      "confidence_reason": "Broad trait association is grounded, whereas intelligence-like, personality-like, and flexibility labels are indirect and interpretive rather than separately operationalized."
+    }
+  ],
+  "domain": "neuroscience / individual differences / dimensional psychopathology",
+  "tier_config": {
+    "max_tier_depth": 2,
+    "max_papers_per_tier": 2
+  },
+  "version": 4,
+  "created_at": "2026-12-13T21:51:27.166273",
+  "entities": [
+    {
+      "entity_id": "ent_transdiagnostic_dimensions_of_cognitive_flexibility",
+      "name": "broad behavioral and cognitive trait variation",
+      "description": "Broad behavioral and cognitive trait variation related to dynamic brain-state properties; this corpus does not operationalize a validated single transdiagnostic flexibility construct spanning ASD repetitive behaviour, ADHD inattention, and depressive rumination.",
+      "evidence_nodes": [
+        "time_in_network_and_metastate_related_to_cognitive_traits",
+        "cross_subject_variability_related_to_behavior",
+        "time_spent_in_metastates_associated_with_behavioral_traits",
+        "cognitive_metastate_occupancy_positive_traits",
+        "positive_traits_correlate_higher_order_cognitive_metastate_fo",
+        "coordination_patterns_provide_flexibility",
+        "timevarying_fc_reveals_flexibility"
+      ],
+      "olog_label": "a broad behavioral and cognitive trait variation"
+    },
+    {
+      "entity_id": "ent_hmm_transitions_between_large_scale_brain_networks",
+      "name": "HMM transitions between large-scale brain networks",
+      "description": "HMM-inferred transitions among large-scale brain networks in resting-state fMRI, especially the HCP analysis, with non-random structured transition probabilities and metastate organization.",
+      "evidence_nodes": [
+        "hmm_transition_probability_matrix",
+        "transition_probabilities_not_random",
+        "brain_transitions_stochastic_not_random",
+        "nonrandom_network_transitions",
+        "hierarchical_organization_two_metastates",
+        "within_metastate_cycling",
+        "two_metastates_revealed"
+      ],
+      "olog_label": "an HMM transition between large-scale brain networks"
+    },
+    {
+      "entity_id": "ent_metastates",
+      "name": "metastates",
+      "description": "Two higher-order metastates in resting-state fMRI, supported by convergent transition-matrix community analysis and FO-correlation clustering; not established here as a modality-general construct.",
+      "evidence_nodes": [
+        "hierarchical_organization_two_metastates",
+        "temporal_hierarchy_two_metastates",
+        "within_metastate_cycling",
+        "hierarchical_metastate_organization",
+        "hierarchy_of_two_metastates",
+        "two_metastates_revealed",
+        "hierarchical_clustering_confirms_metastates"
+      ],
+      "olog_label": "a metastate"
+    },
+    {
+      "entity_id": "ent_metastate_transition_profiles",
+      "name": "metastate occupancy/profile measures",
+      "description": "Subject-level metastate occupancy/profile summaries; the graph supports these occupancy/profile summaries more directly than full metastate-transition profiles.",
+      "evidence_nodes": [
+        "metastate_occupancy_subject_specific",
+        "metastate_fos_consistent_across_sessions",
+        "new_session_metastate_occupancy_predicted",
+        "familial_gradient_metastate_profile_similarity",
+        "related_subjects_more_similar_metastate_profiles",
+        "metastate_profile_heritability",
+        "metastate_occupancy_heritable",
+        "metastate_occupancy_predicted_by_behavior",
+        "time_spent_in_metastates_associated_with_behavioral_traits"
+      ],
+      "olog_label": "a metastate occupancy/profile measure"
+    },
+    {
+      "entity_id": "ent_subject_identity",
+      "name": "subject identity",
+      "description": "The individual person whose metastate occupancy/profile summaries are measured; strongest support is for subject-specificity of occupancy/profile summaries across sessions.",
+      "evidence_nodes": [
+        "metastate_occupancy_subject_specific",
+        "metastate_fos_consistent_across_sessions",
+        "new_session_metastate_occupancy_predicted",
+        "related_subjects_more_similar_metastate_profiles",
+        "time_in_network_and_metastate_subject_specific",
+        "transition_probabilities_vary_across_subjects"
+      ],
+      "olog_label": "a subject identity"
+    },
+    {
+      "entity_id": "ent_heritability",
+      "name": "heritability",
+      "description": "Familial/heritable structure of state/metastate occupancy/profile measures in the family-structured resting-state fMRI dataset; not directly shown for transition-graph-like metrics.",
+      "evidence_nodes": [
+        "metastate_profile_heritability",
+        "metastate_occupancy_heritable",
+        "states_and_metastates_fo_highly_heritable",
+        "time_in_network_and_metastate_heritable",
+        "familial_gradient_metastate_profile_similarity",
+        "related_subjects_more_similar_metastate_profiles"
+      ],
+      "olog_label": "a heritability pattern"
+    },
+    {
+      "entity_id": "ent_behavioural_traits",
+      "name": "behavioral and cognitive traits",
+      "description": "A broad behavioral and cognitive trait space associated with dynamic state/metastate properties in resting-state fMRI; the evidence does not require subdivision into distinct validated intelligence or personality constructs.",
+      "evidence_nodes": [
+        "behavioural_traits_predict_states_and_metastates",
+        "fractional_occupancy_behavior_relationship",
+        "metastate_occupancy_predicted_by_behavior",
+        "time_spent_in_metastates_associated_with_behavioral_traits",
+        "time_in_network_and_metastate_related_to_cognitive_traits",
+        "cognitive_metastate_occupancy_positive_traits",
+        "positive_traits_correlate_higher_order_cognitive_metastate_fo"
+      ],
+      "olog_label": "a behavioral and cognitive trait"
+    },
+    {
+      "entity_id": "ent_whole_brain_neural_activity",
+      "name": "whole-brain neural activity",
+      "description": "Resting-state whole-brain neural activity examined within MEG HMM analyses, with scope restricted to that small-sample modality/model context.",
+      "evidence_nodes": [
+        "resting_state_meg_recording",
+        "whole_brain_activity_distinct_connectivity_patterns",
+        "short_lived_states_identified",
+        "study_identifies_transient_networks",
+        "hmm_methodology_inferring_discrete_brain_states"
+      ],
+      "olog_label": "a whole-brain neural activity"
+    },
+    {
+      "entity_id": "ent_fast_transient_states",
+      "name": "fast transient states",
+      "description": "Model-inferred fast transient states within resting-state MEG HMM analyses; these are inferred HMM states, not independently validated physiological states outside that model context.",
+      "evidence_nodes": [
+        "short_lived_states_identified",
+        "transient_brain_states_100_200_ms",
+        "whole_brain_activity_distinct_connectivity_patterns",
+        "study_identifies_transient_networks"
+      ],
+      "olog_label": "a fast transient state"
+    },
+    {
+      "entity_id": "ent_sub_second_dwell_times",
+      "name": "sub-second dwell times",
+      "description": "Measured/inferred sub-second HMM state durations in resting-state MEG; literal physiological interpretation of fast switching is qualified by the model's mutual-exclusivity assumption.",
+      "evidence_nodes": [
+        "state_life_times_100_to_200_ms",
+        "resting_state_networks_stable_100_to_200_ms",
+        "sub_second_temporal_dynamics",
+        "sub_second_temporal_dynamics_200_400_ms",
+        "caution_interpreting_fast_switching",
+        "hmm_mutual_exclusion_prohibits_temporal_overlap"
+      ],
+      "olog_label": "a sub-second dwell time"
+    },
+    {
+      "entity_id": "ent_meg",
+      "name": "MEG",
+      "description": "The magnetoencephalography modality used for the resting-state transient-state findings.",
+      "evidence_nodes": [
+        "resting_state_meg_recording",
+        "brain_states_fluctuate_two_orders_faster",
+        "baker_used_meg_scan",
+        "meg_spontaneous_activity_method"
+      ],
+      "olog_label": "an MEG"
+    },
+    {
+      "entity_id": "ent_temporal_granularity_of_state_transitions",
+      "name": "temporal granularity of state transitions",
+      "description": "A qualified cross-paper synthesis: MEG supports sub-second timing structure and fMRI supports structured transition dependence, but this is not a single directly measured modality-general construct and should remain explicitly non-causal across modalities and timescales.",
+      "evidence_nodes": [
+        "sub_second_temporal_dynamics_200_400_ms",
+        "real_data_contrast_with_control",
+        "time_scales_absent_in_surrogates",
+        "transition_probability_depends_on_fc_similarity",
+        "transition_probability_weakly_depends_on_activation_similarity",
+        "brain_transitions_stochastic_not_random",
+        "transition_probabilities_not_random",
+        "caution_interpreting_fast_switching",
+        "fast_within_state_timescale_limits_cross_network_insight",
+        "causal_link_between_timescales_not_established"
+      ],
+      "olog_label": "a temporal granularity of state transitions"
+    },
+    {
+      "entity_id": "ent_meaningful_neural_signal",
+      "name": "informative neural structure",
+      "description": "A cautious interpretive construct: the corpus supports informative temporal structure beyond static network identity, but not a standalone validated entity of informative neural structure.",
+      "evidence_nodes": [
+        "rapid_neuronal_dynamics_underpin_connectivity",
+        "within_network_connectivity_rapid_fluctuations",
+        "real_data_contrast_with_control",
+        "transition_probability_depends_on_fc_similarity",
+        "transition_probability_weakly_depends_on_activation_similarity",
+        "brain_transitions_stochastic_not_random",
+        "caution_interpreting_fast_switching",
+        "fast_within_state_timescale_limits_cross_network_insight",
+        "causal_link_between_timescales_not_established"
+      ],
+      "olog_label": "an informative neural structure"
+    },
+    {
+      "entity_id": "ent_intelligence",
+      "name": "intelligence-like cognitive traits",
+      "description": "An illustrative, weakly supported label subordinate to the broader behavioral/cognitive trait space; the corpus does not isolate or validate intelligence as a distinct measured construct.",
+      "evidence_nodes": [
+        "time_in_network_and_metastate_related_to_cognitive_traits",
+        "cognitive_metastate_occupancy_positive_traits",
+        "metastate_occupancy_predicted_by_behavior"
+      ],
+      "olog_label": "an intelligence-like cognitive trait"
+    },
+    {
+      "entity_id": "ent_personality",
+      "name": "personality-like positive traits",
+      "description": "A weak illustrative label within the broader positive/behavioral trait space; the corpus does not isolate or validate personality as a distinct construct.",
+      "evidence_nodes": [
+        "time_in_network_and_metastate_related_to_cognitive_traits",
+        "positive_traits_correlate_higher_order_cognitive_metastate_fo",
+        "cognitive_metastate_occupancy_positive_traits"
+      ],
+      "olog_label": "a personality-like positive trait"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "rel_2",
+      "subject": "ent_hmm_transitions_between_large_scale_brain_networks",
+      "predicate": "are structured into",
+      "object": "ent_metastates",
+      "mechanism": "In resting-state fMRI HMM analyses, community discovery on the estimated transition probability matrix reveals two metastates, and an independent FO-correlation clustering route converges on the same two-metastate organization; observed cycling is more frequent within than between metastates.",
+      "qualifier": "established",
+      "supporting_nodes": [
+        "hmm_transition_probability_matrix",
+        "two_metastates_revealed",
+        "within_metastate_cycling",
+        "hierarchical_organization_two_metastates",
+        "hierarchical_metastate_organization",
+        "hierarchy_of_two_metastates",
+        "transition_probabilities_not_random",
+        "brain_transitions_stochastic_not_random",
+        "hierarchical_clustering_confirms_metastates",
+        "fo_correlation_matrix_method",
+        "high_between_state_fo_correlations",
+        "states_divided_into_metastates"
+      ],
+      "contradicting_nodes": [],
+      "rationale": "Multiple convergent analyses within resting-state fMRI support that HMM transitions among large-scale brain networks are organized into two metastates, with within-metastate cycling exceeding between-metastate cycling.",
+      "confidence": 8,
+      "confidence_reason": "Multiple convergent within-paper analyses support the relation strongly at the specified resting-state fMRI scope.",
+      "mechanism_steps": [],
+      "functional": false,
+      "resolution": null
+    },
+    {
+      "relationship_id": "rel_10",
+      "subject": "ent_meg",
+      "predicate": "was used for",
+      "object": "ent_whole_brain_neural_activity",
+      "mechanism": "MEG was the modality used to record resting-state whole-brain spontaneous activity in the cited study.",
+      "qualifier": "established",
+      "supporting_nodes": [
+        "resting_state_meg_recording",
+        "whole_brain_activity_distinct_connectivity_patterns",
+        "short_lived_states_identified"
+      ],
+      "contradicting_nodes": [],
+      "rationale": "This is a straightforward methodological relation grounding the MEG findings.",
+      "confidence": 8,
+      "confidence_reason": "Direct methodological grounding.",
+      "mechanism_steps": [],
+      "functional": false,
+      "resolution": null
+    },
+    {
+      "relationship_id": "rel_6",
+      "subject": "ent_whole_brain_neural_activity",
+      "predicate": "organises into",
+      "object": "ent_fast_transient_states",
+      "mechanism": "Within resting-state MEG HMM analyses, HMM inference decomposes whole-brain activity into recurring inferred transient states; this is a model-based decomposition rather than independent physiological validation outside the model context.",
+      "qualifier": "proposed",
+      "supporting_nodes": [
+        "resting_state_meg_recording",
+        "hmm_methodology_inferring_discrete_brain_states",
+        "study_identifies_transient_networks",
+        "short_lived_states_identified",
+        "transient_brain_states_100_200_ms",
+        "whole_brain_activity_distinct_connectivity_patterns",
+        "follow_up_analysis_inferred_state_time_courses"
+      ],
+      "contradicting_nodes": [],
+      "rationale": "The MEG paper directly supports a model-based decomposition of recorded whole-brain activity into fast transient inferred states, but not a broader claim about natural organization outside that framework.",
+      "confidence": 7,
+      "confidence_reason": "Direct within-paper finding, tempered by model dependence and small sample size.",
+      "mechanism_steps": [
+        {
+          "subject": "ent_whole_brain_neural_activity",
+          "predicate": "was recorded by",
+          "object": "ent_meg",
+          "evidence_nodes": [
+            "resting_state_meg_recording",
+            "meg_spontaneous_activity_method"
+          ]
+        },
+        {
+          "subject": "ent_meg",
+          "predicate": "inferred",
+          "object": "ent_fast_transient_states",
+          "evidence_nodes": [
+            "hmm_methodology_inferring_discrete_brain_states",
+            "study_identifies_transient_networks",
+            "short_lived_states_identified"
+          ]
+        }
+      ],
+      "functional": false,
+      "resolution": null
+    },
+    {
+      "relationship_id": "rel_7",
+      "subject": "ent_fast_transient_states",
+      "predicate": "have",
+      "object": "ent_sub_second_dwell_times",
+      "mechanism": "The inferred resting-state MEG HMM states show lifetimes around 100-200 ms and coordinated fluctuation timescales around 200-400 ms; the mutual-exclusivity assumption qualifies literal physiological interpretation of fast switching but does not negate the measured or inferred durations.",
+      "qualifier": "proposed",
+      "supporting_nodes": [
+        "transient_brain_states_100_200_ms",
+        "short_lived_states_identified",
+        "state_life_times_100_to_200_ms",
+        "resting_state_networks_stable_100_to_200_ms",
+        "sub_second_temporal_dynamics",
+        "sub_second_temporal_dynamics_200_400_ms"
+      ],
+      "contradicting_nodes": [
+        "caution_interpreting_fast_switching"
+      ],
+      "rationale": "The durations are directly supported for inferred MEG HMM states, while the contradiction limits literal physiological interpretation rather than refuting the timing result.",
+      "confidence": 7,
+      "confidence_reason": "Measured or inferred sub-second durations are directly supported, with an explicit methodological caveat on interpretation.",
+      "mechanism_steps": [
+        {
+          "subject": "ent_fast_transient_states",
+          "predicate": "were inferred from",
+          "object": "ent_whole_brain_neural_activity",
+          "evidence_nodes": [
+            "whole_brain_activity_distinct_connectivity_patterns",
+            "short_lived_states_identified",
+            "study_identifies_transient_networks"
+          ]
+        },
+        {
+          "subject": "ent_whole_brain_neural_activity",
+          "predicate": "showed",
+          "object": "ent_sub_second_dwell_times",
+          "evidence_nodes": [
+            "state_life_times_100_to_200_ms",
+            "resting_state_networks_stable_100_to_200_ms",
+            "sub_second_temporal_dynamics_200_400_ms"
+          ]
+        }
+      ],
+      "functional": false,
+      "resolution": null
+    },
+    {
+      "relationship_id": "rel_5",
+      "subject": "ent_metastate_transition_profiles",
+      "predicate": "are associated with",
+      "object": "ent_behavioural_traits",
+      "mechanism": "In resting-state fMRI, metastate occupancy/profile summaries are linked to broad behavioral and cognitive trait variation through FO-based trait analyses and metastate-level behavior associations; support is for occupancy/profile summaries rather than full transition profiles.",
+      "qualifier": "proposed",
+      "supporting_nodes": [
+        "behavioural_traits_predict_states_and_metastates",
+        "fractional_occupancy_behavior_relationship",
+        "metastate_occupancy_predicted_by_behavior",
+        "time_spent_in_metastates_associated_with_behavioral_traits",
+        "time_in_network_and_metastate_related_to_cognitive_traits",
+        "cognitive_metastate_occupancy_positive_traits",
+        "positive_traits_correlate_higher_order_cognitive_metastate_fo",
+        "metastate_prediction_higher_than_single_states"
+      ],
+      "contradicting_nodes": [],
+      "rationale": "The graph supports broad trait associations for metastate occupancy/profile summaries in resting-state fMRI, but not the same claim for full transition profiles.",
+      "confidence": 6,
+      "confidence_reason": "Association is supported, but the evidence is narrower than a generic metastate-profile relation and is limited to occupancy/profile summaries.",
+      "mechanism_steps": [],
+      "functional": false,
+      "resolution": {
+        "round": 3,
+        "contradicting_nodes": [],
+        "path": [
+          "ent_metastate_transition_profiles>ent_behavioural_traits"
+        ],
+        "resolution": "The stronger transition-to-metastate result is separated from the weaker person-level extensions. Subject-specificity, heritability, and behavioral relevance are retained only for metastate occupancy/profile summaries, not as properties of full transition profiles.",
+        "evidence": [
+          "metastate_occupancy_subject_specific",
+          "metastate_fos_consistent_across_sessions",
+          "familial_gradient_metastate_profile_similarity",
+          "metastate_occupancy_heritable",
+          "time_spent_in_metastates_associated_with_behavioral_traits"
+        ]
+      }
+    },
+    {
+      "relationship_id": "rel_8",
+      "subject": "ent_temporal_granularity_of_state_transitions",
+      "predicate": "may carry",
+      "object": "ent_meaningful_neural_signal",
+      "mechanism": "A weak interpretive synthesis supports informative temporal structure beyond static network identity: within MEG, real-versus-control contrasts support sub-second structure absent in surrogate or low-pass controls; separately, in resting-state fMRI, transition probabilities depend more on functional-connectivity similarity than on activation-pattern similarity. The graph does not validate a unified modality-general mechanism or a causal bridge across timescales.",
+      "qualifier": "speculative",
+      "supporting_nodes": [
+        "sub_second_temporal_dynamics_200_400_ms",
+        "real_data_contrast_with_control",
+        "time_scales_absent_in_surrogates",
+        "rapid_neuronal_dynamics_underpin_connectivity",
+        "within_network_connectivity_rapid_fluctuations",
+        "transition_probability_depends_on_fc_similarity",
+        "transition_probability_weakly_depends_on_activation_similarity",
+        "brain_transitions_stochastic_not_random",
+        "transition_probabilities_not_random"
+      ],
+      "contradicting_nodes": [
+        "caution_interpreting_fast_switching",
+        "fast_within_state_timescale_limits_cross_network_insight",
+        "causal_link_between_timescales_not_established"
+      ],
+      "rationale": "Only a cautious cross-paper synthesis is supported: MEG control evidence and fMRI transition-similarity evidence each bear on temporal structure, but they do not establish one unified construct or causal cross-timescale mechanism.",
+      "confidence": 4,
+      "confidence_reason": "Accepted only as a weak interpretive synthesis because the evidence spans modalities and timescales without a direct unified test.",
+      "mechanism_steps": [
+        {
+          "subject": "ent_temporal_granularity_of_state_transitions",
+          "predicate": "was supported by",
+          "object": "ent_sub_second_dwell_times",
+          "evidence_nodes": [
+            "sub_second_temporal_dynamics_200_400_ms",
+            "real_data_contrast_with_control",
+            "time_scales_absent_in_surrogates"
+          ]
+        },
+        {
+          "subject": "ent_sub_second_dwell_times",
+          "predicate": "qualified",
+          "object": "ent_meaningful_neural_signal",
+          "evidence_nodes": [
+            "rapid_neuronal_dynamics_underpin_connectivity",
+            "caution_interpreting_fast_switching"
+          ]
+        }
+      ],
+      "functional": false,
+      "resolution": {
+        "round": 3,
+        "contradicting_nodes": [
+          "causal_link_between_timescales_not_established",
+          "caution_interpreting_fast_switching",
+          "fast_within_state_timescale_limits_cross_network_insight"
+        ],
+        "path": [
+          "ent_temporal_granularity_of_state_transitions>ent_meaningful_neural_signal",
+          "ent_temporal_granularity_of_state_transitions>ent_sub_second_dwell_times",
+          "ent_sub_second_dwell_times>ent_meaningful_neural_signal"
+        ],
+        "resolution": "The informative-temporal-structure reading is retained only in weakened form because MEG control evidence and fMRI transition-similarity findings support a qualified interpretation, while explicit caveat nodes block a stronger modality-general or causal claim.",
+        "evidence": [
+          "real_data_contrast_with_control",
+          "time_scales_absent_in_surrogates",
+          "transition_probability_depends_on_fc_similarity",
+          "transition_probability_weakly_depends_on_activation_similarity",
+          "caution_interpreting_fast_switching",
+          "fast_within_state_timescale_limits_cross_network_insight",
+          "causal_link_between_timescales_not_established"
+        ]
+      }
+    },
+    {
+      "relationship_id": "rel_3",
+      "subject": "ent_metastate_transition_profiles",
+      "predicate": "are subject-specific to",
+      "object": "ent_subject_identity",
+      "mechanism": "Cross-validated prediction across sessions shows that metastate occupancy/profile summaries are consistent within individuals and can predict occupancy in a new session; evidence for broader stable full transition profiles is not direct.",
+      "qualifier": "proposed",
+      "supporting_nodes": [
+        "metastate_occupancy_subject_specific",
+        "metastate_fos_consistent_across_sessions",
+        "new_session_metastate_occupancy_predicted",
+        "related_subjects_more_similar_metastate_profiles",
+        "familial_gradient_metastate_profile_similarity",
+        "time_in_network_and_metastate_subject_specific",
+        "transition_probabilities_vary_across_subjects"
+      ],
+      "contradicting_nodes": [],
+      "rationale": "The strongest direct person-level evidence is cross-session subject-specificity of metastate occupancy/profile summaries, not stable person-specific full transition profiles.",
+      "confidence": 5,
+      "confidence_reason": "Direct evidence is good for occupancy/profile summaries across sessions, but broader profile language would overreach.",
+      "mechanism_steps": [],
+      "functional": false,
+      "resolution": {
+        "round": 3,
+        "contradicting_nodes": [],
+        "path": [
+          "ent_metastate_transition_profiles>ent_subject_identity"
+        ],
+        "resolution": "The stronger transition-to-metastate result is separated from the weaker person-level extensions. Subject-specificity, heritability, and behavioral relevance are retained only for metastate occupancy/profile summaries, not as properties of full transition profiles.",
+        "evidence": [
+          "metastate_occupancy_subject_specific",
+          "metastate_fos_consistent_across_sessions",
+          "familial_gradient_metastate_profile_similarity",
+          "metastate_occupancy_heritable",
+          "time_spent_in_metastates_associated_with_behavioral_traits"
+        ]
+      }
+    },
+    {
+      "relationship_id": "rel_4",
+      "subject": "ent_metastate_transition_profiles",
+      "predicate": "are associated with",
+      "object": "ent_heritability",
+      "mechanism": "In the family-structured resting-state fMRI dataset, related subjects have more similar metastate profiles and metastate occupancy is reported as heritable; this supports familial/heritable structure for occupancy/profile summaries rather than for full transition profiles or transition-derived metrics.",
+      "qualifier": "speculative",
+      "supporting_nodes": [
+        "metastate_profile_heritability",
+        "metastate_occupancy_heritable",
+        "states_and_metastates_fo_highly_heritable",
+        "time_in_network_and_metastate_heritable",
+        "familial_gradient_metastate_profile_similarity",
+        "related_subjects_more_similar_metastate_profiles"
+      ],
+      "contradicting_nodes": [],
+      "rationale": "Familial similarity and heritability nodes support a narrow occupancy/profile-based heritability relation in resting-state fMRI.",
+      "confidence": 4,
+      "confidence_reason": "Support exists, but quantitative detail is limited and the scope must remain narrow.",
+      "mechanism_steps": [],
+      "functional": false,
+      "resolution": {
+        "round": 3,
+        "contradicting_nodes": [],
+        "path": [
+          "ent_metastate_transition_profiles>ent_heritability"
+        ],
+        "resolution": "The stronger transition-to-metastate result is separated from the weaker person-level extensions. Subject-specificity, heritability, and behavioral relevance are retained only for metastate occupancy/profile summaries, not as properties of full transition profiles.",
+        "evidence": [
+          "metastate_occupancy_subject_specific",
+          "metastate_fos_consistent_across_sessions",
+          "familial_gradient_metastate_profile_similarity",
+          "metastate_occupancy_heritable",
+          "time_spent_in_metastates_associated_with_behavioral_traits"
+        ]
+      }
+    },
+    {
+      "relationship_id": "rel_9",
+      "subject": "ent_transdiagnostic_dimensions_of_cognitive_flexibility",
+      "predicate": "overlaps with",
+      "object": "ent_behavioural_traits",
+      "mechanism": "This is a conceptual scope relation: the weakened broad-trait entity overlaps with the broader behavioral/cognitive trait space, while flexibility remains an interpretive framing rather than an empirically validated overlap relation.",
+      "qualifier": "speculative",
+      "supporting_nodes": [
+        "time_in_network_and_metastate_related_to_cognitive_traits",
+        "coordination_patterns_provide_flexibility",
+        "timevarying_fc_reveals_flexibility"
+      ],
+      "contradicting_nodes": [],
+      "rationale": "The relation is conceptual and interpretive rather than directly measured.",
+      "confidence": 4,
+      "confidence_reason": "Mainly definitional and interpretive, not a directly tested empirical relation.",
+      "mechanism_steps": [],
+      "functional": false,
+      "resolution": null
+    },
+    {
+      "relationship_id": "rel_11",
+      "subject": "ent_intelligence",
+      "predicate": "belongs to",
+      "object": "ent_behavioural_traits",
+      "mechanism": "Intelligence-like traits are treated only as weak illustrative examples within the broader supported behavioral/cognitive trait space.",
+      "qualifier": "speculative",
+      "supporting_nodes": [
+        "time_in_network_and_metastate_related_to_cognitive_traits",
+        "cognitive_metastate_occupancy_positive_traits",
+        "metastate_occupancy_predicted_by_behavior"
+      ],
+      "contradicting_nodes": [],
+      "rationale": "This is a weak illustrative membership relation rather than a separately validated outcome construct.",
+      "confidence": 3,
+      "confidence_reason": "Conceptual and weakly grounded rather than directly tested.",
+      "mechanism_steps": [],
+      "functional": false,
+      "resolution": null
+    },
+    {
+      "relationship_id": "rel_12",
+      "subject": "ent_personality",
+      "predicate": "belongs to",
+      "object": "ent_behavioural_traits",
+      "mechanism": "Personality-like positive traits are treated only as weak illustrative examples within the broader supported behavioral/cognitive trait space.",
+      "qualifier": "speculative",
+      "supporting_nodes": [
+        "time_in_network_and_metastate_related_to_cognitive_traits",
+        "positive_traits_correlate_higher_order_cognitive_metastate_fo",
+        "cognitive_metastate_occupancy_positive_traits"
+      ],
+      "contradicting_nodes": [],
+      "rationale": "This is a weak illustrative membership relation rather than a separately validated outcome construct.",
+      "confidence": 3,
+      "confidence_reason": "Conceptual and weakly grounded rather than directly tested.",
+      "mechanism_steps": [],
+      "functional": false,
+      "resolution": null
+    }
+  ],
+  "constraints": [
+    {
+      "constraint_id": "con_2",
+      "text": "as a broad trait-variation interpretation rather than a validated transdiagnostic construct spanning ASD repetitive behaviour, ADHD inattention, and depressive rumination",
+      "applies_to": [
+        "rel_9",
+        "ent_transdiagnostic_dimensions_of_cognitive_flexibility"
+      ],
+      "evidence_nodes": [
+        "time_in_network_and_metastate_related_to_cognitive_traits",
+        "coordination_patterns_provide_flexibility",
+        "timevarying_fc_reveals_flexibility"
+      ]
+    },
+    {
+      "constraint_id": "con_3",
+      "text": "in resting-state MEG HMM analyses",
+      "applies_to": [
+        "rel_6",
+        "rel_7",
+        "rel_10",
+        "ent_meg",
+        "ent_whole_brain_neural_activity",
+        "ent_fast_transient_states",
+        "ent_sub_second_dwell_times"
+      ],
+      "evidence_nodes": [
+        "resting_state_meg_recording",
+        "short_lived_states_identified",
+        "transient_brain_states_100_200_ms"
+      ]
+    },
+    {
+      "constraint_id": "con_4",
+      "text": "in resting-state fMRI HMM analyses, especially the HCP group-level dataset",
+      "applies_to": [
+        "rel_2",
+        "rel_3",
+        "rel_4",
+        "rel_5",
+        "ent_hmm_transitions_between_large_scale_brain_networks",
+        "ent_metastates",
+        "ent_metastate_transition_profiles",
+        "ent_subject_identity",
+        "ent_heritability",
+        "ent_behavioural_traits"
+      ],
+      "evidence_nodes": [
+        "hcp_resting_state_fmri_820_subjects",
+        "resting_state_fmri_hcp_820_subjects",
+        "hmm_transition_probability_matrix"
+      ]
+    },
+    {
+      "constraint_id": "con_5",
+      "text": "fractional occupancy is operationalized differently across papers, so cross-paper equivalence should not be assumed without testing a common representation in the same resting-state fMRI HMM dataset",
+      "applies_to": [],
+      "evidence_nodes": [
+        "fo_estimates_averaged_state_probabilities",
+        "hard_classification_for_summary_statistics"
+      ]
+    }
+  ],
+  "synthesis_rationale": "This version keeps the core claim anchored to the directly tested resting-state fMRI HCP-style comparison while adding the accepted methodological qualification that fractional occupancy is operationalized differently across papers (metastate_prediction_higher_than_single_states, metastate_r2_vs_best_state_null_hypothesis, fractional_occupancy_behavior_relationship, fo_estimates_averaged_state_probabilities, hard_classification_for_summary_statistics). It sharpens the structural fMRI component by integrating both transition-matrix community discovery and convergent FO-correlation clustering into the metastate relation and claim (hmm_transition_probability_matrix, two_metastates_revealed, within_metastate_cycling, hierarchical_clustering_confirms_metastates, high_between_state_fo_correlations, states_divided_into_metastates). It narrows the person-level metastate evidence to occupancy/profile summaries and explicitly states that subject-specificity, heritable structure, and trait association come from separate analyses rather than one unified test, while avoiding an untested negative claim about full transition profiles (metastate_occupancy_subject_specific, metastate_fos_consistent_across_sessions, new_session_metastate_occupancy_predicted, familial_gradient_metastate_profile_similarity, metastate_occupancy_heritable, time_spent_in_metastates_associated_with_behavioral_traits, transition_probabilities_vary_across_subjects). It also preserves the MEG transient-state findings as MEG-specific, model-based results, incorporates the mutual-exclusivity caveat into interpretation of sub-second lifetimes, and weakens the cross-modal temporal-structure synthesis to a non-causal interpretive reading only (resting_state_meg_recording, short_lived_states_identified, state_life_times_100_to_200_ms, real_data_contrast_with_control, time_scales_absent_in_surrogates, transition_probability_depends_on_fc_similarity, transition_probability_weakly_depends_on_activation_similarity, caution_interpreting_fast_switching, causal_link_between_timescales_not_established).",
+  "open_questions": [
+    "Do subject-level transition features such as transition-graph entropy link metastate structure to trait prediction beyond occupancy/profile measures?",
+    "Does fine temporal granularity add predictive value beyond occupancy-based measures?",
+    "Can a common fractional-occupancy formulation bridge the single-state occupancy side to the broader metastate and trait findings?"
+  ],
+  "statements": [
+    {
+      "statement_id": "st_core",
+      "kind": "core",
+      "headline": "In resting-state fMRI, metastate-level occupancy/profile measures can show stronger behavioral prediction than the best single-state occupancy measure in the tested HCP-style framework.",
+      "detail": "The strongest directly supported comparative claim in this corpus is the resting-state fMRI result that metastate-level occupancy/profile measures can outperform the best single-state occupancy measure in the tested HCP-style behavioral prediction framework. This corpus does not define or test transition-graph entropy, naturalistic viewing, or the specified transdiagnostic symptom dimensions, and cross-paper fractional-occupancy equivalence should not be assumed beyond the tested comparison because FO is operationalized differently across papers.",
+      "parent": null,
+      "relationship_ids": [],
+      "constraint_ids": [
+        "con_4",
+        "con_5"
+      ],
+      "evidence_nodes": [
+        "metastate_prediction_higher_than_single_states",
+        "metastate_r2_vs_best_state_null_hypothesis",
+        "fractional_occupancy_behavior_relationship",
+        "fo_estimates_averaged_state_probabilities",
+        "hard_classification_for_summary_statistics"
+      ],
+      "confidence": 8,
+      "qualifier": "established"
+    },
+    {
+      "statement_id": "st_1",
+      "kind": "mechanism",
+      "headline": "Temporal structure may carry informative content beyond static network identity.",
+      "detail": "A weak interpretive synthesis is supported across the accepted evidence: temporal granularity or transition structure may carry informative content beyond static network identity. Within the MEG framework, real-versus-control contrasts support sub-second structure that is absent in surrogate or low-pass controls. Separately, resting-state fMRI findings show that transition probabilities depend more on functional-connectivity similarity than on activation-pattern similarity. However, the corpus does not establish a unified modality-general construct or a causal link across timescales.",
+      "parent": "st_core",
+      "relationship_ids": [
+        "rel_8"
+      ],
+      "constraint_ids": [],
+      "evidence_nodes": [
+        "real_data_contrast_with_control",
+        "time_scales_absent_in_surrogates",
+        "transition_probability_depends_on_fc_similarity",
+        "transition_probability_weakly_depends_on_activation_similarity",
+        "causal_link_between_timescales_not_established"
+      ],
+      "confidence": 4,
+      "qualifier": "speculative"
+    },
+    {
+      "statement_id": "st_2",
+      "kind": "claim",
+      "headline": "Resting-state fMRI HMM transitions are non-random and structured into two metastates, and metastate occupancy/profile summaries carry narrower person-level support.",
+      "detail": "The transition-to-metastate result is the strongest structural finding in the resting-state fMRI corpus: HMM transitions among large-scale brain networks are non-random and organized into two metastates, with more within- than between-metastate cycling. Separately, metastate occupancy/profile summaries are supported as subject-specific across sessions, showing familial/heritable structure and association with broad behavioral and cognitive traits. These person-level supports come from separate analyses and apply directly to occupancy/profile summaries; the corpus does not directly test whether full transition profiles show the same person-level properties.",
+      "parent": "st_core",
+      "relationship_ids": [
+        "rel_2",
+        "rel_3",
+        "rel_4",
+        "rel_5"
+      ],
+      "constraint_ids": [
+        "con_4"
+      ],
+      "evidence_nodes": [
+        "hmm_transition_probability_matrix",
+        "two_metastates_revealed",
+        "within_metastate_cycling",
+        "hierarchical_clustering_confirms_metastates",
+        "metastate_occupancy_subject_specific",
+        "metastate_fos_consistent_across_sessions",
+        "new_session_metastate_occupancy_predicted",
+        "familial_gradient_metastate_profile_similarity",
+        "metastate_occupancy_heritable",
+        "time_spent_in_metastates_associated_with_behavioral_traits"
+      ],
+      "confidence": 4,
+      "qualifier": "speculative"
+    },
+    {
+      "statement_id": "st_3",
+      "kind": "claim",
+      "headline": "Resting-state MEG reveals fast transient inferred HMM states with sub-second lifetimes, under qualified interpretation.",
+      "detail": "In resting-state MEG HMM analyses, whole-brain activity can be decomposed into fast transient inferred states with sub-second lifetimes. Control contrasts support informative fine temporal structure within this MEG framework. Any broader link to resting-state fMRI transition organization is indirect in this corpus, explicitly non-causal across timescales, and additionally limited by the HMM mutual-exclusivity assumption when interpreting fast switching literally.",
+      "parent": "st_core",
+      "relationship_ids": [
+        "rel_10",
+        "rel_6",
+        "rel_7",
+        "rel_8"
+      ],
+      "constraint_ids": [
+        "con_3"
+      ],
+      "evidence_nodes": [
+        "resting_state_meg_recording",
+        "short_lived_states_identified",
+        "state_life_times_100_to_200_ms",
+        "real_data_contrast_with_control",
+        "time_scales_absent_in_surrogates",
+        "causal_link_between_timescales_not_established",
+        "caution_interpreting_fast_switching"
+      ],
+      "confidence": 4,
+      "qualifier": "speculative"
+    },
+    {
+      "statement_id": "st_con_2",
+      "kind": "condition",
+      "headline": "The supported trait target is broad trait variation, not a validated transdiagnostic flexibility construct.",
+      "detail": "The corpus supports broad behavioral and cognitive trait variation related to dynamic brain-state properties. Flexibility remains an interpretive framing only, and the corpus does not operationalize or validate a single transdiagnostic construct spanning ASD repetitive behaviour, ADHD inattention, and depressive rumination.",
+      "parent": "st_core",
+      "relationship_ids": [
+        "rel_9"
+      ],
+      "constraint_ids": [
+        "con_2"
+      ],
+      "evidence_nodes": [
+        "time_in_network_and_metastate_related_to_cognitive_traits",
+        "coordination_patterns_provide_flexibility",
+        "timevarying_fc_reveals_flexibility"
+      ],
+      "confidence": 4,
+      "qualifier": null
+    },
+    {
+      "statement_id": "st_con_3",
+      "kind": "condition",
+      "headline": "The transient-state findings are specific to resting-state MEG HMM analyses.",
+      "detail": "The fast transient-state and sub-second lifetime findings are supported specifically in resting-state MEG HMM analyses, not as a modality-general result established by this corpus.",
+      "parent": "st_3",
+      "relationship_ids": [],
+      "constraint_ids": [
+        "con_3"
+      ],
+      "evidence_nodes": [
+        "resting_state_meg_recording",
+        "short_lived_states_identified",
+        "transient_brain_states_100_200_ms"
+      ],
+      "confidence": 7,
+      "qualifier": null
+    },
+    {
+      "statement_id": "st_con_4",
+      "kind": "condition",
+      "headline": "The main comparative and metastate claims are scoped to resting-state fMRI HMM analyses, especially the HCP dataset.",
+      "detail": "The occupancy-based comparative claim and the metastate-organization findings are grounded primarily in resting-state fMRI HMM analyses, especially the large HCP group-level dataset, and should not be generalized here to naturalistic viewing or other task contexts.",
+      "parent": "st_core",
+      "relationship_ids": [],
+      "constraint_ids": [
+        "con_4"
+      ],
+      "evidence_nodes": [
+        "hcp_resting_state_fmri_820_subjects",
+        "resting_state_fmri_hcp_820_subjects",
+        "hmm_transition_probability_matrix"
+      ],
+      "confidence": 8,
+      "qualifier": null
+    },
+    {
+      "statement_id": "st_4",
+      "kind": "claim",
+      "headline": "Intelligence-like and personality-like labels remain subordinate to the broader supported trait space.",
+      "detail": "The accepted synthesis supports broad behavioral and cognitive trait variation as the direct target. Intelligence-like and personality-like labels are retained only as weak illustrative glosses within that broader trait space and are not separately operationalized outcomes in this corpus. Flexibility remains an interpretive framing rather than a validated construct.",
+      "parent": "st_core",
+      "relationship_ids": [
+        "rel_11",
+        "rel_12"
+      ],
+      "constraint_ids": [
+        "con_2"
+      ],
+      "evidence_nodes": [
+        "time_in_network_and_metastate_related_to_cognitive_traits",
+        "cognitive_metastate_occupancy_positive_traits",
+        "positive_traits_correlate_higher_order_cognitive_metastate_fo",
+        "coordination_patterns_provide_flexibility",
+        "timevarying_fc_reveals_flexibility"
+      ],
+      "confidence": 3,
+      "qualifier": "speculative"
+    },
+    {
+      "statement_id": "st_oq_1",
+      "kind": "open_question",
+      "headline": "Do subject-level transition features such as transition-graph entropy link metastate structure to trait prediction beyond occupancy/profile measures?",
+      "detail": "A candidate bridge remains unestablished: transition-based summary measures such as transition-graph entropy could connect the transition-dynamics side of the hypothesis to metastate structure, because the graph shows non-random transitions and more within- than between-metastate cycling. This should be tested empirically by computing subject-level transition entropy and examining whether it tracks metastate organization and predicts traits beyond single-state occupancy.",
+      "parent": "st_core",
+      "relationship_ids": [],
+      "constraint_ids": [],
+      "evidence_nodes": [
+        "brain_transitions_stochastic_not_random",
+        "within_metastate_cycling"
+      ],
+      "confidence": 0,
+      "qualifier": null
+    },
+    {
+      "statement_id": "st_oq_2",
+      "kind": "open_question",
+      "headline": "Does fine temporal granularity add predictive value beyond occupancy-based measures?",
+      "detail": "A candidate bridge remains unestablished: fine temporal granularity may be one mechanism by which transition structure carries behaviorally relevant information beyond occupancy. The graph supports meaningful sub-second timing structure in MEG and behavioral relevance of occupancy/metastate measures in fMRI, but whether timing metrics add predictive value is not established here.",
+      "parent": "st_core",
+      "relationship_ids": [],
+      "constraint_ids": [],
+      "evidence_nodes": [
+        "sub_second_temporal_dynamics_200_400_ms",
+        "real_data_contrast_with_control",
+        "metastate_prediction_higher_than_single_states",
+        "time_spent_in_metastates_associated_with_behavioral_traits"
+      ],
+      "confidence": 0,
+      "qualifier": null
+    },
+    {
+      "statement_id": "st_oq_3",
+      "kind": "open_question",
+      "headline": "Can a common fractional-occupancy formulation bridge the single-state occupancy side to the broader metastate and trait findings?",
+      "detail": "A candidate bridge remains worth testing at the occupancy-summary level rather than via transition-graph entropy. The graph directly links single-state fractional occupancy to behavior and separately links metastate occupancy/profile measures to subject specificity, heritability, and broad trait associations, but fractional occupancy is operationalized differently across papers. A common FO representation should therefore be tested in the same resting-state fMRI HMM dataset.",
+      "parent": "st_core",
+      "relationship_ids": [],
+      "constraint_ids": [
+        "con_5"
+      ],
+      "evidence_nodes": [
+        "fractional_occupancy_behavior_relationship",
+        "metastate_occupancy_subject_specific",
+        "metastate_occupancy_heritable",
+        "time_spent_in_metastates_associated_with_behavioral_traits",
+        "fo_estimates_averaged_state_probabilities",
+        "hard_classification_for_summary_statistics"
+      ],
+      "confidence": 0,
+      "qualifier": null
+    },
+    {
+      "statement_id": "st_con_5",
+      "kind": "condition",
+      "headline": "fractional occupancy is operationalized differently across papers, so cross-paper equivalence should not be assumed without testing a common representation in the same resting-state fMRI HMM dataset.",
+      "detail": "",
+      "parent": "st_core",
+      "relationship_ids": [],
+      "constraint_ids": [
+        "con_5"
+      ],
+      "evidence_nodes": [
+        "fo_estimates_averaged_state_probabilities",
+        "hard_classification_for_summary_statistics"
+      ],
+      "confidence": null,
+      "qualifier": null
+    },
+    {
+      "statement_id": "st_gap_1",
+      "kind": "gap",
+      "headline": "HMM transitions between large-scale brain networks and metastates is not connected to the core (transdiagnostic dimensions of cognitive flexibility, transition-graph entropy, fractional occupancy of a single state and 1 more) by any grounded link in this corpus (a conjectured link is recorded for the scientist to check).",
+      "detail": "Decision (round 1): Candidate link: transition-based summary measures such as transition-graph entropy could connect the core transition-dynamics side to metastate structure, because the graph shows non-random transitions and more within- than between-metastate cycling. This is worth checking empirically by computing subject-level transition entropy and testing whether it tracks metastate organization and predicts traits beyond single-state occupancy. The Searchlight found 3 graph path(s) of at most 4 edges between the sides, e.g. anticorrelation_may_arise_from_inability_to_transition_directly; no auditor has filed one as a connection. Conjectured link (Theoretical, round 1; not evidence): A possible link is that transition-based summary measures of HMM dynamics could connect broad brain-state transition dynamics to metastate structure more strongly than single-state occupancy does. Would be established by: Compute subject-level transition metrics such as entropy from the HMM transition matrix and test whether they predict the same behavioral traits better than single-state occupancy and whether they align with metastate organization. Conjectured link (Empirical, round 1; not evidence): A transition-based summary such as transition-graph entropy could relate to metastate structure because non-random within- versus between-metastate cycling constrains transition diversity. Would be established by: Compute subject-level transition-graph entropy from HMM transition sequences or matrices and test whether it varies systematically with within-versus-between metastate cycling and predicts traits beyond single-state occupancy.",
+      "parent": "st_core",
+      "relationship_ids": [],
+      "constraint_ids": [],
+      "evidence_nodes": [],
+      "confidence": null,
+      "qualifier": null
+    },
+    {
+      "statement_id": "st_gap_3",
+      "kind": "gap",
+      "headline": "whole-brain neural activity, fast transient states, sub-second dwell times and 3 more is not connected to the core (HMM transitions between large-scale brain networks and metastates) by any grounded link in this corpus (no link could be established from this corpus).",
+      "detail": "Decision (round 1): No auditor supplied a grounded conjectured bridge here, and the current graph does not join the core claim components to whole-brain neural activity / fast transient states / sub-second dwell times in a way that bears directly on the proposed predictor comparison. The Searchlight paths are only pointers, not evidence.",
+      "parent": "st_core",
+      "relationship_ids": [],
+      "constraint_ids": [],
+      "evidence_nodes": [],
+      "confidence": null,
+      "qualifier": null
+    },
+    {
+      "statement_id": "st_gap_4",
+      "kind": "gap",
+      "headline": "temporal granularity of state transitions and meaningful neural signal is not connected to the core (transdiagnostic dimensions of cognitive flexibility, transition-graph entropy, fractional occupancy of a single state and 1 more) by any grounded link in this corpus (a conjectured link is recorded for the scientist to check).",
+      "detail": "Decision (round 1): Candidate link: fine temporal granularity may be one mechanism by which transition structure carries behaviorally relevant information beyond occupancy. The graph supports meaningful sub-second timing structure in MEG and behavioral relevance of occupancy/metastate measures in fMRI, so testing whether timing metrics add predictive value is a worthwhile next step, though unestablished here. The Searchlight found 3 graph path(s) of at most 4 edges between the sides, e.g. brain_transitions_stochastic_not_random; no auditor has filed one as a connection. Conjectured link (Methodology, round 1; not evidence): Sub-second temporal granularity observed in MEG may be the electrophysiological substrate of the slower transition structure and metastate organization observed in fMRI. Would be established by: Concurrent or matched MEG-fMRI HMM analyses showing that subjects or conditions with stronger fast transition structure in MEG also show corresponding metastate organization in fMRI. Conjectured link (Theoretical, round 1; not evidence): A possible link is that fine temporal granularity may be one mechanism by which transition structure carries behaviorally relevant information beyond occupancy. Would be established by: Test whether individual differences in transition timing metrics or state-sequence irregularity explain behavioral variance beyond occupancy or metastate membership alone. Conjectured link (Empirical, round 1; not evidence): Fine temporal granularity might be behaviorally meaningful if subjects with different transition timing statistics also differ in trait-related occupancy or behavioral scores. Would be established by: Measure subject-level timing metrics such as dwell times or transition-rate dispersion and compare their trait-prediction performance against occupancy measures in the same subjects.",
+      "parent": "st_core",
+      "relationship_ids": [],
+      "constraint_ids": [],
+      "evidence_nodes": [],
+      "confidence": null,
+      "qualifier": null
+    },
+    {
+      "statement_id": "st_gap_5",
+      "kind": "gap",
+      "headline": "broad behavioral and cognitive trait variation, metastate occupancy/profile measures, subject identity and 4 more is not connected to the core (transition-graph entropy and fractional occupancy of a single state) by any grounded link in this corpus (a conjectured link is recorded for the scientist to check).",
+      "detail": "Decision (round 2): Candidate link: subject-level FO formulations may bridge the single-state occupancy side to the broader metastate/trait side at the occupancy-summary level rather than via transition-graph entropy. This is worth checking because the graph already directly links single-state FO to behavior and separately links metastate occupancy/profile measures to subject specificity, heritability, and traits; however, FO is operationalized differently across papers, so a common FO representation should be tested in the same resting-state fMRI HMM dataset. The Searchlight found 3 graph path(s) of at most 4 edges between the sides, e.g. fo_estimates_averaged_state_probabilities; no auditor has filed one as a connection. Conjectured link (Methodology, round 2; not evidence): Subject-level transition features derived from HMM transition matrices could explain additional behavioral and heritable variation beyond occupancy/profile summaries. Would be established by: Compute subject-level transition metrics from the HMM transition matrices or sequences in the same subjects, then test whether they predict behavioral traits or familial similarity beyond single-state and metastate occupancy/profile measures. Conjectured link (Theoretical, round 2; not evidence): A subject-level transition-summary metric derived from the transition matrix, distinct from occupancy, could relate to the same behavioral and heritable variation already shown for occupancy/profile measures. Would be established by: Compute subject-level transition metrics from transition matrices or sequences and test whether they predict behavioral traits or familial similarity beyond metastate occupancy/profile measures. Conjectured link (Empirical, round 2; not evidence): Subject-level FO formulations may bridge the single-state occupancy side to the broader metastate/trait side, but only at the occupancy-summary level rather than via transition-graph entropy. Would be established by: In the same resting-state fMRI HMM dataset, compute both single-state FO and metastate occupancy/profile from the same FO definition and test whether metastate summaries explain subject specificity, familial structure, or behavioral variance beyond any single-state FO measure.",
+      "parent": "st_core",
+      "relationship_ids": [],
+      "constraint_ids": [],
+      "evidence_nodes": [],
+      "confidence": null,
+      "qualifier": null
+    }
+  ],
+  "core_statement_id": "st_core",
+  "gaps": [
+    {
+      "gap_id": "gap_1",
+      "kind": "off_core",
+      "side_a": {
+        "entity_ids": [
+          "ent_brain_state_transition_dynamics",
+          "ent_fractional_occupancy_of_single_state",
+          "ent_transdiagnostic_dimensions_of_cognitive_flexibility",
+          "ent_transition_graph_entropy"
+        ],
+        "relationship_ids": [
+          "rel_1"
+        ],
+        "claim_ids": [
+          "claim_0"
+        ],
+        "labels": [
+          "transdiagnostic dimensions of cognitive flexibility",
+          "transition-graph entropy",
+          "fractional occupancy of a single state",
+          "brain-state transition dynamics"
+        ],
+        "nodes": [
+          "all_states_present_in_all_subjects",
+          "anticorrelation_may_arise_from_inability_to_transition_directly",
+          "approach_overcomes_sliding_window_limitations",
+          "brain_transitions_stochastic_not_random",
+          "causal_link_between_timescales_not_established",
+          "chronnectome_assumption",
+          "chronnectome_definition",
+          "chronnectome_model",
+          "cognitive_metastate_occupancy_positive_traits",
+          "computed_sliding_window_envelope_correlation",
+          "connectivity_changes_smoother_than_activation_changes",
+          "coordination_patterns_provide_flexibility",
+          "cross_network_interactions_assessed",
+          "cross_network_relationships_maintained_at_faster_transition_timescales",
+          "cross_subject_variability_related_to_behavior",
+          "current_work_refers_to_hierarchical_network_dynamics",
+          "dmn_anticorrelates_with_attention_networks",
+          "dmn_dan_antagonism_consistent_with_no_direct_transition",
+          "dmn_dan_antagonism_hypothesis",
+          "dmn_dan_antagonistic_transition_example",
+          "dmn_dan_anticorrelation_transition_constraint",
+          "dmn_state_fractional_occupancy_computation",
+          "dmn_state_frequent_dan_state_rare",
+          "dynamic_repertoire_continuously_explored",
+          "dynamic_view_may_improve_diagnostic_relevance",
+          "dynamics_nonstationarities",
+          "envelope_correlation_alternates",
+          "fo_correlation_matrix_method",
+          "fo_correlations_indicate_metastate_structure",
+          "fo_estimates_averaged_state_probabilities",
+          "fo_matrix_state_correlations",
+          "focus_on_temporal_organization",
+          "follow_up_analysis_inferred_state_time_courses",
+          "fractional_occupancy_assesses_detectable_time_scales",
+          "fractional_occupancy_behavior_relationship",
+          "fractional_occupancy_correlation_method",
+          "fractional_occupancy_definition",
+          "fractional_occupancy_definition__bac0",
+          "fractional_occupancy_peak_correlation_200_400_ms",
+          "fractional_occupancy_slower_than_hmm_lifetimes",
+          "fractional_occupancy_time_courses_assess_cross_network_interactions",
+          "fractional_occupancy_time_courses_windows",
+          "functional_connectivity_fluctuations_reflect_frequent_visits",
+          "gaussian_modeling_limitation",
+          "glm_fractional_occupancy_time_windows_method",
+          "hard_classification_for_summary_statistics",
+          "hierarchical_clustering_fo_correlations",
+          "hierarchical_organization_brain_dynamics",
+          "hierarchical_transition_organization",
+          "hierarchy_emerges_from_transitions_not_correlations",
+          "hierarchy_in_fo_correlation_across_subjects",
+          "hierarchy_in_transition_probability_matrix",
+          "high_correlation_associated_with_dmn_fractional_occupancy",
+          "higher_order_cognition_metastate",
+          "hmm_accesses_network_dynamics",
+          "hmm_describes_spatial_and_temporal_characteristics",
+          "hmm_explicitly_models_temporal_dynamics",
+          "hmm_method_discrete_brain_states",
+          "hmm_methodology_inferring_discrete_brain_states",
+          "hmm_parametrizes_time_dependent_information",
+          "hmm_states_unique_repeating_networks",
+          "hmm_transition_probabilities_between_networks",
+          "hmm_transition_probability_matrix",
+          "ica_rsns_derive_from_transient_hmm_behavior",
+          "link_between_slower_and_faster_timescales",
+          "low_pass_filtered_time_courses_should_explain_worse",
+          "markovian_transition_assumption",
+          "markovian_transition_assumption__met0",
+          "metastate_fo_better_than_state_fo_question",
+          "metastate_organization_explained_by_markovian_dynamics",
+          "metastate_prediction_higher_than_single_states",
+          "metastate_r2_vs_best_state_null_hypothesis",
+          "metastates_behaviorally_relevant_beyond_states",
+          "metastates_functional_separation",
+          "metastates_functionally_separated",
+          "method_to_discover_repeating_networks",
+          "methods_enable_future_investigations",
+          "model_captures_quick_changes",
+          "motion_metastate_vs_state_correlations",
+          "network_transitions_non_random",
+          "networks_richer_spatiotemporal_dynamics",
+          "nonrandom_state_transitions_constrain_future_states",
+          "nonrandom_transitions_between_brain_states",
+          "occupancies_dominant_mode_matches_metastates",
+          "occupancy_definition",
+          "positive_traits_correlate_higher_order_cognitive_metastate_fo",
+          "predictable_spontaneous_transitions",
+          "question_state_fo_due_to_metastate_profile",
+          "regression_of_fractional_occupancy_on_amplitude_envelope",
+          "relationship_temporal_variability_and_hmm_states",
+          "resting_state_dynamics_prominent",
+          "shortest_windows_fractional_occupancy_approximates_state_time_course",
+          "sleep_motion_not_artifactual_explanation",
+          "specific_patterns_of_temporal_organization",
+          "spontaneous_activity_patterns_altered_in_disorders",
+          "spontaneous_fluctuations_span_multiple_timescales",
+          "state_fo_additional_heritable_information",
+          "state_fo_diff_related_vs_unrelated",
+          "state_occupancies_between_5_and_20_percent",
+          "state_occupancy_examined",
+          "state_time_courses_meaningful_window",
+          "states_and_metastates_fo_highly_heritable",
+          "sub_second_temporal_dynamics",
+          "temporal_organization_not_completely_random",
+          "temporal_organization_not_completely_random__fin0",
+          "temporal_organization_resting_brain",
+          "time_in_network_and_metastate_related_to_cognitive_traits",
+          "time_spent_in_metastates_associated_with_behavioral_traits",
+          "time_spent_predicts_behavioral_traits",
+          "timevarying_fc_reveals_flexibility",
+          "transition_matrix_clear_structure",
+          "transition_matrix_representation",
+          "transition_probabilities_not_random",
+          "transition_probabilities_reveal_preferences_or_antagonism",
+          "transition_probability_depends_on_fc_similarity",
+          "transition_probability_matrix",
+          "visual_states_2_6_transition_probability",
+          "whole_brain_nonrandom_transitions_implications",
+          "within_network_connectivity_rapid_fluctuations"
+        ],
+        "papers": [
+          "allen-cerebralcortex-2014.pdf",
+          "baker-elife-2014.pdf",
+          "calhoun-neuron-2014.pdf",
+          "vidaurre-smith-woolrich-2017-pnas.pdf"
+        ],
+        "best_tier": 0
+      },
+      "side_b": {
+        "entity_ids": [
+          "ent_hmm_transitions_between_large_scale_brain_networks",
+          "ent_metastates"
+        ],
+        "relationship_ids": [
+          "rel_2"
+        ],
+        "claim_ids": [],
+        "labels": [
+          "HMM transitions between large-scale brain networks",
+          "metastates"
+        ],
+        "nodes": [
+          "anticorrelation_may_arise_from_inability_to_transition_directly",
+          "average_absolute_amplitude_method",
+          "behavioural_traits_predict_states_and_metastates",
+          "between_metastate_fo_correlations_are_negative",
+          "bootstrap_confirms_metastate_separation",
+          "bootstrapped_subject_resampling_method",
+          "both_metastates_coexist_in_wakefulness",
+          "brain_transitions_stochastic_not_random",
+          "cognitive_metastate_occupancy_positive_traits",
+          "community_discovery_analysis",
+          "distinctiveness_apparent_activation_connectivity",
+          "first_metastate_composition",
+          "fo_correlations_indicate_metastate_structure",
+          "fractional_occupancy_definition__bac0",
+          "functional_connectivity_heritable_component",
+          "future_hmm_hierarchical_structure_metastates_meg_eeg",
+          "half_metastate_visits_shorter_than_15_s",
+          "hierarchical_clustering_confirms_metastates",
+          "hierarchical_metastate_organization",
+          "hierarchical_organization_two_metastates",
+          "hierarchical_transition_organization",
+          "hierarchy_emerges_from_transitions_not_correlations",
+          "hierarchy_in_transition_probability_matrix",
+          "hierarchy_of_two_metastates",
+          "high_values_indicate_deviation_from_average_activity",
+          "higher_order_cognition_metastate",
+          "hmm_parameters",
+          "hmm_reveals_hierarchical_structure",
+          "hmm_state_timepoint_relationship_method",
+          "hmm_transition_probabilities_between_networks",
+          "hmm_transition_probability_matrix",
+          "hmm_transitions_repeatable_over_subjects",
+          "low_dmn_to_putative_dan_transition_probability",
+          "metastate_1_correlation",
+          "metastate_1_high_occupancy_group_has_larger_2_to_1_transitions",
+          "metastate_2_high_occupancy_group_has_opposite_transition_pattern",
+          "metastate_cognition_sensorimotor_mapping",
+          "metastate_distribution_relation_to_sleep_and_motion",
+          "metastate_distribution_relatively_free_of_motion_confounds",
+          "metastate_dwell_times_filtered_short_visits",
+          "metastate_fo_better_than_state_fo_question",
+          "metastate_fos_consistent_across_sessions",
+          "metastate_general_temporal_pattern",
+          "metastate_occupancy_heritable",
+          "metastate_occupancy_predicted_by_behavior",
+          "metastate_occupancy_subject_specific",
+          "metastate_occurrence_varies_across_blocks",
+          "metastate_organization_beyond_sleep_wake",
+          "metastate_organization_explained_by_markovian_dynamics",
+          "metastate_prediction_higher_than_single_states",
+          "metastate_r2_vs_best_state_null_hypothesis",
+          "metastate_switch_frequency",
+          "metastate_time_subject_specific_heritable_behavior",
+          "metastates_and_states_are_heritable",
+          "metastates_are_sets_of_states_with_correlated_fo",
+          "metastates_as_high_level_cognition",
+          "metastates_behaviorally_relevant_beyond_states",
+          "metastates_functional_separation",
+          "metastates_functionally_separated",
+          "metastates_have_spatial_maps_of_average_absolute_amplitude",
+          "metastates_more_than_sleep",
+          "metastates_overlap_structural_connectivity_axis",
+          "metastates_subject_specific_and_behavior_relevant",
+          "network_transitions_non_random",
+          "new_session_metastate_occupancy_predicted",
+          "nonrandom_network_transitions",
+          "nonrandom_sequencing_hierarchically_organized",
+          "nonrandom_state_transitions_constrain_future_states",
+          "nonrandom_transitions_between_brain_states",
+          "occupancies_dominant_mode_matches_metastates",
+          "one_metastate_sensory_motor",
+          "other_metastate_higher_order_cognition",
+          "predictable_spontaneous_transitions",
+          "recalculated_transition_probability_matrix_for_two_subject_groups",
+          "resting_state_networks_hierarchically_organized_temporal_nature",
+          "second_metastate_composition",
+          "sensorimotor_metastate_higher_in_drowsiness_sleep",
+          "sensorimotor_metastate_increases_over_session",
+          "sensorimotor_perceptual_metastate",
+          "short_metastate_transitions",
+          "sleep_motion_not_artifactual_explanation",
+          "state_5_was_included_in_a_metastate_by_community_detection",
+          "states_after_regressing_metastates_out",
+          "states_and_metastates_fo_highly_heritable",
+          "states_divided_into_metastates",
+          "temporal_hierarchy_two_metastates",
+          "temporal_organization_resting_brain",
+          "time_in_network_and_metastate_heritable",
+          "time_in_network_and_metastate_related_to_cognitive_traits",
+          "time_in_network_and_metastate_subject_specific",
+          "time_spent_each_metastate_subject_specific_heritable",
+          "time_spent_in_metastates_associated_with_behavioral_traits",
+          "time_spent_visiting_brain_networks_not_random",
+          "transition_matrix_clear_structure",
+          "transition_probabilities_not_random",
+          "transition_probabilities_vary_across_subjects",
+          "transition_probability_depends_on_fc_similarity",
+          "transition_probability_matrix",
+          "transition_probability_weakly_depends_on_activation_similarity",
+          "transitions_between_networks_nonrandom",
+          "two_distinct_metastates",
+          "two_metastates_distinctive_functional_areas",
+          "two_metastates_functionally_distinct",
+          "two_metastates_revealed",
+          "two_metastates_still_evident_after_motion_regression",
+          "unanticipated_fc_states",
+          "within_metastate_cycling",
+          "within_metastate_cycling_less_between",
+          "within_network_connectivity_rapid_fluctuations"
+        ],
+        "papers": [
+          "allen-cerebralcortex-2014.pdf",
+          "baker-elife-2014.pdf",
+          "vidaurre-smith-woolrich-2017-pnas.pdf"
+        ],
+        "best_tier": 0
+      },
+      "status": "candidate",
+      "opened_round": 0,
+      "decided_round": 1,
+      "decided_by": "B28",
+      "reason": "Candidate link: transition-based summary measures such as transition-graph entropy could connect the core transition-dynamics side to metastate structure, because the graph shows non-random transitions and more within- than between-metastate cycling. This is worth checking empirically by computing subject-level transition entropy and testing whether it tracks metastate organization and predicts traits beyond single-state occupancy.",
+      "search": {
+        "round": 0,
+        "max_hops": 4,
+        "paths": [
+          [
+            "anticorrelation_may_arise_from_inability_to_transition_directly"
+          ],
+          [
+            "brain_transitions_stochastic_not_random"
+          ],
+          [
+            "cognitive_metastate_occupancy_positive_traits"
+          ]
+        ],
+        "nearest": [],
+        "note": "A node refers to both sides."
+      },
+      "possible_links": [
+        {
+          "link_id": "gap_1_L1",
+          "gap_id": "gap_1",
+          "agent_name": "Theoretical",
+          "round": 1,
+          "description": "A possible link is that transition-based summary measures of HMM dynamics could connect broad brain-state transition dynamics to metastate structure more strongly than single-state occupancy does.",
+          "reasoning": "The graph shows that transitions are nonrandom and structured into metastates (transition_probabilities_not_random, hierarchy_of_two_metastates) and separately that occupancy-based metastate measures predict behavior better than single-state measures (metastate_prediction_higher_than_single_states). This suggests, but does not show, that a transition-summary metric might bridge the core claim to metastates.",
+          "from_nodes": [
+            "transition_probabilities_not_random",
+            "hierarchy_of_two_metastates"
+          ],
+          "to_nodes": [
+            "metastate_prediction_higher_than_single_states",
+            "fractional_occupancy_behavior_relationship"
+          ],
+          "would_establish": "Compute subject-level transition metrics such as entropy from the HMM transition matrix and test whether they predict the same behavioral traits better than single-state occupancy and whether they align with metastate organization.",
+          "plausibility": 5,
+          "proposal_id": "P64",
+          "decision": "recorded",
+          "scientist_verdict": null
+        },
+        {
+          "link_id": "gap_1_L2",
+          "gap_id": "gap_1",
+          "agent_name": "Empirical",
+          "round": 1,
+          "description": "A transition-based summary such as transition-graph entropy could relate to metastate structure because non-random within- versus between-metastate cycling constrains transition diversity.",
+          "reasoning": "Starting from ent_brain_state_transition_dynamics evidence of non-random transitions and ent_hmm_transitions_between_large_scale_brain_networks evidence of two metastates, one could expect lower or differently patterned entropy when transitions are concentrated within metastates rather than distributed evenly. But the graph contains no entropy measure.",
+          "from_nodes": [
+            "transition_probabilities_not_random",
+            "within_metastate_cycling"
+          ],
+          "to_nodes": [
+            "hierarchy_of_two_metastates",
+            "two_distinct_metastates"
+          ],
+          "would_establish": "Compute subject-level transition-graph entropy from HMM transition sequences or matrices and test whether it varies systematically with within-versus-between metastate cycling and predicts traits beyond single-state occupancy.",
+          "plausibility": 6,
+          "proposal_id": "P96",
+          "decision": "recorded",
+          "scientist_verdict": null
+        }
+      ],
+      "bridged_by": []
+    },
+    {
+      "gap_id": "gap_2",
+      "kind": "off_core",
+      "side_a": {
+        "entity_ids": [
+          "ent_brain_state_transition_dynamics",
+          "ent_fractional_occupancy_of_single_state",
+          "ent_transdiagnostic_dimensions_of_cognitive_flexibility",
+          "ent_transition_graph_entropy"
+        ],
+        "relationship_ids": [
+          "rel_1"
+        ],
+        "claim_ids": [
+          "claim_0"
+        ],
+        "labels": [
+          "transdiagnostic dimensions of cognitive flexibility",
+          "transition-graph entropy",
+          "fractional occupancy of a single state",
+          "brain-state transition dynamics"
+        ],
+        "nodes": [
+          "all_states_present_in_all_subjects",
+          "anticorrelation_may_arise_from_inability_to_transition_directly",
+          "approach_overcomes_sliding_window_limitations",
+          "brain_transitions_stochastic_not_random",
+          "causal_link_between_timescales_not_established",
+          "chronnectome_assumption",
+          "chronnectome_definition",
+          "chronnectome_model",
+          "cognitive_metastate_occupancy_positive_traits",
+          "computed_sliding_window_envelope_correlation",
+          "connectivity_changes_smoother_than_activation_changes",
+          "coordination_patterns_provide_flexibility",
+          "cross_network_interactions_assessed",
+          "cross_network_relationships_maintained_at_faster_transition_timescales",
+          "cross_subject_variability_related_to_behavior",
+          "current_work_refers_to_hierarchical_network_dynamics",
+          "dmn_anticorrelates_with_attention_networks",
+          "dmn_dan_antagonism_consistent_with_no_direct_transition",
+          "dmn_dan_antagonism_hypothesis",
+          "dmn_dan_antagonistic_transition_example",
+          "dmn_dan_anticorrelation_transition_constraint",
+          "dmn_state_fractional_occupancy_computation",
+          "dmn_state_frequent_dan_state_rare",
+          "dynamic_repertoire_continuously_explored",
+          "dynamic_view_may_improve_diagnostic_relevance",
+          "dynamics_nonstationarities",
+          "envelope_correlation_alternates",
+          "fo_correlation_matrix_method",
+          "fo_correlations_indicate_metastate_structure",
+          "fo_estimates_averaged_state_probabilities",
+          "fo_matrix_state_correlations",
+          "focus_on_temporal_organization",
+          "follow_up_analysis_inferred_state_time_courses",
+          "fractional_occupancy_assesses_detectable_time_scales",
+          "fractional_occupancy_behavior_relationship",
+          "fractional_occupancy_correlation_method",
+          "fractional_occupancy_definition",
+          "fractional_occupancy_definition__bac0",
+          "fractional_occupancy_peak_correlation_200_400_ms",
+          "fractional_occupancy_slower_than_hmm_lifetimes",
+          "fractional_occupancy_time_courses_assess_cross_network_interactions",
+          "fractional_occupancy_time_courses_windows",
+          "functional_connectivity_fluctuations_reflect_frequent_visits",
+          "gaussian_modeling_limitation",
+          "glm_fractional_occupancy_time_windows_method",
+          "hard_classification_for_summary_statistics",
+          "hierarchical_clustering_fo_correlations",
+          "hierarchical_organization_brain_dynamics",
+          "hierarchical_transition_organization",
+          "hierarchy_emerges_from_transitions_not_correlations",
+          "hierarchy_in_fo_correlation_across_subjects",
+          "hierarchy_in_transition_probability_matrix",
+          "high_correlation_associated_with_dmn_fractional_occupancy",
+          "higher_order_cognition_metastate",
+          "hmm_accesses_network_dynamics",
+          "hmm_describes_spatial_and_temporal_characteristics",
+          "hmm_explicitly_models_temporal_dynamics",
+          "hmm_method_discrete_brain_states",
+          "hmm_methodology_inferring_discrete_brain_states",
+          "hmm_parametrizes_time_dependent_information",
+          "hmm_states_unique_repeating_networks",
+          "hmm_transition_probabilities_between_networks",
+          "hmm_transition_probability_matrix",
+          "ica_rsns_derive_from_transient_hmm_behavior",
+          "link_between_slower_and_faster_timescales",
+          "low_pass_filtered_time_courses_should_explain_worse",
+          "markovian_transition_assumption",
+          "markovian_transition_assumption__met0",
+          "metastate_fo_better_than_state_fo_question",
+          "metastate_organization_explained_by_markovian_dynamics",
+          "metastate_prediction_higher_than_single_states",
+          "metastate_r2_vs_best_state_null_hypothesis",
+          "metastates_behaviorally_relevant_beyond_states",
+          "metastates_functional_separation",
+          "metastates_functionally_separated",
+          "method_to_discover_repeating_networks",
+          "methods_enable_future_investigations",
+          "model_captures_quick_changes",
+          "motion_metastate_vs_state_correlations",
+          "network_transitions_non_random",
+          "networks_richer_spatiotemporal_dynamics",
+          "nonrandom_state_transitions_constrain_future_states",
+          "nonrandom_transitions_between_brain_states",
+          "occupancies_dominant_mode_matches_metastates",
+          "occupancy_definition",
+          "positive_traits_correlate_higher_order_cognitive_metastate_fo",
+          "predictable_spontaneous_transitions",
+          "question_state_fo_due_to_metastate_profile",
+          "regression_of_fractional_occupancy_on_amplitude_envelope",
+          "relationship_temporal_variability_and_hmm_states",
+          "resting_state_dynamics_prominent",
+          "shortest_windows_fractional_occupancy_approximates_state_time_course",
+          "sleep_motion_not_artifactual_explanation",
+          "specific_patterns_of_temporal_organization",
+          "spontaneous_activity_patterns_altered_in_disorders",
+          "spontaneous_fluctuations_span_multiple_timescales",
+          "state_fo_additional_heritable_information",
+          "state_fo_diff_related_vs_unrelated",
+          "state_occupancies_between_5_and_20_percent",
+          "state_occupancy_examined",
+          "state_time_courses_meaningful_window",
+          "states_and_metastates_fo_highly_heritable",
+          "sub_second_temporal_dynamics",
+          "temporal_organization_not_completely_random",
+          "temporal_organization_not_completely_random__fin0",
+          "temporal_organization_resting_brain",
+          "time_in_network_and_metastate_related_to_cognitive_traits",
+          "time_spent_in_metastates_associated_with_behavioral_traits",
+          "time_spent_predicts_behavioral_traits",
+          "timevarying_fc_reveals_flexibility",
+          "transition_matrix_clear_structure",
+          "transition_matrix_representation",
+          "transition_probabilities_not_random",
+          "transition_probabilities_reveal_preferences_or_antagonism",
+          "transition_probability_depends_on_fc_similarity",
+          "transition_probability_matrix",
+          "visual_states_2_6_transition_probability",
+          "whole_brain_nonrandom_transitions_implications",
+          "within_network_connectivity_rapid_fluctuations"
+        ],
+        "papers": [
+          "allen-cerebralcortex-2014.pdf",
+          "baker-elife-2014.pdf",
+          "calhoun-neuron-2014.pdf",
+          "vidaurre-smith-woolrich-2017-pnas.pdf"
+        ],
+        "best_tier": 0
+      },
+      "side_b": {
+        "entity_ids": [
+          "ent_behavioural_traits",
+          "ent_heritability",
+          "ent_intelligence",
+          "ent_metastate_transition_profiles",
+          "ent_personality",
+          "ent_subject_identity"
+        ],
+        "relationship_ids": [
+          "rel_3",
+          "rel_4",
+          "rel_5"
+        ],
+        "claim_ids": [],
+        "labels": [
+          "metastate-transition profiles",
+          "subject identity",
+          "heritability",
+          "behavioural traits",
+          "intelligence",
+          "personality"
+        ],
+        "nodes": [
+          "behavioral_traits_brain_states_two_groups",
+          "behavioural_traits_predict_states_and_metastates",
+          "cognitive_metastate_occupancy_positive_traits",
+          "cross_subject_variability_related_to_behavior",
+          "cross_subject_variability_related_to_heritability",
+          "estimations_related_to_behavior_and_heritability",
+          "familial_gradient_metastate_profile_similarity",
+          "fo_estimates_averaged_state_probabilities",
+          "fractional_occupancy_behavior_relationship",
+          "functional_connectivity_heritable_component",
+          "hierarchy_in_fo_correlation_across_subjects",
+          "hierarchy_of_two_metastates",
+          "metastate_1_high_occupancy_group_has_larger_2_to_1_transitions",
+          "metastate_2_high_occupancy_group_has_opposite_transition_pattern",
+          "metastate_fo_better_than_state_fo_question",
+          "metastate_occupancy_heritable",
+          "metastate_occupancy_predicted_by_behavior",
+          "metastate_occupancy_subject_specific",
+          "metastate_profile_heritability",
+          "metastate_time_subject_specific_heritable_behavior",
+          "metastates_and_states_are_heritable",
+          "metastates_behaviorally_relevant_beyond_states",
+          "metastates_functional_separation",
+          "metastates_subject_specific_and_behavior_relevant",
+          "motion_metastate_profile_low_correlation",
+          "motion_metastate_vs_state_correlations",
+          "occupancies_dominant_mode_matches_metastates",
+          "positive_traits_correlate_higher_order_cognitive_metastate_fo",
+          "psqi_correlation_lower_than_behavioral_variables",
+          "psqi_correlation_lower_than_most_states",
+          "psqi_uncorrelated_with_metastate_profile",
+          "question_state_fo_due_to_metastate_profile",
+          "recalculated_transition_probability_matrix_for_two_subject_groups",
+          "related_subjects_more_similar_metastate_profiles",
+          "state_fo_additional_heritable_information",
+          "state_fo_diff_related_vs_unrelated",
+          "states_and_metastates_fo_highly_heritable",
+          "subject_characteristic_state_time_course",
+          "subject_specific_hmms_adapt_to_individual_patterns",
+          "time_in_network_and_metastate_heritable",
+          "time_in_network_and_metastate_related_to_cognitive_traits",
+          "time_in_network_and_metastate_subject_specific",
+          "time_spent_each_metastate_subject_specific_heritable",
+          "time_spent_in_metastates_associated_with_behavioral_traits",
+          "time_spent_predicts_behavioral_traits",
+          "transition_matrix_clear_structure",
+          "transition_probabilities_vary_across_subjects",
+          "whole_brain_nonrandom_transitions_implications",
+          "within_metastate_cycling",
+          "within_metastate_cycling_less_between"
+        ],
+        "papers": [
+          "baker-elife-2014.pdf",
+          "vidaurre-smith-woolrich-2017-pnas.pdf"
+        ],
+        "best_tier": 0
+      },
+      "status": "bridged",
+      "opened_round": 0,
+      "decided_round": 1,
+      "decided_by": "B29",
+      "reason": "Candidate link: subject-specific transition features derived from transition matrices may predict behavioral traits or reflect heritable individual differences beyond occupancy/profile measures. The graph shows transition probabilities vary across subjects and separately shows occupancy/profile links to behavior and heritability, making this a plausible but untested bridge. The map now joins the sides through grounded relationships (rel_11, rel_12, rel_9).",
+      "search": {
+        "round": 0,
+        "max_hops": 4,
+        "paths": [
+          [
+            "cognitive_metastate_occupancy_positive_traits"
+          ],
+          [
+            "cross_subject_variability_related_to_behavior"
+          ],
+          [
+            "fo_estimates_averaged_state_probabilities"
+          ]
+        ],
+        "nearest": [],
+        "note": "A node refers to both sides."
+      },
+      "possible_links": [
+        {
+          "link_id": "gap_2_L1",
+          "gap_id": "gap_2",
+          "agent_name": "Methodology",
+          "round": 1,
+          "description": "A transition-focused metric derived from subject-specific transition matrices might predict behavioral traits beyond occupancy-based measures.",
+          "reasoning": "The graph shows that transition probabilities vary across subjects and that metastate/state occupancy/profile measures relate to behavior, but it does not directly connect transition-profile metrics themselves to behavior. A natural conjecture is that subject variation in transition structure could add predictive value beyond occupancy.",
+          "from_nodes": [
+            "transition_probabilities_vary_across_subjects",
+            "brain_transitions_stochastic_not_random"
+          ],
+          "to_nodes": [
+            "time_spent_in_metastates_associated_with_behavioral_traits",
+            "fractional_occupancy_behavior_relationship"
+          ],
+          "would_establish": "Compute subject-level transition features such as entropy or metastate-switch structure from the same HMM and test whether they predict behavioral traits better than or independently of single-state or metastate occupancy in held-out subjects.",
+          "plausibility": 6,
+          "proposal_id": "P30",
+          "decision": "recorded",
+          "scientist_verdict": null
+        },
+        {
+          "link_id": "gap_2_L2",
+          "gap_id": "gap_2",
+          "agent_name": "Theoretical",
+          "round": 1,
+          "description": "A possible link is that individual differences in metastate-transition profiles, beyond occupancy/profile measures, may relate to behavioral traits and heritability.",
+          "reasoning": "The graph supports transition_probabilities_vary_across_subjects and also supports behavioral and heritability effects for metastate occupancy/profile measures. It does not directly join these into a tested transition-profile-to-trait path.",
+          "from_nodes": [
+            "transition_probabilities_vary_across_subjects"
+          ],
+          "to_nodes": [
+            "metastate_profile_heritability",
+            "time_spent_in_metastates_associated_with_behavioral_traits"
+          ],
+          "would_establish": "Estimate full subject-specific metastate-transition profiles across sessions and test their reliability, familial similarity, and predictive value for behavioral traits after controlling for metastate occupancy.",
+          "plausibility": 6,
+          "proposal_id": "P65",
+          "decision": "recorded",
+          "scientist_verdict": null
+        },
+        {
+          "link_id": "gap_2_L3",
+          "gap_id": "gap_2",
+          "agent_name": "Empirical",
+          "round": 1,
+          "description": "Metastate-transition profiles may predict behavior independently of occupancy/profile if between-subject variation in transition probabilities carries additional trait-relevant information.",
+          "reasoning": "The graph shows transition_probabilities_vary_across_subjects and occupancy/profile-behavior links, but does not join them directly with a measured transition-profile-to-trait test.",
+          "from_nodes": [
+            "transition_probabilities_vary_across_subjects"
+          ],
+          "to_nodes": [
+            "fractional_occupancy_behavior_relationship",
+            "time_spent_in_metastates_associated_with_behavioral_traits"
+          ],
+          "would_establish": "Estimate subject-specific transition features and test, in the same cohort, whether they explain behavioral traits after controlling for state and metastate occupancy/profile.",
+          "plausibility": 7,
+          "proposal_id": "P97",
+          "decision": "recorded",
+          "scientist_verdict": null
+        }
+      ],
+      "bridged_by": [
+        "rel_11",
+        "rel_12",
+        "rel_9"
+      ]
+    },
+    {
+      "gap_id": "gap_3",
+      "kind": "off_core",
+      "side_a": {
+        "entity_ids": [
+          "ent_hmm_transitions_between_large_scale_brain_networks",
+          "ent_metastates"
+        ],
+        "relationship_ids": [
+          "rel_2"
+        ],
+        "claim_ids": [
+          "claim_1a"
+        ],
+        "labels": [
+          "HMM transitions between large-scale brain networks",
+          "metastates"
+        ],
+        "nodes": [
+          "anticorrelation_may_arise_from_inability_to_transition_directly",
+          "average_absolute_amplitude_method",
+          "behavioural_traits_predict_states_and_metastates",
+          "between_metastate_fo_correlations_are_negative",
+          "bootstrap_confirms_metastate_separation",
+          "bootstrapped_subject_resampling_method",
+          "both_metastates_coexist_in_wakefulness",
+          "brain_transitions_stochastic_not_random",
+          "cognitive_metastate_occupancy_positive_traits",
+          "community_discovery_analysis",
+          "distinctiveness_apparent_activation_connectivity",
+          "first_metastate_composition",
+          "fo_correlations_indicate_metastate_structure",
+          "fractional_occupancy_definition__bac0",
+          "functional_connectivity_heritable_component",
+          "future_hmm_hierarchical_structure_metastates_meg_eeg",
+          "half_metastate_visits_shorter_than_15_s",
+          "hierarchical_clustering_confirms_metastates",
+          "hierarchical_metastate_organization",
+          "hierarchical_organization_two_metastates",
+          "hierarchical_transition_organization",
+          "hierarchy_emerges_from_transitions_not_correlations",
+          "hierarchy_in_transition_probability_matrix",
+          "hierarchy_of_two_metastates",
+          "high_values_indicate_deviation_from_average_activity",
+          "higher_order_cognition_metastate",
+          "hmm_parameters",
+          "hmm_reveals_hierarchical_structure",
+          "hmm_state_timepoint_relationship_method",
+          "hmm_transition_probabilities_between_networks",
+          "hmm_transition_probability_matrix",
+          "hmm_transitions_repeatable_over_subjects",
+          "low_dmn_to_putative_dan_transition_probability",
+          "metastate_1_correlation",
+          "metastate_1_high_occupancy_group_has_larger_2_to_1_transitions",
+          "metastate_2_high_occupancy_group_has_opposite_transition_pattern",
+          "metastate_cognition_sensorimotor_mapping",
+          "metastate_distribution_relation_to_sleep_and_motion",
+          "metastate_distribution_relatively_free_of_motion_confounds",
+          "metastate_dwell_times_filtered_short_visits",
+          "metastate_fo_better_than_state_fo_question",
+          "metastate_fos_consistent_across_sessions",
+          "metastate_general_temporal_pattern",
+          "metastate_occupancy_heritable",
+          "metastate_occupancy_predicted_by_behavior",
+          "metastate_occupancy_subject_specific",
+          "metastate_occurrence_varies_across_blocks",
+          "metastate_organization_beyond_sleep_wake",
+          "metastate_organization_explained_by_markovian_dynamics",
+          "metastate_prediction_higher_than_single_states",
+          "metastate_r2_vs_best_state_null_hypothesis",
+          "metastate_switch_frequency",
+          "metastate_time_subject_specific_heritable_behavior",
+          "metastates_and_states_are_heritable",
+          "metastates_are_sets_of_states_with_correlated_fo",
+          "metastates_as_high_level_cognition",
+          "metastates_behaviorally_relevant_beyond_states",
+          "metastates_functional_separation",
+          "metastates_functionally_separated",
+          "metastates_have_spatial_maps_of_average_absolute_amplitude",
+          "metastates_more_than_sleep",
+          "metastates_overlap_structural_connectivity_axis",
+          "metastates_subject_specific_and_behavior_relevant",
+          "network_transitions_non_random",
+          "new_session_metastate_occupancy_predicted",
+          "nonrandom_network_transitions",
+          "nonrandom_sequencing_hierarchically_organized",
+          "nonrandom_state_transitions_constrain_future_states",
+          "nonrandom_transitions_between_brain_states",
+          "occupancies_dominant_mode_matches_metastates",
+          "one_metastate_sensory_motor",
+          "other_metastate_higher_order_cognition",
+          "predictable_spontaneous_transitions",
+          "recalculated_transition_probability_matrix_for_two_subject_groups",
+          "resting_state_networks_hierarchically_organized_temporal_nature",
+          "second_metastate_composition",
+          "sensorimotor_metastate_higher_in_drowsiness_sleep",
+          "sensorimotor_metastate_increases_over_session",
+          "sensorimotor_perceptual_metastate",
+          "short_metastate_transitions",
+          "sleep_motion_not_artifactual_explanation",
+          "state_5_was_included_in_a_metastate_by_community_detection",
+          "states_after_regressing_metastates_out",
+          "states_and_metastates_fo_highly_heritable",
+          "states_divided_into_metastates",
+          "temporal_hierarchy_two_metastates",
+          "temporal_organization_resting_brain",
+          "time_in_network_and_metastate_heritable",
+          "time_in_network_and_metastate_related_to_cognitive_traits",
+          "time_in_network_and_metastate_subject_specific",
+          "time_spent_each_metastate_subject_specific_heritable",
+          "time_spent_in_metastates_associated_with_behavioral_traits",
+          "time_spent_visiting_brain_networks_not_random",
+          "transition_matrix_clear_structure",
+          "transition_probabilities_not_random",
+          "transition_probabilities_vary_across_subjects",
+          "transition_probability_depends_on_fc_similarity",
+          "transition_probability_matrix",
+          "transition_probability_weakly_depends_on_activation_similarity",
+          "transitions_between_networks_nonrandom",
+          "two_distinct_metastates",
+          "two_metastates_distinctive_functional_areas",
+          "two_metastates_functionally_distinct",
+          "two_metastates_revealed",
+          "two_metastates_still_evident_after_motion_regression",
+          "within_metastate_cycling",
+          "within_metastate_cycling_less_between"
+        ],
+        "papers": [
+          "baker-elife-2014.pdf",
+          "vidaurre-smith-woolrich-2017-pnas.pdf"
+        ],
+        "best_tier": 0
+      },
+      "side_b": {
+        "entity_ids": [
+          "ent_fast_transient_states",
+          "ent_meaningful_neural_signal",
+          "ent_meg",
+          "ent_sub_second_dwell_times",
+          "ent_temporal_granularity_of_state_transitions",
+          "ent_whole_brain_neural_activity"
+        ],
+        "relationship_ids": [
+          "rel_10",
+          "rel_6",
+          "rel_7",
+          "rel_8"
+        ],
+        "claim_ids": [
+          "claim_2"
+        ],
+        "labels": [
+          "whole-brain neural activity",
+          "fast transient states",
+          "sub-second dwell times",
+          "MEG",
+          "temporal granularity of state transitions",
+          "informative neural structure"
+        ],
+        "nodes": [
+          "approach_accesses_fast_temporal_scales",
+          "baker_used_meg_scan",
+          "band_limited_envelopes_source_reconstructed_meg",
+          "beamformer_weights_from_covariance_and_lead_fields",
+          "beamforming_adaptive_spatial_filter",
+          "brain_states_fluctuate_two_orders_faster",
+          "brain_transitions_stochastic_not_random",
+          "causal_link_between_timescales_not_established",
+          "caution_interpreting_fast_switching",
+          "confirming_recent_fmri_meg_studies",
+          "custom_scalar_beamformer_in_spm8",
+          "direct_hmm_eeg_relationship_unconfirmed_without_concurrent_measurement",
+          "fast_within_state_timescale_limits_cross_network_insight",
+          "follow_up_analysis_inferred_state_time_courses",
+          "future_hmm_hierarchical_structure_metastates_meg_eeg",
+          "head_localization_hpi",
+          "hmm_identifies_brain_states_corresponding_to_established_rsns",
+          "hmm_methodology_inferring_discrete_brain_states",
+          "hmm_mutual_exclusion_prohibits_temporal_overlap",
+          "hmm_states_consistent_with_ica_networks",
+          "inferred_state_unique_whole_brain_activity_pattern",
+          "inferred_states_resemble_rsns",
+          "internal_activity_requests_change_whole_brain_fc",
+          "lcmv_scalar_beamformer_used",
+          "low_pass_filtered_time_courses_should_explain_worse",
+          "meg_data_projected_to_8mm_grid",
+          "meg_derived_dmn_with_pcc_under_restricted_timepoints",
+          "meg_detects_brain_activity_changes_more_rapidly_than_fmri",
+          "meg_eeg_direct_high_temporal_resolution",
+          "meg_evidence_for_pcc_is_varied",
+          "meg_graph_analyses_found_hubs_not_pcc",
+          "meg_relative_insensitivity_to_deep_sources",
+          "meg_sensor_locations_registered_to_anatomy",
+          "meg_source_space_improves_interpretability",
+          "meg_spontaneous_activity_method",
+          "meg_system_parameters",
+          "pcc_absent_in_meg_temporal_ica_rsns",
+          "rapid_neuronal_dynamics_underpin_connectivity",
+          "real_data_contrast_with_control",
+          "resting_state_meg_recording",
+          "resting_state_network_activity_shorter_lived_than_previously_thought",
+          "resting_state_networks_stable_100_to_200_ms",
+          "short_lived_states_identified",
+          "slow_fluctuations_band_limited_amplitude_correlations_capture_similar_phenomena_as_hmm_states",
+          "slow_fluctuations_underlie_meg_rsns",
+          "state_life_times_100_to_200_ms",
+          "study_identifies_transient_networks",
+          "sub_second_reorganization_needed",
+          "sub_second_temporal_dynamics",
+          "sub_second_temporal_dynamics_200_400_ms",
+          "temporal_organization_resting_brain",
+          "temporal_variability_seconds_to_tens",
+          "time_scales_absent_in_surrogates",
+          "transient_brain_states_100_200_ms",
+          "transition_probabilities_not_random",
+          "transition_probability_depends_on_fc_similarity",
+          "transition_probability_weakly_depends_on_activation_similarity",
+          "whole_brain_activity_distinct_connectivity_patterns",
+          "whole_brain_spontaneous_activity_characterized",
+          "within_network_connectivity_rapid_fluctuations"
+        ],
+        "papers": [
+          "allen-cerebralcortex-2014.pdf",
+          "baker-elife-2014.pdf",
+          "vidaurre-smith-woolrich-2017-pnas.pdf"
+        ],
+        "best_tier": 0
+      },
+      "status": "no_link",
+      "opened_round": 0,
+      "decided_round": 1,
+      "decided_by": "B30",
+      "reason": "No auditor supplied a grounded conjectured bridge here, and the current graph does not join the core claim components to whole-brain neural activity / fast transient states / sub-second dwell times in a way that bears directly on the proposed predictor comparison. The Searchlight paths are only pointers, not evidence.",
+      "search": null,
+      "possible_links": [],
+      "bridged_by": []
+    },
+    {
+      "gap_id": "gap_4",
+      "kind": "off_core",
+      "side_a": {
+        "entity_ids": [
+          "ent_brain_state_transition_dynamics",
+          "ent_fractional_occupancy_of_single_state",
+          "ent_transdiagnostic_dimensions_of_cognitive_flexibility",
+          "ent_transition_graph_entropy"
+        ],
+        "relationship_ids": [
+          "rel_1"
+        ],
+        "claim_ids": [
+          "claim_0"
+        ],
+        "labels": [
+          "transdiagnostic dimensions of cognitive flexibility",
+          "transition-graph entropy",
+          "fractional occupancy of a single state",
+          "brain-state transition dynamics"
+        ],
+        "nodes": [
+          "all_states_present_in_all_subjects",
+          "anticorrelation_may_arise_from_inability_to_transition_directly",
+          "approach_overcomes_sliding_window_limitations",
+          "brain_transitions_stochastic_not_random",
+          "causal_link_between_timescales_not_established",
+          "chronnectome_assumption",
+          "chronnectome_definition",
+          "chronnectome_model",
+          "cognitive_metastate_occupancy_positive_traits",
+          "computed_sliding_window_envelope_correlation",
+          "connectivity_changes_smoother_than_activation_changes",
+          "coordination_patterns_provide_flexibility",
+          "cross_network_interactions_assessed",
+          "cross_network_relationships_maintained_at_faster_transition_timescales",
+          "cross_subject_variability_related_to_behavior",
+          "current_work_refers_to_hierarchical_network_dynamics",
+          "dmn_anticorrelates_with_attention_networks",
+          "dmn_dan_antagonism_consistent_with_no_direct_transition",
+          "dmn_dan_antagonism_hypothesis",
+          "dmn_dan_antagonistic_transition_example",
+          "dmn_dan_anticorrelation_transition_constraint",
+          "dmn_state_fractional_occupancy_computation",
+          "dmn_state_frequent_dan_state_rare",
+          "dynamic_repertoire_continuously_explored",
+          "dynamic_view_may_improve_diagnostic_relevance",
+          "dynamics_nonstationarities",
+          "envelope_correlation_alternates",
+          "fo_correlation_matrix_method",
+          "fo_correlations_indicate_metastate_structure",
+          "fo_estimates_averaged_state_probabilities",
+          "fo_matrix_state_correlations",
+          "focus_on_temporal_organization",
+          "follow_up_analysis_inferred_state_time_courses",
+          "fractional_occupancy_assesses_detectable_time_scales",
+          "fractional_occupancy_behavior_relationship",
+          "fractional_occupancy_correlation_method",
+          "fractional_occupancy_definition",
+          "fractional_occupancy_definition__bac0",
+          "fractional_occupancy_peak_correlation_200_400_ms",
+          "fractional_occupancy_slower_than_hmm_lifetimes",
+          "fractional_occupancy_time_courses_assess_cross_network_interactions",
+          "fractional_occupancy_time_courses_windows",
+          "functional_connectivity_fluctuations_reflect_frequent_visits",
+          "gaussian_modeling_limitation",
+          "glm_fractional_occupancy_time_windows_method",
+          "hard_classification_for_summary_statistics",
+          "hierarchical_clustering_fo_correlations",
+          "hierarchical_organization_brain_dynamics",
+          "hierarchical_transition_organization",
+          "hierarchy_emerges_from_transitions_not_correlations",
+          "hierarchy_in_fo_correlation_across_subjects",
+          "hierarchy_in_transition_probability_matrix",
+          "high_correlation_associated_with_dmn_fractional_occupancy",
+          "higher_order_cognition_metastate",
+          "hmm_accesses_network_dynamics",
+          "hmm_describes_spatial_and_temporal_characteristics",
+          "hmm_explicitly_models_temporal_dynamics",
+          "hmm_method_discrete_brain_states",
+          "hmm_methodology_inferring_discrete_brain_states",
+          "hmm_parametrizes_time_dependent_information",
+          "hmm_states_unique_repeating_networks",
+          "hmm_transition_probabilities_between_networks",
+          "hmm_transition_probability_matrix",
+          "ica_rsns_derive_from_transient_hmm_behavior",
+          "link_between_slower_and_faster_timescales",
+          "low_pass_filtered_time_courses_should_explain_worse",
+          "markovian_transition_assumption",
+          "markovian_transition_assumption__met0",
+          "metastate_fo_better_than_state_fo_question",
+          "metastate_organization_explained_by_markovian_dynamics",
+          "metastate_prediction_higher_than_single_states",
+          "metastate_r2_vs_best_state_null_hypothesis",
+          "metastates_behaviorally_relevant_beyond_states",
+          "metastates_functional_separation",
+          "metastates_functionally_separated",
+          "method_to_discover_repeating_networks",
+          "methods_enable_future_investigations",
+          "model_captures_quick_changes",
+          "motion_metastate_vs_state_correlations",
+          "network_transitions_non_random",
+          "networks_richer_spatiotemporal_dynamics",
+          "nonrandom_state_transitions_constrain_future_states",
+          "nonrandom_transitions_between_brain_states",
+          "occupancies_dominant_mode_matches_metastates",
+          "occupancy_definition",
+          "positive_traits_correlate_higher_order_cognitive_metastate_fo",
+          "predictable_spontaneous_transitions",
+          "question_state_fo_due_to_metastate_profile",
+          "regression_of_fractional_occupancy_on_amplitude_envelope",
+          "relationship_temporal_variability_and_hmm_states",
+          "resting_state_dynamics_prominent",
+          "shortest_windows_fractional_occupancy_approximates_state_time_course",
+          "sleep_motion_not_artifactual_explanation",
+          "specific_patterns_of_temporal_organization",
+          "spontaneous_activity_patterns_altered_in_disorders",
+          "spontaneous_fluctuations_span_multiple_timescales",
+          "state_fo_additional_heritable_information",
+          "state_fo_diff_related_vs_unrelated",
+          "state_occupancies_between_5_and_20_percent",
+          "state_occupancy_examined",
+          "state_time_courses_meaningful_window",
+          "states_and_metastates_fo_highly_heritable",
+          "sub_second_temporal_dynamics",
+          "temporal_organization_not_completely_random",
+          "temporal_organization_not_completely_random__fin0",
+          "temporal_organization_resting_brain",
+          "time_in_network_and_metastate_related_to_cognitive_traits",
+          "time_spent_in_metastates_associated_with_behavioral_traits",
+          "time_spent_predicts_behavioral_traits",
+          "timevarying_fc_reveals_flexibility",
+          "transition_matrix_clear_structure",
+          "transition_matrix_representation",
+          "transition_probabilities_not_random",
+          "transition_probabilities_reveal_preferences_or_antagonism",
+          "transition_probability_depends_on_fc_similarity",
+          "transition_probability_matrix",
+          "visual_states_2_6_transition_probability",
+          "whole_brain_nonrandom_transitions_implications",
+          "within_network_connectivity_rapid_fluctuations"
+        ],
+        "papers": [
+          "allen-cerebralcortex-2014.pdf",
+          "baker-elife-2014.pdf",
+          "calhoun-neuron-2014.pdf",
+          "vidaurre-smith-woolrich-2017-pnas.pdf"
+        ],
+        "best_tier": 0
+      },
+      "side_b": {
+        "entity_ids": [
+          "ent_meaningful_neural_signal",
+          "ent_temporal_granularity_of_state_transitions"
+        ],
+        "relationship_ids": [
+          "rel_8"
+        ],
+        "claim_ids": [],
+        "labels": [
+          "temporal granularity of state transitions",
+          "meaningful neural signal"
+        ],
+        "nodes": [
+          "approach_accesses_fast_temporal_scales",
+          "brain_states_fluctuate_two_orders_faster",
+          "brain_transitions_stochastic_not_random",
+          "electrophysiological_basis_of_networks",
+          "general_characteristic_human_cognition",
+          "hierarchical_organization_brain_dynamics",
+          "low_pass_filtered_time_courses_should_explain_worse",
+          "meg_eeg_direct_high_temporal_resolution",
+          "metastates_functional_separation",
+          "networks_have_electrophysiological_basis",
+          "predictable_spontaneous_transitions",
+          "rapid_neuronal_dynamics_underpin_connectivity",
+          "real_data_contrast_with_control",
+          "resting_brain_activity_organizes_networks",
+          "resting_state_networks_hierarchically_organized_temporal_nature",
+          "short_lived_states_identified",
+          "spontaneous_fluctuations_hallmark",
+          "spontaneous_fluctuations_span_multiple_timescales",
+          "state_time_courses_meaningful_window",
+          "sub_second_reorganization_needed",
+          "sub_second_temporal_dynamics_200_400_ms",
+          "temporal_hierarchy_two_metastates",
+          "temporal_organization_not_completely_random",
+          "temporal_organization_resting_brain",
+          "transient_brain_states_100_200_ms",
+          "transition_probabilities_not_random",
+          "transition_probability_depends_on_fc_similarity",
+          "transition_probability_weakly_depends_on_activation_similarity",
+          "unanticipated_fc_states",
+          "within_network_connectivity_rapid_fluctuations"
+        ],
+        "papers": [
+          "allen-cerebralcortex-2014.pdf",
+          "baker-elife-2014.pdf",
+          "calhoun-neuron-2014.pdf",
+          "vidaurre-smith-woolrich-2017-pnas.pdf"
+        ],
+        "best_tier": 0
+      },
+      "status": "candidate",
+      "opened_round": 0,
+      "decided_round": 1,
+      "decided_by": "B31",
+      "reason": "Candidate link: fine temporal granularity may be one mechanism by which transition structure carries behaviorally relevant information beyond occupancy. The graph supports meaningful sub-second timing structure in MEG and behavioral relevance of occupancy/metastate measures in fMRI, so testing whether timing metrics add predictive value is a worthwhile next step, though unestablished here.",
+      "search": {
+        "round": 0,
+        "max_hops": 4,
+        "paths": [
+          [
+            "brain_transitions_stochastic_not_random"
+          ],
+          [
+            "hierarchical_organization_brain_dynamics"
+          ],
+          [
+            "low_pass_filtered_time_courses_should_explain_worse"
+          ]
+        ],
+        "nearest": [],
+        "note": "A node refers to both sides."
+      },
+      "possible_links": [
+        {
+          "link_id": "gap_4_L1",
+          "gap_id": "gap_4",
+          "agent_name": "Methodology",
+          "round": 1,
+          "description": "Sub-second temporal granularity observed in MEG may be the electrophysiological substrate of the slower transition structure and metastate organization observed in fMRI.",
+          "reasoning": "The graph links rapid MEG dynamics to meaningful temporal organization and separately links fMRI HMM transitions to metastates, but it does not directly bridge modalities. The cross-paper support edges suggest compatibility, not proof.",
+          "from_nodes": [
+            "sub_second_temporal_dynamics_200_400_ms",
+            "rapid_neuronal_dynamics_underpin_connectivity"
+          ],
+          "to_nodes": [
+            "hierarchical_organization_two_metastates",
+            "temporal_organization_resting_brain"
+          ],
+          "would_establish": "Concurrent or matched MEG-fMRI HMM analyses showing that subjects or conditions with stronger fast transition structure in MEG also show corresponding metastate organization in fMRI.",
+          "plausibility": 5,
+          "proposal_id": "P31",
+          "decision": "recorded",
+          "scientist_verdict": null
+        },
+        {
+          "link_id": "gap_4_L2",
+          "gap_id": "gap_4",
+          "agent_name": "Theoretical",
+          "round": 1,
+          "description": "A possible link is that fine temporal granularity may be one mechanism by which transition structure carries behaviorally relevant information beyond occupancy.",
+          "reasoning": "The graph supports informative sub-second structure in MEG (real_data_contrast_with_control, sub_second_temporal_dynamics_200_400_ms) and supports behavioral relevance of occupancy/metastate measures in P2, but does not directly tie temporal granularity itself to behavior.",
+          "from_nodes": [
+            "real_data_contrast_with_control",
+            "sub_second_temporal_dynamics_200_400_ms"
+          ],
+          "to_nodes": [
+            "time_spent_in_metastates_associated_with_behavioral_traits",
+            "metastate_prediction_higher_than_single_states"
+          ],
+          "would_establish": "Test whether individual differences in transition timing metrics or state-sequence irregularity explain behavioral variance beyond occupancy or metastate membership alone.",
+          "plausibility": 5,
+          "proposal_id": "P66",
+          "decision": "recorded",
+          "scientist_verdict": null
+        },
+        {
+          "link_id": "gap_4_L3",
+          "gap_id": "gap_4",
+          "agent_name": "Empirical",
+          "round": 1,
+          "description": "Fine temporal granularity might be behaviorally meaningful if subjects with different transition timing statistics also differ in trait-related occupancy or behavioral scores.",
+          "reasoning": "The graph supports meaningful fast timing in MEG and behavioral relevance of occupancy in fMRI, but no study measures both together.",
+          "from_nodes": [
+            "sub_second_temporal_dynamics_200_400_ms",
+            "real_data_contrast_with_control"
+          ],
+          "to_nodes": [
+            "fractional_occupancy_behavior_relationship",
+            "time_in_network_and_metastate_related_to_cognitive_traits"
+          ],
+          "would_establish": "Measure subject-level timing metrics such as dwell times or transition-rate dispersion and compare their trait-prediction performance against occupancy measures in the same subjects.",
+          "plausibility": 5,
+          "proposal_id": "P98",
+          "decision": "recorded",
+          "scientist_verdict": null
+        }
+      ],
+      "bridged_by": []
+    },
+    {
+      "gap_id": "gap_5",
+      "kind": "off_core",
+      "side_a": {
+        "entity_ids": [
+          "ent_fractional_occupancy_of_single_state",
+          "ent_transition_graph_entropy"
+        ],
+        "relationship_ids": [
+          "rel_1"
+        ],
+        "claim_ids": [
+          "claim_0"
+        ],
+        "labels": [
+          "transition-graph entropy",
+          "fractional occupancy of a single state"
+        ],
+        "nodes": [
+          "all_states_present_in_all_subjects",
+          "computed_sliding_window_envelope_correlation",
+          "dmn_dan_antagonism_hypothesis",
+          "dmn_state_fractional_occupancy_computation",
+          "dmn_state_frequent_dan_state_rare",
+          "fo_correlation_matrix_method",
+          "fo_correlations_indicate_metastate_structure",
+          "fo_estimates_averaged_state_probabilities",
+          "fo_matrix_state_correlations",
+          "fractional_occupancy_assesses_detectable_time_scales",
+          "fractional_occupancy_behavior_relationship",
+          "fractional_occupancy_correlation_method",
+          "fractional_occupancy_definition",
+          "fractional_occupancy_definition__bac0",
+          "fractional_occupancy_peak_correlation_200_400_ms",
+          "fractional_occupancy_slower_than_hmm_lifetimes",
+          "fractional_occupancy_time_courses_assess_cross_network_interactions",
+          "fractional_occupancy_time_courses_windows",
+          "glm_fractional_occupancy_time_windows_method",
+          "hard_classification_for_summary_statistics",
+          "hcp_resting_state_fmri_820_subjects",
+          "hierarchical_clustering_fo_correlations",
+          "hierarchy_in_fo_correlation_across_subjects",
+          "high_correlation_associated_with_dmn_fractional_occupancy",
+          "hmm_transition_probability_matrix",
+          "metastate_fo_better_than_state_fo_question",
+          "metastate_prediction_higher_than_single_states",
+          "metastate_r2_vs_best_state_null_hypothesis",
+          "metastates_behaviorally_relevant_beyond_states",
+          "motion_metastate_vs_state_correlations",
+          "occupancies_dominant_mode_matches_metastates",
+          "occupancy_definition",
+          "predictable_spontaneous_transitions",
+          "question_state_fo_due_to_metastate_profile",
+          "regression_of_fractional_occupancy_on_amplitude_envelope",
+          "relationship_temporal_variability_and_hmm_states",
+          "resting_state_fmri_hcp_820_subjects",
+          "shortest_windows_fractional_occupancy_approximates_state_time_course",
+          "state_fo_additional_heritable_information",
+          "state_fo_diff_related_vs_unrelated",
+          "state_occupancies_between_5_and_20_percent",
+          "state_occupancy_examined",
+          "states_and_metastates_fo_highly_heritable",
+          "sub_second_temporal_dynamics",
+          "temporal_organization_not_completely_random",
+          "transition_probabilities_not_random"
+        ],
+        "papers": [
+          "baker-elife-2014.pdf",
+          "vidaurre-smith-woolrich-2017-pnas.pdf"
+        ],
+        "best_tier": 0
+      },
+      "side_b": {
+        "entity_ids": [
+          "ent_behavioural_traits",
+          "ent_heritability",
+          "ent_intelligence",
+          "ent_metastate_transition_profiles",
+          "ent_personality",
+          "ent_subject_identity",
+          "ent_transdiagnostic_dimensions_of_cognitive_flexibility"
+        ],
+        "relationship_ids": [
+          "rel_11",
+          "rel_12",
+          "rel_3",
+          "rel_4",
+          "rel_5",
+          "rel_9"
+        ],
+        "claim_ids": [],
+        "labels": [
+          "broad behavioral and cognitive trait variation",
+          "metastate occupancy/profile measures",
+          "subject identity",
+          "heritability",
+          "behavioral and cognitive traits",
+          "intelligence-like cognitive traits",
+          "personality-like positive traits"
+        ],
+        "nodes": [
+          "behavioural_traits_predict_states_and_metastates",
+          "cognitive_metastate_occupancy_positive_traits",
+          "coordination_patterns_provide_flexibility",
+          "cross_subject_variability_related_to_behavior",
+          "cross_subject_variability_related_to_heritability",
+          "estimations_related_to_behavior_and_heritability",
+          "familial_gradient_metastate_profile_similarity",
+          "fo_estimates_averaged_state_probabilities",
+          "fractional_occupancy_behavior_relationship",
+          "functional_connectivity_heritable_component",
+          "hierarchy_in_fo_correlation_across_subjects",
+          "metastate_fo_better_than_state_fo_question",
+          "metastate_fos_consistent_across_sessions",
+          "metastate_occupancy_heritable",
+          "metastate_occupancy_predicted_by_behavior",
+          "metastate_occupancy_subject_specific",
+          "metastate_prediction_higher_than_single_states",
+          "metastate_profile_heritability",
+          "metastate_time_subject_specific_heritable_behavior",
+          "metastates_and_states_are_heritable",
+          "metastates_behaviorally_relevant_beyond_states",
+          "metastates_functional_separation",
+          "metastates_subject_specific_and_behavior_relevant",
+          "motion_metastate_profile_low_correlation",
+          "motion_metastate_vs_state_correlations",
+          "new_session_metastate_occupancy_predicted",
+          "positive_traits_correlate_higher_order_cognitive_metastate_fo",
+          "psqi_correlation_lower_than_behavioral_variables",
+          "psqi_correlation_lower_than_most_states",
+          "psqi_uncorrelated_with_metastate_profile",
+          "question_state_fo_due_to_metastate_profile",
+          "related_subjects_more_similar_metastate_profiles",
+          "state_fo_additional_heritable_information",
+          "state_fo_diff_related_vs_unrelated",
+          "states_and_metastates_fo_highly_heritable",
+          "subject_characteristic_state_time_course",
+          "subject_specific_hmms_adapt_to_individual_patterns",
+          "time_in_network_and_metastate_heritable",
+          "time_in_network_and_metastate_related_to_cognitive_traits",
+          "time_in_network_and_metastate_subject_specific",
+          "time_spent_each_metastate_subject_specific_heritable",
+          "time_spent_in_metastates_associated_with_behavioral_traits",
+          "time_spent_predicts_behavioral_traits",
+          "timevarying_fc_reveals_flexibility",
+          "transition_probabilities_vary_across_subjects",
+          "whole_brain_nonrandom_transitions_implications"
+        ],
+        "papers": [
+          "allen-cerebralcortex-2014.pdf",
+          "baker-elife-2014.pdf",
+          "vidaurre-smith-woolrich-2017-pnas.pdf"
+        ],
+        "best_tier": 0
+      },
+      "status": "candidate",
+      "opened_round": 1,
+      "decided_round": 2,
+      "decided_by": "B45",
+      "reason": "Candidate link: subject-level FO formulations may bridge the single-state occupancy side to the broader metastate/trait side at the occupancy-summary level rather than via transition-graph entropy. This is worth checking because the graph already directly links single-state FO to behavior and separately links metastate occupancy/profile measures to subject specificity, heritability, and traits; however, FO is operationalized differently across papers, so a common FO representation should be tested in the same resting-state fMRI HMM dataset.",
+      "search": {
+        "round": 1,
+        "max_hops": 4,
+        "paths": [
+          [
+            "fo_estimates_averaged_state_probabilities"
+          ],
+          [
+            "fractional_occupancy_behavior_relationship"
+          ],
+          [
+            "hierarchy_in_fo_correlation_across_subjects"
+          ]
+        ],
+        "nearest": [],
+        "note": "A node refers to both sides."
+      },
+      "possible_links": [
+        {
+          "link_id": "gap_5_L1",
+          "gap_id": "gap_5",
+          "agent_name": "Methodology",
+          "round": 2,
+          "description": "Subject-level transition features derived from HMM transition matrices could explain additional behavioral and heritable variation beyond occupancy/profile summaries.",
+          "reasoning": "The graph shows that transition probabilities vary across subjects and differ by metastate-occupancy-defined groups, while occupancy/profile measures relate to behavior and heritability. This makes a transition-based bridge plausible but untested.",
+          "from_nodes": [
+            "transition_probabilities_vary_across_subjects",
+            "metastate_organization_explained_by_markovian_dynamics"
+          ],
+          "to_nodes": [
+            "time_spent_in_metastates_associated_with_behavioral_traits",
+            "metastate_profile_heritability",
+            "metastate_occupancy_heritable"
+          ],
+          "would_establish": "Compute subject-level transition metrics from the HMM transition matrices or sequences in the same subjects, then test whether they predict behavioral traits or familial similarity beyond single-state and metastate occupancy/profile measures.",
+          "plausibility": 6,
+          "proposal_id": "P53",
+          "decision": "recorded",
+          "scientist_verdict": null
+        },
+        {
+          "link_id": "gap_5_L2",
+          "gap_id": "gap_5",
+          "agent_name": "Theoretical",
+          "round": 2,
+          "description": "A subject-level transition-summary metric derived from the transition matrix, distinct from occupancy, could relate to the same behavioral and heritable variation already shown for occupancy/profile measures.",
+          "reasoning": "The graph shows subject-to-subject variation in transition probabilities and separate links from occupancy/profile measures to behavior and heritability. A plausible untested bridge is that individual transition summaries capture additional subject structure beyond occupancy. This reasoning starts from transition_probabilities_vary_across_subjects on the transition side and the occupancy/profile behavior and heritability nodes on the trait side.",
+          "from_nodes": [
+            "transition_probabilities_vary_across_subjects"
+          ],
+          "to_nodes": [
+            "metastate_occupancy_predicted_by_behavior",
+            "metastate_occupancy_heritable",
+            "metastate_occupancy_subject_specific"
+          ],
+          "would_establish": "Compute subject-level transition metrics from transition matrices or sequences and test whether they predict behavioral traits or familial similarity beyond metastate occupancy/profile measures.",
+          "plausibility": 6,
+          "proposal_id": "P92",
+          "decision": "recorded",
+          "scientist_verdict": null
+        },
+        {
+          "link_id": "gap_5_L3",
+          "gap_id": "gap_5",
+          "agent_name": "Empirical",
+          "round": 2,
+          "description": "Subject-level FO formulations may bridge the single-state occupancy side to the broader metastate/trait side, but only at the occupancy-summary level rather than via transition-graph entropy.",
+          "reasoning": "The graph already links single-state FO to behavior in P2 via fractional_occupancy_behavior_relationship, and separately links metastate occupancy/profile to subject specificity, heritability, and traits via metastate_occupancy_subject_specific, metastate_profile_heritability, and time_spent_in_metastates_associated_with_behavioral_traits. However, FO is operationalized differently across papers (fo_estimates_averaged_state_probabilities vs hard_classification_for_summary_statistics), so a clean bridge would require showing that a common subject-level FO representation accounts for both single-state and metastate-level effects in the same analysis.",
+          "from_nodes": [
+            "fractional_occupancy_behavior_relationship",
+            "fo_estimates_averaged_state_probabilities"
+          ],
+          "to_nodes": [
+            "metastate_occupancy_subject_specific",
+            "metastate_profile_heritability",
+            "time_spent_in_metastates_associated_with_behavioral_traits"
+          ],
+          "would_establish": "In the same resting-state fMRI HMM dataset, compute both single-state FO and metastate occupancy/profile from the same FO definition and test whether metastate summaries explain subject specificity, familial structure, or behavioral variance beyond any single-state FO measure.",
+          "plausibility": 7,
+          "proposal_id": "P145",
+          "decision": "recorded",
+          "scientist_verdict": null
+        }
+      ],
+      "bridged_by": []
+    }
+  ]
+}

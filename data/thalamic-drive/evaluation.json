@@ -1,0 +1,47 @@
+{
+  "per_iteration": [
+    {
+      "iteration": 1,
+      "version": 1,
+      "scores": {
+        "CAI": 1.0,
+        "GCI": 1.0,
+        "SAC": 1.0,
+        "ACB": 0.9911594714322187,
+        "Novelty": 0.33999999999999997,
+        "ICR": 1.0
+      },
+      "overall": 0.8885265785720365
+    },
+    {
+      "iteration": 2,
+      "version": 2,
+      "scores": {
+        "CAI": 1.0,
+        "GCI": 1.0,
+        "SAC": 1.0,
+        "ACB": 0.9821410328348751,
+        "Novelty": 0.24761904761904763,
+        "ICR": 1.0
+      },
+      "overall": 0.8716266800756537
+    },
+    {
+      "iteration": 3,
+      "version": 3,
+      "scores": {
+        "CAI": 1.0,
+        "GCI": 1.0,
+        "SAC": 1.0,
+        "ACB": 0.9999999999999998,
+        "Novelty": 0.24523809523809526,
+        "ICR": 1.0
+      },
+      "overall": 0.8742063492063492
+    }
+  ],
+  "initial_overall": 0.5,
+  "final_overall": 0.8742063492063492,
+  "delta_overall": 0.3742063492063492,
+  "converged": true
+}

@@ -1,0 +1,1573 @@
+{
+  "max_cost_usd": 14.0,
+  "total_cost_usd": 9.714974999999999,
+  "remaining_usd": 4.285025000000001,
+  "stages": {
+    "hypothesis_decomposition": {
+      "input_tokens": 1051,
+      "output_tokens": 3132,
+      "cost_usd": 0.04960749999999999,
+      "calls": 1,
+      "approximate_calls": 0,
+      "cost_by_tier": {
+        "standard": 0.04960749999999999
+      },
+      "calls_by_tier": {
+        "standard": 1
+      }
+    },
+    "kg_build": {
+      "input_tokens": 209213,
+      "output_tokens": 87268,
+      "cost_usd": 1.8320524999999999,
+      "calls": 109,
+      "approximate_calls": 0,
+      "cost_by_tier": {
+        "standard": 1.8320524999999999
+      },
+      "calls_by_tier": {
+        "standard": 109
+      }
+    },
+    "cross_document": {
+      "input_tokens": 83337,
+      "output_tokens": 33383,
+      "cost_usd": 0.7090874999999999,
+      "calls": 32,
+      "approximate_calls": 0,
+      "cost_by_tier": {
+        "standard": 0.7090874999999999
+      },
+      "calls_by_tier": {
+        "standard": 32
+      }
+    },
+    "agent_refinement": {
+      "input_tokens": 893920,
+      "output_tokens": 125997,
+      "cost_usd": 4.124755,
+      "calls": 12,
+      "approximate_calls": 0,
+      "cost_by_tier": {
+        "standard": 4.124755
+      },
+      "calls_by_tier": {
+        "standard": 12
+      }
+    },
+    "thalmod_decision": {
+      "input_tokens": 197028,
+      "output_tokens": 17148,
+      "cost_usd": 0.74979,
+      "calls": 4,
+      "approximate_calls": 0,
+      "cost_by_tier": {
+        "standard": 0.74979
+      },
+      "calls_by_tier": {
+        "standard": 4
+      }
+    },
+    "thalmod_synthesis": {
+      "input_tokens": 437753,
+      "output_tokens": 77020,
+      "cost_usd": 2.2496824999999996,
+      "calls": 7,
+      "approximate_calls": 0,
+      "cost_by_tier": {
+        "standard": 2.2496824999999996
+      },
+      "calls_by_tier": {
+        "standard": 7
+      }
+    }
+  },
+  "records": [
+    {
+      "stage": "hypothesis_decomposition",
+      "model": "gpt-5.4",
+      "input_tokens": 1051,
+      "output_tokens": 3132,
+      "cost_usd": 0.04960749999999999,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1894,
+      "output_tokens": 816,
+      "cost_usd": 0.016975,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1962,
+      "output_tokens": 598,
+      "cost_usd": 0.013874999999999998,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 2017,
+      "output_tokens": 796,
+      "cost_usd": 0.016982499999999998,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1984,
+      "output_tokens": 998,
+      "cost_usd": 0.01993,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1931,
+      "output_tokens": 1233,
+      "cost_usd": 0.0233225,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1933,
+      "output_tokens": 1009,
+      "cost_usd": 0.0199675,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1926,
+      "output_tokens": 881,
+      "cost_usd": 0.01803,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1819,
+      "output_tokens": 465,
+      "cost_usd": 0.0115225,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1935,
+      "output_tokens": 1069,
+      "cost_usd": 0.020872500000000002,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1943,
+      "output_tokens": 985,
+      "cost_usd": 0.019632499999999997,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1899,
+      "output_tokens": 880,
+      "cost_usd": 0.0179475,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1832,
+      "output_tokens": 764,
+      "cost_usd": 0.01604,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1940,
+      "output_tokens": 924,
+      "cost_usd": 0.018709999999999997,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1961,
+      "output_tokens": 908,
+      "cost_usd": 0.018522499999999997,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1954,
+      "output_tokens": 895,
+      "cost_usd": 0.01831,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1947,
+      "output_tokens": 1133,
+      "cost_usd": 0.0218625,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1938,
+      "output_tokens": 808,
+      "cost_usd": 0.016964999999999997,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1946,
+      "output_tokens": 764,
+      "cost_usd": 0.016325,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1928,
+      "output_tokens": 892,
+      "cost_usd": 0.0182,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1802,
+      "output_tokens": 442,
+      "cost_usd": 0.011134999999999999,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1936,
+      "output_tokens": 747,
+      "cost_usd": 0.016045,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1952,
+      "output_tokens": 848,
+      "cost_usd": 0.017599999999999998,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1774,
+      "output_tokens": 177,
+      "cost_usd": 0.007090000000000001,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1858,
+      "output_tokens": 668,
+      "cost_usd": 0.014665000000000001,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1922,
+      "output_tokens": 740,
+      "cost_usd": 0.015905,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1912,
+      "output_tokens": 897,
+      "cost_usd": 0.018235,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1966,
+      "output_tokens": 913,
+      "cost_usd": 0.01861,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1993,
+      "output_tokens": 1036,
+      "cost_usd": 0.0205225,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1957,
+      "output_tokens": 808,
+      "cost_usd": 0.0170125,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1864,
+      "output_tokens": 784,
+      "cost_usd": 0.01642,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1959,
+      "output_tokens": 858,
+      "cost_usd": 0.0177675,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1873,
+      "output_tokens": 747,
+      "cost_usd": 0.0158875,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1981,
+      "output_tokens": 838,
+      "cost_usd": 0.0175225,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1939,
+      "output_tokens": 802,
+      "cost_usd": 0.0168775,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1787,
+      "output_tokens": 568,
+      "cost_usd": 0.012987499999999999,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1924,
+      "output_tokens": 1089,
+      "cost_usd": 0.021145000000000004,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1916,
+      "output_tokens": 807,
+      "cost_usd": 0.016895,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1923,
+      "output_tokens": 891,
+      "cost_usd": 0.0181725,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1948,
+      "output_tokens": 922,
+      "cost_usd": 0.0187,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1803,
+      "output_tokens": 395,
+      "cost_usd": 0.0104325,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1938,
+      "output_tokens": 1004,
+      "cost_usd": 0.019905,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1823,
+      "output_tokens": 399,
+      "cost_usd": 0.0105425,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1724,
+      "output_tokens": 13,
+      "cost_usd": 0.004505,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1974,
+      "output_tokens": 821,
+      "cost_usd": 0.01725,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1779,
+      "output_tokens": 226,
+      "cost_usd": 0.0078375,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1951,
+      "output_tokens": 696,
+      "cost_usd": 0.015317500000000001,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1763,
+      "output_tokens": 257,
+      "cost_usd": 0.008262499999999999,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1946,
+      "output_tokens": 655,
+      "cost_usd": 0.014689999999999998,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 2088,
+      "output_tokens": 733,
+      "cost_usd": 0.016215,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1853,
+      "output_tokens": 473,
+      "cost_usd": 0.0117275,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1996,
+      "output_tokens": 817,
+      "cost_usd": 0.017245,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 2070,
+      "output_tokens": 955,
+      "cost_usd": 0.0195,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 2007,
+      "output_tokens": 1232,
+      "cost_usd": 0.0234975,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1907,
+      "output_tokens": 903,
+      "cost_usd": 0.0183125,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1974,
+      "output_tokens": 788,
+      "cost_usd": 0.016755,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1900,
+      "output_tokens": 708,
+      "cost_usd": 0.015369999999999998,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1959,
+      "output_tokens": 730,
+      "cost_usd": 0.0158475,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1901,
+      "output_tokens": 1165,
+      "cost_usd": 0.022227499999999997,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1940,
+      "output_tokens": 996,
+      "cost_usd": 0.019790000000000002,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1928,
+      "output_tokens": 1005,
+      "cost_usd": 0.019895,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1956,
+      "output_tokens": 1039,
+      "cost_usd": 0.020475,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1914,
+      "output_tokens": 963,
+      "cost_usd": 0.01923,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1808,
+      "output_tokens": 806,
+      "cost_usd": 0.01661,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1720,
+      "output_tokens": 13,
+      "cost_usd": 0.004495,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1793,
+      "output_tokens": 321,
+      "cost_usd": 0.0092975,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1912,
+      "output_tokens": 967,
+      "cost_usd": 0.019285,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1942,
+      "output_tokens": 1144,
+      "cost_usd": 0.022015000000000003,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1905,
+      "output_tokens": 976,
+      "cost_usd": 0.0194025,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1922,
+      "output_tokens": 1259,
+      "cost_usd": 0.02369,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1967,
+      "output_tokens": 994,
+      "cost_usd": 0.019827499999999998,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1922,
+      "output_tokens": 1058,
+      "cost_usd": 0.020675,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1923,
+      "output_tokens": 1182,
+      "cost_usd": 0.0225375,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1846,
+      "output_tokens": 752,
+      "cost_usd": 0.015895,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1965,
+      "output_tokens": 1040,
+      "cost_usd": 0.0205125,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1939,
+      "output_tokens": 905,
+      "cost_usd": 0.018422499999999998,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1965,
+      "output_tokens": 1018,
+      "cost_usd": 0.0201825,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1962,
+      "output_tokens": 1121,
+      "cost_usd": 0.021719999999999996,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1783,
+      "output_tokens": 196,
+      "cost_usd": 0.0073975,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1736,
+      "output_tokens": 13,
+      "cost_usd": 0.004535,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 2021,
+      "output_tokens": 731,
+      "cost_usd": 0.0160175,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1918,
+      "output_tokens": 895,
+      "cost_usd": 0.01822,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1949,
+      "output_tokens": 800,
+      "cost_usd": 0.0168725,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1934,
+      "output_tokens": 1002,
+      "cost_usd": 0.019865,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1946,
+      "output_tokens": 1188,
+      "cost_usd": 0.022685,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1792,
+      "output_tokens": 484,
+      "cost_usd": 0.01174,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 2150,
+      "output_tokens": 833,
+      "cost_usd": 0.017869999999999997,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 2191,
+      "output_tokens": 381,
+      "cost_usd": 0.0111925,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1930,
+      "output_tokens": 967,
+      "cost_usd": 0.01933,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1909,
+      "output_tokens": 958,
+      "cost_usd": 0.0191425,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1933,
+      "output_tokens": 1316,
+      "cost_usd": 0.024572499999999997,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1891,
+      "output_tokens": 750,
+      "cost_usd": 0.0159775,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1914,
+      "output_tokens": 753,
+      "cost_usd": 0.01608,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1933,
+      "output_tokens": 953,
+      "cost_usd": 0.019127500000000002,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1917,
+      "output_tokens": 839,
+      "cost_usd": 0.0173775,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1950,
+      "output_tokens": 832,
+      "cost_usd": 0.017355,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1903,
+      "output_tokens": 905,
+      "cost_usd": 0.018332499999999998,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1796,
+      "output_tokens": 399,
+      "cost_usd": 0.010474999999999998,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1897,
+      "output_tokens": 780,
+      "cost_usd": 0.0164425,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1858,
+      "output_tokens": 704,
+      "cost_usd": 0.015205,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1952,
+      "output_tokens": 992,
+      "cost_usd": 0.01976,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1955,
+      "output_tokens": 765,
+      "cost_usd": 0.0163625,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1964,
+      "output_tokens": 812,
+      "cost_usd": 0.01709,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1952,
+      "output_tokens": 922,
+      "cost_usd": 0.01871,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1900,
+      "output_tokens": 695,
+      "cost_usd": 0.015174999999999998,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1962,
+      "output_tokens": 709,
+      "cost_usd": 0.015540000000000002,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1969,
+      "output_tokens": 617,
+      "cost_usd": 0.014177499999999999,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1961,
+      "output_tokens": 724,
+      "cost_usd": 0.0157625,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1916,
+      "output_tokens": 768,
+      "cost_usd": 0.016309999999999998,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "kg_build",
+      "model": "gpt-5.4",
+      "input_tokens": 1971,
+      "output_tokens": 656,
+      "cost_usd": 0.0147675,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2639,
+      "output_tokens": 1480,
+      "cost_usd": 0.0287975,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2621,
+      "output_tokens": 156,
+      "cost_usd": 0.008892500000000001,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2594,
+      "output_tokens": 1009,
+      "cost_usd": 0.02162,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2575,
+      "output_tokens": 1365,
+      "cost_usd": 0.026912499999999995,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2672,
+      "output_tokens": 1084,
+      "cost_usd": 0.022939999999999995,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2697,
+      "output_tokens": 1350,
+      "cost_usd": 0.0269925,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2663,
+      "output_tokens": 705,
+      "cost_usd": 0.017232499999999998,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2614,
+      "output_tokens": 1275,
+      "cost_usd": 0.02566,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2639,
+      "output_tokens": 2015,
+      "cost_usd": 0.0368225,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2626,
+      "output_tokens": 1064,
+      "cost_usd": 0.022525,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2595,
+      "output_tokens": 1633,
+      "cost_usd": 0.030982499999999996,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2651,
+      "output_tokens": 854,
+      "cost_usd": 0.0194375,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2611,
+      "output_tokens": 1016,
+      "cost_usd": 0.0217675,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2586,
+      "output_tokens": 749,
+      "cost_usd": 0.0177,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2591,
+      "output_tokens": 264,
+      "cost_usd": 0.010437499999999999,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2601,
+      "output_tokens": 273,
+      "cost_usd": 0.0105975,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2603,
+      "output_tokens": 210,
+      "cost_usd": 0.0096575,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2572,
+      "output_tokens": 267,
+      "cost_usd": 0.010435,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2561,
+      "output_tokens": 2336,
+      "cost_usd": 0.0414425,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2603,
+      "output_tokens": 1239,
+      "cost_usd": 0.0250925,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2505,
+      "output_tokens": 1086,
+      "cost_usd": 0.0225525,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2676,
+      "output_tokens": 1104,
+      "cost_usd": 0.02325,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2633,
+      "output_tokens": 1629,
+      "cost_usd": 0.0310175,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2551,
+      "output_tokens": 1499,
+      "cost_usd": 0.0288625,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2627,
+      "output_tokens": 922,
+      "cost_usd": 0.0203975,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2628,
+      "output_tokens": 817,
+      "cost_usd": 0.018824999999999998,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2553,
+      "output_tokens": 1251,
+      "cost_usd": 0.0251475,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2557,
+      "output_tokens": 265,
+      "cost_usd": 0.010367499999999998,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2599,
+      "output_tokens": 274,
+      "cost_usd": 0.010607499999999999,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2578,
+      "output_tokens": 1584,
+      "cost_usd": 0.030204999999999996,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2572,
+      "output_tokens": 1093,
+      "cost_usd": 0.022824999999999998,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "cross_document",
+      "model": "gpt-5.4",
+      "input_tokens": 2544,
+      "output_tokens": 1515,
+      "cost_usd": 0.029085,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 63605,
+      "output_tokens": 8734,
+      "cost_usd": 0.2900225,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 63610,
+      "output_tokens": 9518,
+      "cost_usd": 0.301795,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 63615,
+      "output_tokens": 8818,
+      "cost_usd": 0.29130749999999994,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_decision",
+      "model": "gpt-5.4",
+      "input_tokens": 47764,
+      "output_tokens": 3301,
+      "cost_usd": 0.168925,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_synthesis",
+      "model": "gpt-5.4",
+      "input_tokens": 50482,
+      "output_tokens": 9497,
+      "cost_usd": 0.26866,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_synthesis",
+      "model": "gpt-5.4",
+      "input_tokens": 63597,
+      "output_tokens": 10830,
+      "cost_usd": 0.32144249999999996,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 69761,
+      "output_tokens": 13221,
+      "cost_usd": 0.37271750000000003,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 69797,
+      "output_tokens": 9478,
+      "cost_usd": 0.31666249999999996,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 69074,
+      "output_tokens": 12970,
+      "cost_usd": 0.367235,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_decision",
+      "model": "gpt-5.4",
+      "input_tokens": 53944,
+      "output_tokens": 5091,
+      "cost_usd": 0.211225,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_synthesis",
+      "model": "gpt-5.4",
+      "input_tokens": 60605,
+      "output_tokens": 11277,
+      "cost_usd": 0.3206675,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_synthesis",
+      "model": "gpt-5.4",
+      "input_tokens": 75126,
+      "output_tokens": 10861,
+      "cost_usd": 0.35073,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 80061,
+      "output_tokens": 8720,
+      "cost_usd": 0.3309525,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 77376,
+      "output_tokens": 9024,
+      "cost_usd": 0.3288,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 78539,
+      "output_tokens": 13421,
+      "cost_usd": 0.39766250000000003,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_decision",
+      "model": "gpt-5.4",
+      "input_tokens": 47191,
+      "output_tokens": 4830,
+      "cost_usd": 0.19042750000000003,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_synthesis",
+      "model": "gpt-5.4",
+      "input_tokens": 57630,
+      "output_tokens": 11834,
+      "cost_usd": 0.321585,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_synthesis",
+      "model": "gpt-5.4",
+      "input_tokens": 71992,
+      "output_tokens": 11470,
+      "cost_usd": 0.35202999999999995,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 86385,
+      "output_tokens": 10048,
+      "cost_usd": 0.3666825,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 84089,
+      "output_tokens": 8879,
+      "cost_usd": 0.3434075,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "agent_refinement",
+      "model": "gpt-5.4",
+      "input_tokens": 88008,
+      "output_tokens": 13166,
+      "cost_usd": 0.41751,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_decision",
+      "model": "gpt-5.4",
+      "input_tokens": 48129,
+      "output_tokens": 3926,
+      "cost_usd": 0.1792125,
+      "approximate": false,
+      "service_tier": "standard"
+    },
+    {
+      "stage": "thalmod_synthesis",
+      "model": "gpt-5.4",
+      "input_tokens": 58321,
+      "output_tokens": 11251,
+      "cost_usd": 0.3145675,
+      "approximate": false,
+      "service_tier": "standard"
+    }
+  ],
+  "dry_run": false
+}

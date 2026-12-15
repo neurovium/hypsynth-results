@@ -1,0 +1,95 @@
+{
+  "project": "hyp_cardiac_causal_scale_001",
+  "hypothesis_id": "hyp_cardiac_causal_scale_001",
+  "run": "pilot3c",
+  "model": "gpt-5.4",
+  "provider": "openai",
+  "started_at": "2026-12-14T05:48:59.215372+00:00",
+  "ended_at": "2026-12-14T06:19:57.648190+00:00",
+  "rounds": 4,
+  "converged": false,
+  "total_cost_usd": 9.0964025,
+  "papers": [
+    {
+      "code": "P1",
+      "name": "Ashikaga & James 2018",
+      "title": "Inter-scale information flow as a surrogate for downward causation that maintains spiral waves",
+      "journal": "Chaos: An Interdisciplinary Journal of Nonlinear Science",
+      "year": 2018,
+      "tier": 0,
+      "url": "https://doi.org/10.1063/1.5017534"
+    },
+    {
+      "code": "P2",
+      "name": "FitzHugh 1961",
+      "title": "Impulses and physiological states in theoretical models of nerve membrane",
+      "journal": "Biophysical Journal",
+      "year": 1961,
+      "tier": 0,
+      "url": "https://doi.org/10.1016/S0006-3495(61)86902-6"
+    },
+    {
+      "code": "P3",
+      "name": "Hoel 2017",
+      "title": "When the map is better than the territory",
+      "journal": "Entropy",
+      "year": 2017,
+      "tier": 0,
+      "url": "https://doi.org/10.3390/e19050188"
+    },
+    {
+      "code": "P4",
+      "name": "Hoel, Albantakis & Tononi 2013",
+      "title": "Quantifying causal emergence shows that macro can beat micro",
+      "journal": "Proceedings of the National Academy of Sciences (PNAS)",
+      "year": 2013,
+      "tier": 0,
+      "url": "https://doi.org/10.1073/pnas.1314922110"
+    },
+    {
+      "code": "P5",
+      "name": "Winfree 1990",
+      "title": "Vortex Action Potentials in Normal Ventricular Muscle",
+      "journal": "Annals of the New York Academy of Sciences",
+      "year": 1990,
+      "tier": 0,
+      "url": "https://doi.org/10.1111/j.1749-6632.1990.tb15089.x"
+    },
+    {
+      "code": "P6",
+      "name": "James, Ellison & Crutchfield 2011",
+      "title": "Anatomy of a bit: Information in a time series observation",
+      "journal": "Chaos: An Interdisciplinary Journal of Nonlinear Science",
+      "year": 2011,
+      "tier": 1,
+      "url": "https://doi.org/10.1063/1.3637494"
+    },
+    {
+      "code": "P7",
+      "name": "Narayan et al. 2012",
+      "title": "Treatment of atrial fibrillation by the ablation of localized sources: CONFIRM trial",
+      "journal": "Journal of the American College of Cardiology",
+      "year": 2012,
+      "tier": 1,
+      "url": "https://doi.org/10.1016/j.jacc.2012.05.022"
+    },
+    {
+      "code": "P8",
+      "name": "Polanyi 1968",
+      "title": "Life's irreducible structure",
+      "journal": "Science",
+      "year": 1968,
+      "tier": 1,
+      "url": "https://doi.org/10.1126/science.160.3834.1308"
+    },
+    {
+      "code": "P9",
+      "name": "Tononi, Sporns & Edelman 1999",
+      "title": "Measures of degeneracy and redundancy in biological networks",
+      "journal": "Proceedings of the National Academy of Sciences (PNAS)",
+      "year": 1999,
+      "tier": 1,
+      "url": "https://doi.org/10.1073/pnas.96.6.3257"
+    }
+  ]
+}
