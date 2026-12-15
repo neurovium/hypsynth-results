@@ -10,7 +10,9 @@
       "relationship_id": null,
       "evidence_nodes": [
         "rotor_as_phase_singularity",
-        "vortices_may_underlie_reentrant_tachycardias"
+        "localized_sources_hypothesis",
+        "localized_rotors_detected_in_sustained_af",
+        "excitable_media_support_vortices"
       ],
       "confidence": null
     },
@@ -21,22 +23,75 @@
       "entity_id": "ent_universal_macro_scale_mechanism",
       "relationship_id": null,
       "evidence_nodes": [
-        "higher_rotor_numbers_not_necessarily_higher_downward_flow",
-        "ei_can_peak_at_macro_scale"
+        "ei_can_peak_at_macro_scale",
+        "map_more_informative_than_territory",
+        "macro_effectiveness_from_determinism_or_less_degeneracy"
       ],
       "confidence": null
     },
     {
-      "type_id": "T_ent_number_of_rotors",
-      "label": "a rotor count",
+      "type_id": "T_ent_causal_power_to_maintain_spiral_waves",
+      "label": "a causal power to maintain spiral waves",
       "source": "entity",
-      "entity_id": "ent_number_of_rotors",
+      "entity_id": "ent_causal_power_to_maintain_spiral_waves",
       "relationship_id": null,
       "evidence_nodes": [
-        "rotor_count_correlated_with_information_flow",
-        "micro_scale_rotors_higher_downward_flow",
-        "macro_scale_rotors_lower_downward_flow",
-        "rotor_count_range_and_median"
+        "clinical_paradigm_rotors_maintain_spiral_waves",
+        "downward_causation_quantifiable_as_inter_scale_information_flow",
+        "effective_information_measure_of_causation"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_cardiac_system",
+      "label": "a cardiac system",
+      "source": "entity",
+      "entity_id": "ent_cardiac_system",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "model_reproduces_cardiac_properties",
+        "downward_causation_as_inter_scale_information_flow",
+        "transfer_entropy_quantified_upward_downward_flow"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_specific_macroscopic_scale_of_peak_causation",
+      "label": "a specific macroscopic scale of peak causation",
+      "source": "entity",
+      "entity_id": "ent_specific_macroscopic_scale_of_peak_causation",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "ei_can_peak_at_macro_scale",
+        "causation_reaches_maximum_across_coarse_grains",
+        "paper_assesses_peak_causal_grain_size",
+        "downward_causation_as_inter_scale_information_flow"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_modified_fitzhugh_nagumo_model",
+      "label": "a modified FitzHugh-Nagumo model",
+      "source": "entity",
+      "entity_id": "ent_modified_fitzhugh_nagumo_model",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "modified_fitzhugh_nagumo_model_used",
+        "model_reproduces_cardiac_properties",
+        "numerical_model_with_renormalization_group"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_multiple_scales",
+      "label": "a set of multiple scales",
+      "source": "entity",
+      "entity_id": "ent_multiple_scales",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "numerical_model_with_renormalization_group",
+        "information_flow_decreases_toward_macro_scale",
+        "inter_scale_flow_decreases_macro_scale"
       ],
       "confidence": null
     },
@@ -54,6 +109,45 @@
       "confidence": null
     },
     {
+      "type_id": "T_ent_number_of_rotors",
+      "label": "a rotor count",
+      "source": "entity",
+      "entity_id": "ent_number_of_rotors",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "downward_flow_correlates_with_rotor_number",
+        "micro_scale_rotors_higher_downward_flow",
+        "macro_scale_rotors_lower_downward_flow"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_downward_causation_surrogate",
+      "label": "a downward-causation surrogate",
+      "source": "entity",
+      "entity_id": "ent_downward_causation_surrogate",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "te_surrogate_downward_causation",
+        "downward_causation_as_inter_scale_information_flow",
+        "metrics_fail_to_measure_causation"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_transfer_entropy",
+      "label": "a transfer entropy measure",
+      "source": "entity",
+      "entity_id": "ent_transfer_entropy",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "transfer_entropy_quantified_upward_downward_flow",
+        "te_equals_ite_between_scales",
+        "te_reasonable_as_information_flow"
+      ],
+      "confidence": null
+    },
+    {
       "type_id": "T_ent_healthy_ventricular_myocardium",
       "label": "a healthy ventricular myocardium",
       "source": "entity",
@@ -61,7 +155,9 @@
       "relationship_id": null,
       "evidence_nodes": [
         "healthy_myocardium_continuous_excitable_medium",
-        "myocardium_as_continuous_uniformly_anisotropic_excitable_medium"
+        "myocardium_like_excitable_media",
+        "myocardial_idiosyncrasies_alternative",
+        "spatial_resolution_exceeding_1mm"
       ],
       "confidence": null
     },
@@ -73,8 +169,8 @@
       "relationship_id": null,
       "evidence_nodes": [
         "excitable_media_support_vortices",
-        "continuous_excitable_propagation",
-        "healthy_myocardium_continuous_excitable_medium"
+        "pinwheel_experiments_result_in_stable_reentrant_vortex",
+        "vortices_stable_in_continuous_uniform_excitable_media"
       ],
       "confidence": null
     },
@@ -88,6 +184,19 @@
         "rotor_as_phase_singularity",
         "phase_singularity_center_of_vortex",
         "vortex_pivot_is_phase_singularity"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_fibrillation_onset",
+      "label": "a fibrillation onset",
+      "source": "entity",
+      "entity_id": "ent_fibrillation_onset",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "phase_singularity_creation_onset_fibrillation",
+        "fibrillation_arises_without_phase_singularities",
+        "mechanisms_not_principal_in_healthy_tissue"
       ],
       "confidence": null
     },
@@ -123,7 +232,8 @@
       "relationship_id": null,
       "evidence_nodes": [
         "reentrant_tachycardias_degenerate_into_vf",
-        "ventricular_tachycardia_precedes_fibrillation"
+        "ventricular_tachycardia_precedes_fibrillation",
+        "vf_ensues_after_vortex_situation"
       ],
       "confidence": null
     },
@@ -134,9 +244,9 @@
       "entity_id": "ent_macro_level",
       "relationship_id": null,
       "evidence_nodes": [
-        "macro_levels_defined_by_coarse_graining",
+        "ei_can_peak_at_macro_scale",
         "ei_peaks_at_macro_level",
-        "ei_can_peak_at_macro_scale"
+        "paper_assesses_peak_causal_grain_size"
       ],
       "confidence": null
     },
@@ -148,7 +258,7 @@
       "relationship_id": null,
       "evidence_nodes": [
         "effective_information_measure_of_causation",
-        "ei_peaks_at_macro_level",
+        "ei_peaks_at_macro_scale",
         "macro_level_effective_information"
       ],
       "confidence": null
@@ -174,7 +284,8 @@
       "relationship_id": null,
       "evidence_nodes": [
         "macro_mechanisms_more_effective",
-        "macro_effectiveness_from_determinism_or_less_degeneracy"
+        "macro_effectiveness_from_determinism_or_less_degeneracy",
+        "macro_eliminates_degeneracy"
       ],
       "confidence": null
     },
@@ -185,9 +296,9 @@
       "entity_id": "ent_micro_mechanisms_description",
       "relationship_id": null,
       "evidence_nodes": [
-        "micro_has_larger_state_space_than_macro",
-        "coarse_graining_makes_delta_i_size_negative",
-        "macro_mechanisms_more_effective"
+        "macro_effectiveness_from_determinism_or_less_degeneracy",
+        "map_more_informative_than_territory",
+        "causal_emergence_due_to_determinism"
       ],
       "confidence": null
     },
@@ -198,9 +309,9 @@
       "entity_id": "ent_causal_capacity",
       "relationship_id": null,
       "evidence_nodes": [
-        "causal_capacity_analogous_channel_capacity",
-        "causal_capacity_defined",
-        "causal_capacity_exceeds_microscale"
+        "causal_capacity_exceeds_microscale",
+        "macroscale_model_maximizes_causal_capacity_use",
+        "map_more_informative_than_territory"
       ],
       "confidence": null
     },
@@ -212,8 +323,8 @@
       "relationship_id": null,
       "evidence_nodes": [
         "macroscale_descriptions_use_full_causal_capacity",
-        "only_macroscales_use_full_capacity",
-        "macroscales_can_be_coarse_grains_or_black_boxed_models"
+        "only_macroscale_modeling_uses_full_causal_capacity",
+        "map_more_informative_than_territory"
       ],
       "confidence": null
     },
@@ -224,59 +335,9 @@
       "entity_id": "ent_full_microscale_description",
       "relationship_id": null,
       "evidence_nodes": [
+        "causal_emergence_macro_beats_micro",
         "map_more_informative_than_territory",
-        "microscale_description_cannot_fully_capture_causal_structure"
-      ],
-      "confidence": null
-    },
-    {
-      "type_id": "T_ent_modified_fitzhugh_nagumo_model",
-      "label": "a modified FitzHugh-Nagumo model",
-      "source": "entity",
-      "entity_id": "ent_modified_fitzhugh_nagumo_model",
-      "relationship_id": null,
-      "evidence_nodes": [
-        "modified_fitzhugh_nagumo_model_used",
-        "bvp_model_generalization",
-        "bvp_represents_excitable_oscillatory_systems"
-      ],
-      "confidence": null
-    },
-    {
-      "type_id": "T_ent_transfer_entropy",
-      "label": "a transfer entropy",
-      "source": "entity",
-      "entity_id": "ent_transfer_entropy",
-      "relationship_id": null,
-      "evidence_nodes": [
-        "transfer_entropy_quantified_upward_downward_flow",
-        "te_equals_ite_between_scales",
-        "te_reasonable_as_information_flow"
-      ],
-      "confidence": null
-    },
-    {
-      "type_id": "T_ent_downward_causation_surrogate",
-      "label": "a downward causation surrogate",
-      "source": "entity",
-      "entity_id": "ent_downward_causation_surrogate",
-      "relationship_id": null,
-      "evidence_nodes": [
-        "downward_causation_as_inter_scale_information_flow",
-        "te_surrogate_downward_causation",
-        "metrics_fail_to_measure_causation"
-      ],
-      "confidence": null
-    },
-    {
-      "type_id": "T_ent_multiple_scales",
-      "label": "a multiple scales",
-      "source": "entity",
-      "entity_id": "ent_multiple_scales",
-      "relationship_id": null,
-      "evidence_nodes": [
-        "numerical_model_with_renormalization_group",
-        "inter_scale_flow_decreases_macro_scale"
+        "causal_capacity_exceeds_microscale"
       ],
       "confidence": null
     },
@@ -300,9 +361,9 @@
       "entity_id": "ent_hodgkin_huxley_model",
       "relationship_id": null,
       "evidence_nodes": [
-        "hh_projection_similar_diagram",
+        "hh_current_steps_pulses_correspond_bvp",
         "hh_model_has_similar_state_diagram",
-        "hh_belongs_excitable_oscillatory_class"
+        "hh_projection_similar_diagram"
       ],
       "confidence": null
     },
@@ -313,11 +374,57 @@
       "entity_id": "ent_excitable_and_oscillatory_behavior",
       "relationship_id": null,
       "evidence_nodes": [
-        "bvp_represents_excitable_oscillatory_systems",
+        "bvp_model_represents_excitable_oscillatory_systems",
         "impulse_trains_in_bvp_and_hh",
         "bvp_exhibits_basic_dynamic_interrelationships"
       ],
       "confidence": null
+    },
+    {
+      "type_id": "T_ent_all_spatiotemporal_scales",
+      "label": "an all-spatiotemporal-scale range",
+      "source": "entity",
+      "entity_id": "ent_all_spatiotemporal_scales",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "transfer_entropy_quantified_upward_downward_flow",
+        "ei_can_peak_at_macro_scale",
+        "numerical_model_with_renormalization_group"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_spiral_waves",
+      "label": "a spiral wave",
+      "source": "entity",
+      "entity_id": "ent_spiral_waves",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "model_reproduces_cardiac_properties",
+        "excitable_media_support_vortices",
+        "pinwheel_experiments_result_in_stable_reentrant_vortex",
+        "reentrant_wavefronts_wrap_into_spirals",
+        "spiral_scroll_fronts_radiate_from_rotating_vortex",
+        "spiral_wave_generation_protocol"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_rel_3",
+      "label": "a losing",
+      "source": "reified",
+      "entity_id": null,
+      "relationship_id": "rel_3",
+      "evidence_nodes": [
+        "macro_scale_rotors_lower_downward_flow",
+        "rotors_lower_information_flow_scale_4_5",
+        "rotors_not_necessarily_higher_downward_flow",
+        "higher_rotor_numbers_not_necessarily_higher_downward_flow",
+        "stable_rotor_separation_requirement",
+        "remaining_rotors_interact_and_move_complicatedly",
+        "rotor_wave_train_fragments_in_refractory_region"
+      ],
+      "confidence": 4
     },
     {
       "type_id": "T_rel_4",
@@ -328,10 +435,9 @@
       "evidence_nodes": [
         "healthy_myocardium_continuous_excitable_medium",
         "myocardium_like_excitable_media",
-        "myocardium_as_continuous_uniformly_anisotropic_excitable_medium",
-        "continuous_excitable_propagation"
+        "myocardium_as_continuous_uniformly_anisotropic_excitable_medium"
       ],
-      "confidence": 7
+      "confidence": 6
     },
     {
       "type_id": "T_rel_5",
@@ -343,24 +449,36 @@
         "excitable_media_support_vortices",
         "pinwheel_experiments_result_in_stable_reentrant_vortex",
         "vortices_stable_in_continuous_uniform_excitable_media",
-        "rotor_as_phase_singularity",
         "phase_singularity_center_of_vortex",
-        "vortex_pivot_is_phase_singularity"
+        "vortex_pivot_is_phase_singularity",
+        "rotor_as_phase_singularity"
       ],
-      "confidence": 9
+      "confidence": 8
+    },
+    {
+      "type_id": "T_rel_6",
+      "label": "a case of phase singularity corresponds to the onset of fibrillation onset",
+      "source": "reified",
+      "entity_id": null,
+      "relationship_id": "rel_6",
+      "evidence_nodes": [
+        "phase_singularity_creation_onset_fibrillation",
+        "persistent_vortices_catalyze_fibrillation_development"
+      ],
+      "confidence": 5
     },
     {
       "type_id": "T_rel_7",
-      "label": "a case of phase singularity is proposed as a mechanistic account of defibrillation",
+      "label": "a case of phase singularity corresponds to defibrillation",
       "source": "reified",
       "entity_id": null,
       "relationship_id": "rel_7",
       "evidence_nodes": [
         "phase_singularity_annihilation_defibrillation",
         "defibrillation_fails_if_area_left_fibrillating",
-        "defibrillating_shock_restores_normal_rhythmicity"
+        "phase_singularity_prevents_synchronous_contraction"
       ],
-      "confidence": 4
+      "confidence": 6
     },
     {
       "type_id": "T_rel_8",
@@ -371,10 +489,9 @@
       "evidence_nodes": [
         "vortices_may_underlie_reentrant_tachycardias",
         "vortices_underlie_reentrant_tachycardias",
-        "reentrant_tachycardias_may_consist_of_vortex_filaments",
-        "localized_source_hypothesis"
+        "reentrant_tachycardias_may_consist_of_vortex_filaments"
       ],
-      "confidence": 3
+      "confidence": 2
     },
     {
       "type_id": "T_rel_9",
@@ -387,7 +504,7 @@
         "ventricular_tachycardia_precedes_fibrillation",
         "vf_ensues_after_vortex_situation"
       ],
-      "confidence": 6
+      "confidence": 7
     },
     {
       "type_id": "T_rel_10",
@@ -396,14 +513,13 @@
       "entity_id": null,
       "relationship_id": "rel_10",
       "evidence_nodes": [
-        "ei_peaks_at_macro_scale",
-        "ei_peaks_at_macro_level",
+        "simulated_examples_show_higher_macro_ei",
         "ei_can_be_maximal_at_macro_level",
-        "macro_effectiveness_from_determinism_or_less_degeneracy",
-        "macro_ei_loss_can_be_offset_by_effectiveness",
-        "causal_emergence_when_ei_gain_at_optimal_macro_level"
+        "coarse_graining_yields_higher_ei",
+        "ei_peaks_at_macro_scale",
+        "macro_ei_can_exceed_micro_ei"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "type_id": "T_rel_11",
@@ -414,14 +530,15 @@
       "evidence_nodes": [
         "causal_emergence_when_ei_gain_at_optimal_macro_level",
         "macro_level_maximal_ei_implies_causal_emergence",
-        "macro_model_ei_one_bit",
+        "ei_peaks_at_macro_level",
+        "causal_emergence_gain_in_ei",
         "causal_emergence_macro_beats_micro"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "type_id": "T_rel_12",
-      "label": "a case of macro mechanisms can be more deterministic and/or less degenerate than micro mechanisms description",
+      "label": "a case of macro mechanisms are more deterministic and/or less degenerate than micro mechanisms description",
       "source": "reified",
       "entity_id": null,
       "relationship_id": "rel_12",
@@ -429,9 +546,9 @@
         "macro_effectiveness_from_determinism_or_less_degeneracy",
         "macro_mechanisms_more_effective",
         "macro_eliminates_degeneracy",
-        "positive_delta_i_eff_mechanism"
+        "causal_emergence_due_to_determinism"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "type_id": "T_rel_13",
@@ -441,12 +558,12 @@
       "relationship_id": "rel_13",
       "evidence_nodes": [
         "macroscale_descriptions_use_full_causal_capacity",
-        "only_macroscales_use_full_capacity",
         "only_macroscale_modeling_uses_full_causal_capacity",
-        "causal_capacity_analogous_channel_capacity",
-        "macroscale_model_maximizes_causal_capacity_use"
+        "causal_capacity_exceeds_microscale",
+        "macroscale_model_maximizes_causal_capacity_use",
+        "higher_scale_models_greater_usage_causal_capacity"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "type_id": "T_rel_14",
@@ -457,42 +574,23 @@
       "evidence_nodes": [
         "map_more_informative_than_territory",
         "macroscale_descriptions_use_full_causal_capacity",
-        "causal_emergence_macro_beats_micro",
-        "macroscales_improve_efficacy_and_informativeness",
+        "causal_capacity_exceeds_microscale",
         "macro_can_exceed_micro_mutual_information"
       ],
-      "confidence": 8
-    },
-    {
-      "type_id": "T_rel_16",
-      "label": "a quantifieding",
-      "source": "reified",
-      "entity_id": null,
-      "relationship_id": "rel_16",
-      "evidence_nodes": [
-        "transfer_entropy_quantified_upward_downward_flow",
-        "te_appropriate_for_downward_flow",
-        "te_equals_ite_between_scales",
-        "te_intrinsic_te_identical",
-        "te_captures_direct_information_transfer",
-        "te_reasonable_as_information_flow",
-        "binary_not_continuous_ite_method",
-        "continuous_case_optimization_limitation"
-      ],
-      "confidence": 6
+      "confidence": 7
     },
     {
       "type_id": "T_rel_17",
-      "label": "a case of downward inter-scale information flow serves as downward causation surrogate",
+      "label": "a case of downward inter-scale information flow was used as downward causation surrogate",
       "source": "reified",
       "entity_id": null,
       "relationship_id": "rel_17",
       "evidence_nodes": [
-        "downward_causation_as_inter_scale_information_flow",
+        "te_surrogate_downward_causation",
         "downward_causation_quantifiable_as_inter_scale_information_flow",
-        "te_surrogate_downward_causation"
+        "downward_causation_as_inter_scale_information_flow"
       ],
-      "confidence": 4
+      "confidence": 5
     },
     {
       "type_id": "T_rel_18",
@@ -502,11 +600,9 @@
       "relationship_id": "rel_18",
       "evidence_nodes": [
         "information_flow_decreases_toward_macro_scale",
-        "inter_scale_flow_decreases_macro_scale",
-        "same_renormalization_method_applied_to_random_dynamics",
-        "upward_downward_flow_not_changed_over_scales"
+        "inter_scale_flow_decreases_macro_scale"
       ],
-      "confidence": 7
+      "confidence": 6
     },
     {
       "type_id": "T_rel_20",
@@ -516,9 +612,8 @@
       "relationship_id": "rel_20",
       "evidence_nodes": [
         "micro_scale_rotors_higher_downward_flow",
-        "rotor_count_correlated_with_information_flow",
-        "flow_correlated_with_rotor_number",
-        "downward_flow_correlates_with_rotor_number"
+        "higher_rotors_associated_with_higher_information_flow",
+        "scale_1_2_correlation_coefficients"
       ],
       "confidence": 7
     },
@@ -532,7 +627,7 @@
         "macro_scale_rotors_lower_downward_flow",
         "rotors_lower_information_flow_scale_4_5",
         "correlation_decreases_at_macro_scales",
-        "higher_rotor_numbers_not_necessarily_higher_downward_flow"
+        "scale_4_vs_5_upward_correlation"
       ],
       "confidence": 7
     },
@@ -545,9 +640,7 @@
       "evidence_nodes": [
         "bvp_model_generalization",
         "bvp_model_has_two_state_variables",
-        "x_variable_properties",
-        "y_variable_role",
-        "bvp_represents_excitable_oscillatory_systems",
+        "bvp_model_represents_excitable_oscillatory_systems",
         "bvp_exhibits_basic_dynamic_interrelationships"
       ],
       "confidence": 8
@@ -563,13 +656,123 @@
         "hh_current_steps_pulses_correspond_bvp",
         "hh_model_has_similar_state_diagram",
         "hh_projection_similar_diagram",
-        "bvp_helps_understand_hh_model",
-        "hh_belongs_excitable_oscillatory_class"
+        "cannot_derive_bvp_class_from_hh"
+      ],
+      "confidence": 7
+    },
+    {
+      "type_id": "T_rel_24",
+      "label": "a quantifieding",
+      "source": "reified",
+      "entity_id": null,
+      "relationship_id": "rel_24",
+      "evidence_nodes": [
+        "transfer_entropy_quantified_upward_downward_flow",
+        "te_appropriate_for_downward_flow",
+        "te_captures_macro_to_micro_information",
+        "te_reasonable_as_information_flow",
+        "te_equals_ite_between_scales",
+        "te_captures_direct_information_transfer"
+      ],
+      "confidence": 7
+    },
+    {
+      "type_id": "T_rel_25",
+      "label": "a case of modified FitzHugh-Nagumo model was used in cardiac system",
+      "source": "reified",
+      "entity_id": null,
+      "relationship_id": "rel_25",
+      "evidence_nodes": [
+        "modified_fitzhugh_nagumo_model_used",
+        "model_reproduces_cardiac_properties",
+        "numerical_model_with_renormalization_group"
+      ],
+      "confidence": 8
+    },
+    {
+      "type_id": "T_rel_26",
+      "label": "a capturing",
+      "source": "reified",
+      "entity_id": null,
+      "relationship_id": "rel_26",
+      "evidence_nodes": [
+        "modified_fitzhugh_nagumo_model_used",
+        "bvp_represents_excitable_oscillatory_systems",
+        "bvp_model_generalization",
+        "new_heart_muscle_models_expected_break_reexcitation",
+        "break_reexcitation_explained_by_bvp_state_diagrams"
       ],
       "confidence": 8
     }
   ],
   "aspects": [
+    {
+      "aspect_id": "A_rel_3_source",
+      "source": "T_rel_3",
+      "target": "T_ent_rotors",
+      "label": "has as source",
+      "role": "span_source",
+      "relationship_id": "rel_3",
+      "functional": true,
+      "evidence_nodes": [
+        "macro_scale_rotors_lower_downward_flow",
+        "rotors_lower_information_flow_scale_4_5",
+        "rotors_not_necessarily_higher_downward_flow",
+        "higher_rotor_numbers_not_necessarily_higher_downward_flow",
+        "stable_rotor_separation_requirement",
+        "remaining_rotors_interact_and_move_complicatedly",
+        "rotor_wave_train_fragments_in_refractory_region"
+      ],
+      "confidence": 4
+    },
+    {
+      "aspect_id": "A_rel_3_target",
+      "source": "T_rel_3",
+      "target": "T_ent_causal_power_to_maintain_spiral_waves",
+      "label": "has as target",
+      "role": "span_target",
+      "relationship_id": "rel_3",
+      "functional": true,
+      "evidence_nodes": [
+        "macro_scale_rotors_lower_downward_flow",
+        "rotors_lower_information_flow_scale_4_5",
+        "rotors_not_necessarily_higher_downward_flow",
+        "higher_rotor_numbers_not_necessarily_higher_downward_flow",
+        "stable_rotor_separation_requirement",
+        "remaining_rotors_interact_and_move_complicatedly",
+        "rotor_wave_train_fragments_in_refractory_region"
+      ],
+      "confidence": 4
+    },
+    {
+      "aspect_id": "A_rel_3_s1",
+      "source": "T_ent_rotors",
+      "target": "T_ent_downward_information_flow",
+      "label": "was associated with",
+      "role": "step",
+      "relationship_id": "rel_3",
+      "functional": false,
+      "evidence_nodes": [
+        "macro_scale_rotors_lower_downward_flow",
+        "rotors_lower_information_flow_scale_4_5",
+        "higher_rotor_numbers_not_necessarily_higher_downward_flow"
+      ],
+      "confidence": 4
+    },
+    {
+      "aspect_id": "A_rel_3_s2",
+      "source": "T_ent_downward_information_flow",
+      "target": "T_ent_causal_power_to_maintain_spiral_waves",
+      "label": "was used as",
+      "role": "step",
+      "relationship_id": "rel_3",
+      "functional": false,
+      "evidence_nodes": [
+        "downward_causation_quantifiable_as_inter_scale_information_flow",
+        "effective_information_measure_of_causation"
+      ],
+      "confidence": 4
+    },
     {
       "aspect_id": "A_rel_4_source",
       "source": "T_rel_4",
@@ -581,10 +784,9 @@
       "evidence_nodes": [
         "healthy_myocardium_continuous_excitable_medium",
         "myocardium_like_excitable_media",
-        "myocardium_as_continuous_uniformly_anisotropic_excitable_medium",
-        "continuous_excitable_propagation"
+        "myocardium_as_continuous_uniformly_anisotropic_excitable_medium"
       ],
-      "confidence": 7
+      "confidence": 6
     },
     {
       "aspect_id": "A_rel_4_target",
@@ -597,10 +799,9 @@
       "evidence_nodes": [
         "healthy_myocardium_continuous_excitable_medium",
         "myocardium_like_excitable_media",
-        "myocardium_as_continuous_uniformly_anisotropic_excitable_medium",
-        "continuous_excitable_propagation"
+        "myocardium_as_continuous_uniformly_anisotropic_excitable_medium"
       ],
-      "confidence": 7
+      "confidence": 6
     },
     {
       "aspect_id": "A_rel_5_source",
@@ -614,11 +815,11 @@
         "excitable_media_support_vortices",
         "pinwheel_experiments_result_in_stable_reentrant_vortex",
         "vortices_stable_in_continuous_uniform_excitable_media",
-        "rotor_as_phase_singularity",
         "phase_singularity_center_of_vortex",
-        "vortex_pivot_is_phase_singularity"
+        "vortex_pivot_is_phase_singularity",
+        "rotor_as_phase_singularity"
       ],
-      "confidence": 9
+      "confidence": 8
     },
     {
       "aspect_id": "A_rel_5_target",
@@ -632,32 +833,31 @@
         "excitable_media_support_vortices",
         "pinwheel_experiments_result_in_stable_reentrant_vortex",
         "vortices_stable_in_continuous_uniform_excitable_media",
-        "rotor_as_phase_singularity",
         "phase_singularity_center_of_vortex",
-        "vortex_pivot_is_phase_singularity"
+        "vortex_pivot_is_phase_singularity",
+        "rotor_as_phase_singularity"
       ],
-      "confidence": 9
+      "confidence": 8
     },
     {
       "aspect_id": "A_rel_5_s1",
       "source": "T_ent_continuous_excitable_medium",
-      "target": "T_ent_phase_singularity",
-      "label": "supports vortices around",
+      "target": "T_ent_spiral_waves",
+      "label": "supports",
       "role": "step",
       "relationship_id": "rel_5",
       "functional": false,
       "evidence_nodes": [
-        "excitable_media_support_vortices",
-        "phase_singularity_center_of_vortex",
-        "vortex_pivot_is_phase_singularity"
+        "excitable_media_support_rotating_waves",
+        "spiral_scroll_fronts_radiate_from_rotating_vortex"
       ],
-      "confidence": 9
+      "confidence": 8
     },
     {
       "aspect_id": "A_rel_5_s2",
-      "source": "T_ent_phase_singularity",
+      "source": "T_ent_spiral_waves",
       "target": "T_ent_rotors",
-      "label": "organizes",
+      "label": "are organized around",
       "role": "step",
       "relationship_id": "rel_5",
       "functional": false,
@@ -666,7 +866,63 @@
         "phase_singularity_center_of_vortex",
         "vortex_pivot_is_phase_singularity"
       ],
-      "confidence": 9
+      "confidence": 8
+    },
+    {
+      "aspect_id": "A_rel_6_source",
+      "source": "T_rel_6",
+      "target": "T_ent_phase_singularity",
+      "label": "has as source",
+      "role": "span_source",
+      "relationship_id": "rel_6",
+      "functional": true,
+      "evidence_nodes": [
+        "phase_singularity_creation_onset_fibrillation",
+        "persistent_vortices_catalyze_fibrillation_development"
+      ],
+      "confidence": 5
+    },
+    {
+      "aspect_id": "A_rel_6_target",
+      "source": "T_rel_6",
+      "target": "T_ent_fibrillation_onset",
+      "label": "has as target",
+      "role": "span_target",
+      "relationship_id": "rel_6",
+      "functional": true,
+      "evidence_nodes": [
+        "phase_singularity_creation_onset_fibrillation",
+        "persistent_vortices_catalyze_fibrillation_development"
+      ],
+      "confidence": 5
+    },
+    {
+      "aspect_id": "A_rel_6_s1",
+      "source": "T_ent_phase_singularity",
+      "target": "T_ent_rotors",
+      "label": "organizes",
+      "role": "step",
+      "relationship_id": "rel_6",
+      "functional": false,
+      "evidence_nodes": [
+        "rotor_as_phase_singularity",
+        "phase_singularity_center_of_vortex"
+      ],
+      "confidence": 5
+    },
+    {
+      "aspect_id": "A_rel_6_s2",
+      "source": "T_ent_rotors",
+      "target": "T_ent_fibrillation_onset",
+      "label": "can trigger",
+      "role": "step",
+      "relationship_id": "rel_6",
+      "functional": false,
+      "evidence_nodes": [
+        "phase_singularity_creation_onset_fibrillation",
+        "persistent_vortices_catalyze_fibrillation_development"
+      ],
+      "confidence": 5
     },
     {
       "aspect_id": "A_rel_7_source",
@@ -679,9 +935,9 @@
       "evidence_nodes": [
         "phase_singularity_annihilation_defibrillation",
         "defibrillation_fails_if_area_left_fibrillating",
-        "defibrillating_shock_restores_normal_rhythmicity"
+        "phase_singularity_prevents_synchronous_contraction"
       ],
-      "confidence": 4
+      "confidence": 6
     },
     {
       "aspect_id": "A_rel_7_target",
@@ -694,9 +950,38 @@
       "evidence_nodes": [
         "phase_singularity_annihilation_defibrillation",
         "defibrillation_fails_if_area_left_fibrillating",
-        "defibrillating_shock_restores_normal_rhythmicity"
+        "phase_singularity_prevents_synchronous_contraction"
       ],
-      "confidence": 4
+      "confidence": 6
+    },
+    {
+      "aspect_id": "A_rel_7_s1",
+      "source": "T_ent_phase_singularity",
+      "target": "T_ent_rotors",
+      "label": "organizes",
+      "role": "step",
+      "relationship_id": "rel_7",
+      "functional": false,
+      "evidence_nodes": [
+        "phase_singularity_center_of_vortex",
+        "vortex_pivot_is_phase_singularity",
+        "rotor_as_phase_singularity"
+      ],
+      "confidence": 6
+    },
+    {
+      "aspect_id": "A_rel_7_s2",
+      "source": "T_ent_rotors",
+      "target": "T_ent_defibrillation",
+      "label": "when annihilated yields",
+      "role": "step",
+      "relationship_id": "rel_7",
+      "functional": false,
+      "evidence_nodes": [
+        "phase_singularity_annihilation_defibrillation",
+        "defibrillation_fails_if_area_left_fibrillating"
+      ],
+      "confidence": 6
     },
     {
       "aspect_id": "A_rel_8_source",
@@ -709,10 +994,9 @@
       "evidence_nodes": [
         "vortices_may_underlie_reentrant_tachycardias",
         "vortices_underlie_reentrant_tachycardias",
-        "reentrant_tachycardias_may_consist_of_vortex_filaments",
-        "localized_source_hypothesis"
+        "reentrant_tachycardias_may_consist_of_vortex_filaments"
       ],
-      "confidence": 3
+      "confidence": 2
     },
     {
       "aspect_id": "A_rel_8_target",
@@ -725,53 +1009,9 @@
       "evidence_nodes": [
         "vortices_may_underlie_reentrant_tachycardias",
         "vortices_underlie_reentrant_tachycardias",
-        "reentrant_tachycardias_may_consist_of_vortex_filaments",
-        "localized_source_hypothesis"
+        "reentrant_tachycardias_may_consist_of_vortex_filaments"
       ],
-      "confidence": 3
-    },
-    {
-      "aspect_id": "A_rel_8_s1",
-      "source": "T_ent_rotors",
-      "target": "T_ent_phase_singularity",
-      "label": "are organized around",
-      "role": "step",
-      "relationship_id": "rel_8",
-      "functional": false,
-      "evidence_nodes": [
-        "rotor_as_phase_singularity",
-        "phase_singularity_center_of_vortex"
-      ],
-      "confidence": 3
-    },
-    {
-      "aspect_id": "A_rel_8_s2",
-      "source": "T_ent_phase_singularity",
-      "target": "T_ent_continuous_excitable_medium",
-      "label": "participates in vortices in",
-      "role": "step",
-      "relationship_id": "rel_8",
-      "functional": false,
-      "evidence_nodes": [
-        "excitable_media_support_vortices",
-        "phase_singularity_center_of_vortex"
-      ],
-      "confidence": 3
-    },
-    {
-      "aspect_id": "A_rel_8_s3",
-      "source": "T_ent_continuous_excitable_medium",
-      "target": "T_ent_reentrant_tachycardias",
-      "label": "supports vortices underlying",
-      "role": "step",
-      "relationship_id": "rel_8",
-      "functional": false,
-      "evidence_nodes": [
-        "excitable_media_support_vortices",
-        "vortices_may_underlie_reentrant_tachycardias",
-        "vortices_underlie_reentrant_tachycardias"
-      ],
-      "confidence": 3
+      "confidence": 2
     },
     {
       "aspect_id": "A_rel_9_source",
@@ -786,7 +1026,7 @@
         "ventricular_tachycardia_precedes_fibrillation",
         "vf_ensues_after_vortex_situation"
       ],
-      "confidence": 6
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_9_target",
@@ -801,7 +1041,7 @@
         "ventricular_tachycardia_precedes_fibrillation",
         "vf_ensues_after_vortex_situation"
       ],
-      "confidence": 6
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_9_s1",
@@ -815,7 +1055,7 @@
         "vortices_may_underlie_reentrant_tachycardias",
         "reentrant_tachycardias_may_consist_of_vortex_filaments"
       ],
-      "confidence": 6
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_9_s2",
@@ -827,9 +1067,9 @@
       "functional": false,
       "evidence_nodes": [
         "vf_ensues_after_vortex_situation",
-        "ventricular_tachycardia_precedes_fibrillation"
+        "greater_phase_singularity_profusion_speeds_fibrillation"
       ],
-      "confidence": 6
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_10_source",
@@ -840,14 +1080,13 @@
       "relationship_id": "rel_10",
       "functional": true,
       "evidence_nodes": [
-        "ei_peaks_at_macro_scale",
-        "ei_peaks_at_macro_level",
+        "simulated_examples_show_higher_macro_ei",
         "ei_can_be_maximal_at_macro_level",
-        "macro_effectiveness_from_determinism_or_less_degeneracy",
-        "macro_ei_loss_can_be_offset_by_effectiveness",
-        "causal_emergence_when_ei_gain_at_optimal_macro_level"
+        "coarse_graining_yields_higher_ei",
+        "ei_peaks_at_macro_scale",
+        "macro_ei_can_exceed_micro_ei"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_10_target",
@@ -858,14 +1097,13 @@
       "relationship_id": "rel_10",
       "functional": true,
       "evidence_nodes": [
-        "ei_peaks_at_macro_scale",
-        "ei_peaks_at_macro_level",
+        "simulated_examples_show_higher_macro_ei",
         "ei_can_be_maximal_at_macro_level",
-        "macro_effectiveness_from_determinism_or_less_degeneracy",
-        "macro_ei_loss_can_be_offset_by_effectiveness",
-        "causal_emergence_when_ei_gain_at_optimal_macro_level"
+        "coarse_graining_yields_higher_ei",
+        "ei_peaks_at_macro_scale",
+        "macro_ei_can_exceed_micro_ei"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_10_s1",
@@ -876,25 +1114,26 @@
       "relationship_id": "rel_10",
       "functional": false,
       "evidence_nodes": [
-        "macro_levels_defined_by_coarse_graining",
-        "macro_effectiveness_from_determinism_or_less_degeneracy"
+        "ei_peaks_at_macro_scale",
+        "macro_mechanisms_more_effective"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_10_s2",
       "source": "T_ent_macro_mechanisms",
       "target": "T_ent_effective_information",
-      "label": "increase effectiveness of",
+      "label": "increase",
       "role": "step",
       "relationship_id": "rel_10",
       "functional": false,
       "evidence_nodes": [
         "macro_mechanisms_more_effective",
         "macro_effectiveness_from_determinism_or_less_degeneracy",
-        "macro_ei_loss_can_be_offset_by_effectiveness"
+        "macro_eliminates_degeneracy",
+        "macro_ei_exceeds_micro"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_11_source",
@@ -907,10 +1146,11 @@
       "evidence_nodes": [
         "causal_emergence_when_ei_gain_at_optimal_macro_level",
         "macro_level_maximal_ei_implies_causal_emergence",
-        "macro_model_ei_one_bit",
+        "ei_peaks_at_macro_level",
+        "causal_emergence_gain_in_ei",
         "causal_emergence_macro_beats_micro"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_11_target",
@@ -923,38 +1163,40 @@
       "evidence_nodes": [
         "causal_emergence_when_ei_gain_at_optimal_macro_level",
         "macro_level_maximal_ei_implies_causal_emergence",
-        "macro_model_ei_one_bit",
+        "ei_peaks_at_macro_level",
+        "causal_emergence_gain_in_ei",
         "causal_emergence_macro_beats_micro"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_11_s1",
       "source": "T_ent_effective_information",
       "target": "T_ent_macro_level",
-      "label": "is maximized at",
+      "label": "at a macro level yields",
       "role": "step",
       "relationship_id": "rel_11",
       "functional": false,
       "evidence_nodes": [
         "ei_peaks_at_macro_level",
-        "macro_level_maximal_ei_implies_causal_emergence"
+        "macro_level_effective_information"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_11_s2",
       "source": "T_ent_macro_level",
       "target": "T_ent_causal_emergence",
-      "label": "thereby indicates",
+      "label": "exhibits",
       "role": "step",
       "relationship_id": "rel_11",
       "functional": false,
       "evidence_nodes": [
-        "macro_level_maximal_ei_implies_causal_emergence",
-        "causal_emergence_when_ei_gain_at_optimal_macro_level"
+        "causal_emergence_when_ei_gain_at_optimal_macro_level",
+        "causal_emergence_gain_in_ei",
+        "causal_emergence_macro_beats_micro"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_12_source",
@@ -968,9 +1210,9 @@
         "macro_effectiveness_from_determinism_or_less_degeneracy",
         "macro_mechanisms_more_effective",
         "macro_eliminates_degeneracy",
-        "positive_delta_i_eff_mechanism"
+        "causal_emergence_due_to_determinism"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_12_target",
@@ -984,38 +1226,38 @@
         "macro_effectiveness_from_determinism_or_less_degeneracy",
         "macro_mechanisms_more_effective",
         "macro_eliminates_degeneracy",
-        "positive_delta_i_eff_mechanism"
+        "causal_emergence_due_to_determinism"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_12_s1",
       "source": "T_ent_macro_mechanisms",
-      "target": "T_ent_effective_information",
-      "label": "increase",
+      "target": "T_ent_macro_level",
+      "label": "occur at",
+      "role": "step",
+      "relationship_id": "rel_12",
+      "functional": false,
+      "evidence_nodes": [
+        "macro_mechanisms_more_effective",
+        "macro_effectiveness_from_determinism_or_less_degeneracy"
+      ],
+      "confidence": 7
+    },
+    {
+      "aspect_id": "A_rel_12_s2",
+      "source": "T_ent_macro_level",
+      "target": "T_ent_micro_mechanisms_description",
+      "label": "outperforms",
       "role": "step",
       "relationship_id": "rel_12",
       "functional": false,
       "evidence_nodes": [
         "macro_effectiveness_from_determinism_or_less_degeneracy",
-        "macro_mechanisms_more_effective",
-        "macro_eliminates_degeneracy"
+        "macro_eliminates_degeneracy",
+        "causal_emergence_due_to_determinism"
       ],
-      "confidence": 8
-    },
-    {
-      "aspect_id": "A_rel_12_s2",
-      "source": "T_ent_effective_information",
-      "target": "T_ent_micro_mechanisms_description",
-      "label": "compares against",
-      "role": "step",
-      "relationship_id": "rel_12",
-      "functional": false,
-      "evidence_nodes": [
-        "positive_delta_i_eff_mechanism",
-        "coarse_graining_makes_delta_i_size_negative"
-      ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_13_source",
@@ -1027,12 +1269,12 @@
       "functional": true,
       "evidence_nodes": [
         "macroscale_descriptions_use_full_causal_capacity",
-        "only_macroscales_use_full_capacity",
         "only_macroscale_modeling_uses_full_causal_capacity",
-        "causal_capacity_analogous_channel_capacity",
-        "macroscale_model_maximizes_causal_capacity_use"
+        "causal_capacity_exceeds_microscale",
+        "macroscale_model_maximizes_causal_capacity_use",
+        "higher_scale_models_greater_usage_causal_capacity"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_13_target",
@@ -1044,42 +1286,40 @@
       "functional": true,
       "evidence_nodes": [
         "macroscale_descriptions_use_full_causal_capacity",
-        "only_macroscales_use_full_capacity",
         "only_macroscale_modeling_uses_full_causal_capacity",
-        "causal_capacity_analogous_channel_capacity",
-        "macroscale_model_maximizes_causal_capacity_use"
+        "causal_capacity_exceeds_microscale",
+        "macroscale_model_maximizes_causal_capacity_use",
+        "higher_scale_models_greater_usage_causal_capacity"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_13_s1",
       "source": "T_ent_macroscale_descriptions",
-      "target": "T_ent_effective_information",
-      "label": "can maximize",
+      "target": "T_ent_full_microscale_description",
+      "label": "can exceed",
       "role": "step",
       "relationship_id": "rel_13",
       "functional": false,
       "evidence_nodes": [
-        "macroscale_model_maximizes_causal_capacity_use",
         "map_more_informative_than_territory",
-        "macro_can_exceed_micro_mutual_information"
+        "causal_capacity_exceeds_microscale"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_13_s2",
-      "source": "T_ent_effective_information",
+      "source": "T_ent_full_microscale_description",
       "target": "T_ent_causal_capacity",
-      "label": "uses",
+      "label": "underuses",
       "role": "step",
       "relationship_id": "rel_13",
       "functional": false,
       "evidence_nodes": [
-        "causal_capacity_analogous_channel_capacity",
-        "causal_capacity_defined",
-        "causal_capacity_exceeds_microscale"
+        "causal_capacity_exceeds_microscale",
+        "macroscale_model_maximizes_causal_capacity_use"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_14_source",
@@ -1092,11 +1332,10 @@
       "evidence_nodes": [
         "map_more_informative_than_territory",
         "macroscale_descriptions_use_full_causal_capacity",
-        "causal_emergence_macro_beats_micro",
-        "macroscales_improve_efficacy_and_informativeness",
+        "causal_capacity_exceeds_microscale",
         "macro_can_exceed_micro_mutual_information"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_14_target",
@@ -1109,81 +1348,40 @@
       "evidence_nodes": [
         "map_more_informative_than_territory",
         "macroscale_descriptions_use_full_causal_capacity",
-        "causal_emergence_macro_beats_micro",
-        "macroscales_improve_efficacy_and_informativeness",
+        "causal_capacity_exceeds_microscale",
         "macro_can_exceed_micro_mutual_information"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_14_s1",
       "source": "T_ent_macroscale_descriptions",
-      "target": "T_ent_causal_capacity",
-      "label": "can fully use",
+      "target": "T_ent_effective_information",
+      "label": "use",
       "role": "step",
       "relationship_id": "rel_14",
       "functional": false,
       "evidence_nodes": [
-        "macroscale_descriptions_use_full_causal_capacity",
-        "only_macroscales_use_full_capacity",
-        "macroscale_model_maximizes_causal_capacity_use"
+        "map_more_informative_than_territory",
+        "macro_can_exceed_micro_mutual_information",
+        "causal_emergence_macro_beats_micro"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_14_s2",
-      "source": "T_ent_causal_capacity",
+      "source": "T_ent_effective_information",
       "target": "T_ent_full_microscale_description",
-      "label": "can exceed",
+      "label": "exceeds that of",
       "role": "step",
       "relationship_id": "rel_14",
       "functional": false,
       "evidence_nodes": [
-        "causal_capacity_exceeds_microscale",
-        "map_more_informative_than_territory",
-        "microscale_description_cannot_fully_capture_causal_structure"
+        "causal_emergence_macro_beats_micro",
+        "macro_level_effective_information",
+        "map_more_informative_than_territory"
       ],
-      "confidence": 8
-    },
-    {
-      "aspect_id": "A_rel_16_source",
-      "source": "T_rel_16",
-      "target": "T_ent_transfer_entropy",
-      "label": "has as source",
-      "role": "span_source",
-      "relationship_id": "rel_16",
-      "functional": true,
-      "evidence_nodes": [
-        "transfer_entropy_quantified_upward_downward_flow",
-        "te_appropriate_for_downward_flow",
-        "te_equals_ite_between_scales",
-        "te_intrinsic_te_identical",
-        "te_captures_direct_information_transfer",
-        "te_reasonable_as_information_flow",
-        "binary_not_continuous_ite_method",
-        "continuous_case_optimization_limitation"
-      ],
-      "confidence": 6
-    },
-    {
-      "aspect_id": "A_rel_16_target",
-      "source": "T_rel_16",
-      "target": "T_ent_downward_information_flow",
-      "label": "has as target",
-      "role": "span_target",
-      "relationship_id": "rel_16",
-      "functional": true,
-      "evidence_nodes": [
-        "transfer_entropy_quantified_upward_downward_flow",
-        "te_appropriate_for_downward_flow",
-        "te_equals_ite_between_scales",
-        "te_intrinsic_te_identical",
-        "te_captures_direct_information_transfer",
-        "te_reasonable_as_information_flow",
-        "binary_not_continuous_ite_method",
-        "continuous_case_optimization_limitation"
-      ],
-      "confidence": 6
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_17_source",
@@ -1194,11 +1392,11 @@
       "relationship_id": "rel_17",
       "functional": true,
       "evidence_nodes": [
-        "downward_causation_as_inter_scale_information_flow",
+        "te_surrogate_downward_causation",
         "downward_causation_quantifiable_as_inter_scale_information_flow",
-        "te_surrogate_downward_causation"
+        "downward_causation_as_inter_scale_information_flow"
       ],
-      "confidence": 4
+      "confidence": 5
     },
     {
       "aspect_id": "A_rel_17_target",
@@ -1209,11 +1407,11 @@
       "relationship_id": "rel_17",
       "functional": true,
       "evidence_nodes": [
-        "downward_causation_as_inter_scale_information_flow",
+        "te_surrogate_downward_causation",
         "downward_causation_quantifiable_as_inter_scale_information_flow",
-        "te_surrogate_downward_causation"
+        "downward_causation_as_inter_scale_information_flow"
       ],
-      "confidence": 4
+      "confidence": 5
     },
     {
       "aspect_id": "A_rel_18_source",
@@ -1225,11 +1423,9 @@
       "functional": true,
       "evidence_nodes": [
         "information_flow_decreases_toward_macro_scale",
-        "inter_scale_flow_decreases_macro_scale",
-        "same_renormalization_method_applied_to_random_dynamics",
-        "upward_downward_flow_not_changed_over_scales"
+        "inter_scale_flow_decreases_macro_scale"
       ],
-      "confidence": 7
+      "confidence": 6
     },
     {
       "aspect_id": "A_rel_18_target",
@@ -1241,11 +1437,9 @@
       "functional": true,
       "evidence_nodes": [
         "information_flow_decreases_toward_macro_scale",
-        "inter_scale_flow_decreases_macro_scale",
-        "same_renormalization_method_applied_to_random_dynamics",
-        "upward_downward_flow_not_changed_over_scales"
+        "inter_scale_flow_decreases_macro_scale"
       ],
-      "confidence": 7
+      "confidence": 6
     },
     {
       "aspect_id": "A_rel_20_source",
@@ -1257,9 +1451,8 @@
       "functional": true,
       "evidence_nodes": [
         "micro_scale_rotors_higher_downward_flow",
-        "rotor_count_correlated_with_information_flow",
-        "flow_correlated_with_rotor_number",
-        "downward_flow_correlates_with_rotor_number"
+        "higher_rotors_associated_with_higher_information_flow",
+        "scale_1_2_correlation_coefficients"
       ],
       "confidence": 7
     },
@@ -1273,9 +1466,8 @@
       "functional": true,
       "evidence_nodes": [
         "micro_scale_rotors_higher_downward_flow",
-        "rotor_count_correlated_with_information_flow",
-        "flow_correlated_with_rotor_number",
-        "downward_flow_correlates_with_rotor_number"
+        "higher_rotors_associated_with_higher_information_flow",
+        "scale_1_2_correlation_coefficients"
       ],
       "confidence": 7
     },
@@ -1291,7 +1483,7 @@
         "macro_scale_rotors_lower_downward_flow",
         "rotors_lower_information_flow_scale_4_5",
         "correlation_decreases_at_macro_scales",
-        "higher_rotor_numbers_not_necessarily_higher_downward_flow"
+        "scale_4_vs_5_upward_correlation"
       ],
       "confidence": 7
     },
@@ -1307,7 +1499,7 @@
         "macro_scale_rotors_lower_downward_flow",
         "rotors_lower_information_flow_scale_4_5",
         "correlation_decreases_at_macro_scales",
-        "higher_rotor_numbers_not_necessarily_higher_downward_flow"
+        "scale_4_vs_5_upward_correlation"
       ],
       "confidence": 7
     },
@@ -1322,9 +1514,7 @@
       "evidence_nodes": [
         "bvp_model_generalization",
         "bvp_model_has_two_state_variables",
-        "x_variable_properties",
-        "y_variable_role",
-        "bvp_represents_excitable_oscillatory_systems",
+        "bvp_model_represents_excitable_oscillatory_systems",
         "bvp_exhibits_basic_dynamic_interrelationships"
       ],
       "confidence": 8
@@ -1340,9 +1530,7 @@
       "evidence_nodes": [
         "bvp_model_generalization",
         "bvp_model_has_two_state_variables",
-        "x_variable_properties",
-        "y_variable_role",
-        "bvp_represents_excitable_oscillatory_systems",
+        "bvp_model_represents_excitable_oscillatory_systems",
         "bvp_exhibits_basic_dynamic_interrelationships"
       ],
       "confidence": 8
@@ -1351,13 +1539,13 @@
       "aspect_id": "A_rel_22_s1",
       "source": "T_ent_bvp_model",
       "target": "T_ent_modified_fitzhugh_nagumo_model",
-      "label": "is linked by lineage to",
+      "label": "is related to",
       "role": "step",
       "relationship_id": "rel_22",
       "functional": false,
       "evidence_nodes": [
-        "modified_fitzhugh_nagumo_model_used",
-        "bvp_model_generalization"
+        "bvp_model_generalization",
+        "modified_fitzhugh_nagumo_model_used"
       ],
       "confidence": 8
     },
@@ -1365,14 +1553,14 @@
       "aspect_id": "A_rel_22_s2",
       "source": "T_ent_modified_fitzhugh_nagumo_model",
       "target": "T_ent_excitable_and_oscillatory_behavior",
-      "label": "belongs to a class showing",
+      "label": "captures",
       "role": "step",
       "relationship_id": "rel_22",
       "functional": false,
       "evidence_nodes": [
         "modified_fitzhugh_nagumo_model_used",
         "bvp_represents_excitable_oscillatory_systems",
-        "bvp_exhibits_basic_dynamic_interrelationships"
+        "break_reexcitation_explained_by_bvp_state_diagrams"
       ],
       "confidence": 8
     },
@@ -1389,10 +1577,9 @@
         "hh_current_steps_pulses_correspond_bvp",
         "hh_model_has_similar_state_diagram",
         "hh_projection_similar_diagram",
-        "bvp_helps_understand_hh_model",
-        "hh_belongs_excitable_oscillatory_class"
+        "cannot_derive_bvp_class_from_hh"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_23_target",
@@ -1407,46 +1594,219 @@
         "hh_current_steps_pulses_correspond_bvp",
         "hh_model_has_similar_state_diagram",
         "hh_projection_similar_diagram",
-        "bvp_helps_understand_hh_model",
-        "hh_belongs_excitable_oscillatory_class"
+        "cannot_derive_bvp_class_from_hh"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_23_s1",
       "source": "T_ent_bvp_model",
       "target": "T_ent_excitable_and_oscillatory_behavior",
-      "label": "qualitatively captures",
+      "label": "qualitatively reproduces",
       "role": "step",
       "relationship_id": "rel_23",
       "functional": false,
       "evidence_nodes": [
-        "bvp_represents_excitable_oscillatory_systems",
-        "bvp_exhibits_basic_dynamic_interrelationships"
+        "bvp_model_represents_excitable_oscillatory_systems",
+        "impulse_trains_in_bvp_and_hh"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_23_s2",
       "source": "T_ent_excitable_and_oscillatory_behavior",
       "target": "T_ent_hodgkin_huxley_model",
-      "label": "also characterizes",
+      "label": "characterizes",
       "role": "step",
       "relationship_id": "rel_23",
       "functional": false,
       "evidence_nodes": [
-        "hh_belongs_excitable_oscillatory_class",
+        "hh_current_steps_pulses_correspond_bvp",
         "hh_model_has_similar_state_diagram",
         "hh_projection_similar_diagram"
       ],
+      "confidence": 7
+    },
+    {
+      "aspect_id": "A_rel_24_source",
+      "source": "T_rel_24",
+      "target": "T_ent_transfer_entropy",
+      "label": "has as source",
+      "role": "span_source",
+      "relationship_id": "rel_24",
+      "functional": true,
+      "evidence_nodes": [
+        "transfer_entropy_quantified_upward_downward_flow",
+        "te_appropriate_for_downward_flow",
+        "te_captures_macro_to_micro_information",
+        "te_reasonable_as_information_flow",
+        "te_equals_ite_between_scales",
+        "te_captures_direct_information_transfer"
+      ],
+      "confidence": 7
+    },
+    {
+      "aspect_id": "A_rel_24_target",
+      "source": "T_rel_24",
+      "target": "T_ent_downward_information_flow",
+      "label": "has as target",
+      "role": "span_target",
+      "relationship_id": "rel_24",
+      "functional": true,
+      "evidence_nodes": [
+        "transfer_entropy_quantified_upward_downward_flow",
+        "te_appropriate_for_downward_flow",
+        "te_captures_macro_to_micro_information",
+        "te_reasonable_as_information_flow",
+        "te_equals_ite_between_scales",
+        "te_captures_direct_information_transfer"
+      ],
+      "confidence": 7
+    },
+    {
+      "aspect_id": "A_rel_25_source",
+      "source": "T_rel_25",
+      "target": "T_ent_modified_fitzhugh_nagumo_model",
+      "label": "has as source",
+      "role": "span_source",
+      "relationship_id": "rel_25",
+      "functional": true,
+      "evidence_nodes": [
+        "modified_fitzhugh_nagumo_model_used",
+        "model_reproduces_cardiac_properties",
+        "numerical_model_with_renormalization_group"
+      ],
       "confidence": 8
+    },
+    {
+      "aspect_id": "A_rel_25_target",
+      "source": "T_rel_25",
+      "target": "T_ent_cardiac_system",
+      "label": "has as target",
+      "role": "span_target",
+      "relationship_id": "rel_25",
+      "functional": true,
+      "evidence_nodes": [
+        "modified_fitzhugh_nagumo_model_used",
+        "model_reproduces_cardiac_properties",
+        "numerical_model_with_renormalization_group"
+      ],
+      "confidence": 8
+    },
+    {
+      "aspect_id": "A_rel_26_source",
+      "source": "T_rel_26",
+      "target": "T_ent_modified_fitzhugh_nagumo_model",
+      "label": "has as source",
+      "role": "span_source",
+      "relationship_id": "rel_26",
+      "functional": true,
+      "evidence_nodes": [
+        "modified_fitzhugh_nagumo_model_used",
+        "bvp_represents_excitable_oscillatory_systems",
+        "bvp_model_generalization",
+        "new_heart_muscle_models_expected_break_reexcitation",
+        "break_reexcitation_explained_by_bvp_state_diagrams"
+      ],
+      "confidence": 8
+    },
+    {
+      "aspect_id": "A_rel_26_target",
+      "source": "T_rel_26",
+      "target": "T_ent_excitable_and_oscillatory_behavior",
+      "label": "has as target",
+      "role": "span_target",
+      "relationship_id": "rel_26",
+      "functional": true,
+      "evidence_nodes": [
+        "modified_fitzhugh_nagumo_model_used",
+        "bvp_represents_excitable_oscillatory_systems",
+        "bvp_model_generalization",
+        "new_heart_muscle_models_expected_break_reexcitation",
+        "break_reexcitation_explained_by_bvp_state_diagrams"
+      ],
+      "confidence": 8
+    },
+    {
+      "aspect_id": "A_rel_26_s1",
+      "source": "T_ent_modified_fitzhugh_nagumo_model",
+      "target": "T_ent_bvp_model",
+      "label": "belongs to",
+      "role": "step",
+      "relationship_id": "rel_26",
+      "functional": false,
+      "evidence_nodes": [
+        "modified_fitzhugh_nagumo_model_used",
+        "bvp_model_generalization",
+        "bvp_represents_excitable_oscillatory_systems"
+      ],
+      "confidence": 8
+    },
+    {
+      "aspect_id": "A_rel_26_s2",
+      "source": "T_ent_bvp_model",
+      "target": "T_ent_excitable_and_oscillatory_behavior",
+      "label": "qualitatively reproduces",
+      "role": "step",
+      "relationship_id": "rel_26",
+      "functional": false,
+      "evidence_nodes": [
+        "bvp_model_generalization",
+        "bvp_model_has_two_state_variables",
+        "bvp_model_represents_excitable_oscillatory_systems",
+        "bvp_exhibits_basic_dynamic_interrelationships"
+      ],
+      "confidence": 8
+    },
+    {
+      "aspect_id": "A_rel_2",
+      "source": "T_ent_cardiac_system",
+      "target": "T_ent_specific_macroscopic_scale_of_peak_causation",
+      "label": "exhibits",
+      "role": "direct",
+      "relationship_id": "rel_2",
+      "functional": true,
+      "evidence_nodes": [
+        "downward_causation_as_inter_scale_information_flow",
+        "transfer_entropy_quantified_upward_downward_flow",
+        "ei_can_peak_at_macro_scale",
+        "causation_reaches_maximum_across_coarse_grains",
+        "paper_assesses_peak_causal_grain_size"
+      ],
+      "confidence": 1
     }
   ],
   "facts": [
     {
+      "fact_id": "F_rel_3",
+      "relationship_id": "rel_3",
+      "label": "lose = was used as ∘ was associated with",
+      "path_direct": [
+        "A_rel_3_source",
+        "A_rel_3_target"
+      ],
+      "path_mechanism": [
+        "A_rel_3_s1",
+        "A_rel_3_s2"
+      ],
+      "composes": true,
+      "evidence_nodes": [
+        "macro_scale_rotors_lower_downward_flow",
+        "rotors_lower_information_flow_scale_4_5",
+        "rotors_not_necessarily_higher_downward_flow",
+        "higher_rotor_numbers_not_necessarily_higher_downward_flow",
+        "stable_rotor_separation_requirement",
+        "remaining_rotors_interact_and_move_complicatedly",
+        "rotor_wave_train_fragments_in_refractory_region",
+        "downward_causation_quantifiable_as_inter_scale_information_flow",
+        "effective_information_measure_of_causation"
+      ],
+      "confidence": 4
+    },
+    {
       "fact_id": "F_rel_5",
       "relationship_id": "rel_5",
-      "label": "supports = organizes ∘ supports vortices around",
+      "label": "supports = are organized around ∘ supports",
       "path_direct": [
         "A_rel_5_source",
         "A_rel_5_target"
@@ -1460,36 +1820,57 @@
         "excitable_media_support_vortices",
         "pinwheel_experiments_result_in_stable_reentrant_vortex",
         "vortices_stable_in_continuous_uniform_excitable_media",
-        "rotor_as_phase_singularity",
         "phase_singularity_center_of_vortex",
-        "vortex_pivot_is_phase_singularity"
+        "vortex_pivot_is_phase_singularity",
+        "rotor_as_phase_singularity",
+        "excitable_media_support_rotating_waves",
+        "spiral_scroll_fronts_radiate_from_rotating_vortex"
       ],
-      "confidence": 9
+      "confidence": 8
     },
     {
-      "fact_id": "F_rel_8",
-      "relationship_id": "rel_8",
-      "label": "may underlie = supports vortices underlying ∘ participates in vortices in ∘ are organized around",
+      "fact_id": "F_rel_6",
+      "relationship_id": "rel_6",
+      "label": "corresponds to the onset of = can trigger ∘ organizes",
       "path_direct": [
-        "A_rel_8_source",
-        "A_rel_8_target"
+        "A_rel_6_source",
+        "A_rel_6_target"
       ],
       "path_mechanism": [
-        "A_rel_8_s1",
-        "A_rel_8_s2",
-        "A_rel_8_s3"
+        "A_rel_6_s1",
+        "A_rel_6_s2"
       ],
       "composes": true,
       "evidence_nodes": [
-        "vortices_may_underlie_reentrant_tachycardias",
-        "vortices_underlie_reentrant_tachycardias",
-        "reentrant_tachycardias_may_consist_of_vortex_filaments",
-        "localized_source_hypothesis",
+        "phase_singularity_creation_onset_fibrillation",
+        "persistent_vortices_catalyze_fibrillation_development",
         "rotor_as_phase_singularity",
-        "phase_singularity_center_of_vortex",
-        "excitable_media_support_vortices"
+        "phase_singularity_center_of_vortex"
       ],
-      "confidence": 3
+      "confidence": 5
+    },
+    {
+      "fact_id": "F_rel_7",
+      "relationship_id": "rel_7",
+      "label": "corresponds to = when annihilated yields ∘ organizes",
+      "path_direct": [
+        "A_rel_7_source",
+        "A_rel_7_target"
+      ],
+      "path_mechanism": [
+        "A_rel_7_s1",
+        "A_rel_7_s2"
+      ],
+      "composes": true,
+      "evidence_nodes": [
+        "phase_singularity_annihilation_defibrillation",
+        "defibrillation_fails_if_area_left_fibrillating",
+        "phase_singularity_prevents_synchronous_contraction",
+        "phase_singularity_center_of_vortex",
+        "vortex_pivot_is_phase_singularity",
+        "rotor_as_phase_singularity"
+      ],
+      "confidence": 6
     },
     {
       "fact_id": "F_rel_9",
@@ -1509,14 +1890,15 @@
         "ventricular_tachycardia_precedes_fibrillation",
         "vf_ensues_after_vortex_situation",
         "vortices_may_underlie_reentrant_tachycardias",
-        "reentrant_tachycardias_may_consist_of_vortex_filaments"
+        "reentrant_tachycardias_may_consist_of_vortex_filaments",
+        "greater_phase_singularity_profusion_speeds_fibrillation"
       ],
-      "confidence": 6
+      "confidence": 7
     },
     {
       "fact_id": "F_rel_10",
       "relationship_id": "rel_10",
-      "label": "can maximize = increase effectiveness of ∘ contains",
+      "label": "can maximize = increase ∘ contains",
       "path_direct": [
         "A_rel_10_source",
         "A_rel_10_target"
@@ -1527,21 +1909,22 @@
       ],
       "composes": true,
       "evidence_nodes": [
-        "ei_peaks_at_macro_scale",
-        "ei_peaks_at_macro_level",
+        "simulated_examples_show_higher_macro_ei",
         "ei_can_be_maximal_at_macro_level",
+        "coarse_graining_yields_higher_ei",
+        "ei_peaks_at_macro_scale",
+        "macro_ei_can_exceed_micro_ei",
+        "macro_mechanisms_more_effective",
         "macro_effectiveness_from_determinism_or_less_degeneracy",
-        "macro_ei_loss_can_be_offset_by_effectiveness",
-        "causal_emergence_when_ei_gain_at_optimal_macro_level",
-        "macro_levels_defined_by_coarse_graining",
-        "macro_mechanisms_more_effective"
+        "macro_eliminates_degeneracy",
+        "macro_ei_exceeds_micro"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "fact_id": "F_rel_11",
       "relationship_id": "rel_11",
-      "label": "indicates = thereby indicates ∘ is maximized at",
+      "label": "indicates = exhibits ∘ at a macro level yields",
       "path_direct": [
         "A_rel_11_source",
         "A_rel_11_target"
@@ -1554,16 +1937,17 @@
       "evidence_nodes": [
         "causal_emergence_when_ei_gain_at_optimal_macro_level",
         "macro_level_maximal_ei_implies_causal_emergence",
-        "macro_model_ei_one_bit",
+        "ei_peaks_at_macro_level",
+        "causal_emergence_gain_in_ei",
         "causal_emergence_macro_beats_micro",
-        "ei_peaks_at_macro_level"
+        "macro_level_effective_information"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "fact_id": "F_rel_12",
       "relationship_id": "rel_12",
-      "label": "can be more deterministic and/or less degenerate than = compares against ∘ increase",
+      "label": "are more deterministic and/or less degenerate than = outperforms ∘ occur at",
       "path_direct": [
         "A_rel_12_source",
         "A_rel_12_target"
@@ -1577,15 +1961,14 @@
         "macro_effectiveness_from_determinism_or_less_degeneracy",
         "macro_mechanisms_more_effective",
         "macro_eliminates_degeneracy",
-        "positive_delta_i_eff_mechanism",
-        "coarse_graining_makes_delta_i_size_negative"
+        "causal_emergence_due_to_determinism"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "fact_id": "F_rel_13",
       "relationship_id": "rel_13",
-      "label": "can fully use = uses ∘ can maximize",
+      "label": "can fully use = underuses ∘ can exceed",
       "path_direct": [
         "A_rel_13_source",
         "A_rel_13_target"
@@ -1597,21 +1980,18 @@
       "composes": true,
       "evidence_nodes": [
         "macroscale_descriptions_use_full_causal_capacity",
-        "only_macroscales_use_full_capacity",
         "only_macroscale_modeling_uses_full_causal_capacity",
-        "causal_capacity_analogous_channel_capacity",
+        "causal_capacity_exceeds_microscale",
         "macroscale_model_maximizes_causal_capacity_use",
-        "map_more_informative_than_territory",
-        "macro_can_exceed_micro_mutual_information",
-        "causal_capacity_defined",
-        "causal_capacity_exceeds_microscale"
+        "higher_scale_models_greater_usage_causal_capacity",
+        "map_more_informative_than_territory"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "fact_id": "F_rel_14",
       "relationship_id": "rel_14",
-      "label": "can be more causally informative than = can exceed ∘ can fully use",
+      "label": "can be more causally informative than = exceeds that of ∘ use",
       "path_direct": [
         "A_rel_14_source",
         "A_rel_14_target"
@@ -1624,20 +2004,17 @@
       "evidence_nodes": [
         "map_more_informative_than_territory",
         "macroscale_descriptions_use_full_causal_capacity",
-        "causal_emergence_macro_beats_micro",
-        "macroscales_improve_efficacy_and_informativeness",
-        "macro_can_exceed_micro_mutual_information",
-        "only_macroscales_use_full_capacity",
-        "macroscale_model_maximizes_causal_capacity_use",
         "causal_capacity_exceeds_microscale",
-        "microscale_description_cannot_fully_capture_causal_structure"
+        "macro_can_exceed_micro_mutual_information",
+        "causal_emergence_macro_beats_micro",
+        "macro_level_effective_information"
       ],
-      "confidence": 8
+      "confidence": 7
     },
     {
       "fact_id": "F_rel_22",
       "relationship_id": "rel_22",
-      "label": "qualitatively reproduces = belongs to a class showing ∘ is linked by lineage to",
+      "label": "qualitatively reproduces = captures ∘ is related to",
       "path_direct": [
         "A_rel_22_source",
         "A_rel_22_target"
@@ -1650,18 +2027,18 @@
       "evidence_nodes": [
         "bvp_model_generalization",
         "bvp_model_has_two_state_variables",
-        "x_variable_properties",
-        "y_variable_role",
-        "bvp_represents_excitable_oscillatory_systems",
+        "bvp_model_represents_excitable_oscillatory_systems",
         "bvp_exhibits_basic_dynamic_interrelationships",
-        "modified_fitzhugh_nagumo_model_used"
+        "modified_fitzhugh_nagumo_model_used",
+        "bvp_represents_excitable_oscillatory_systems",
+        "break_reexcitation_explained_by_bvp_state_diagrams"
       ],
       "confidence": 8
     },
     {
       "fact_id": "F_rel_23",
       "relationship_id": "rel_23",
-      "label": "qualitatively reproduces behavior of = also characterizes ∘ qualitatively captures",
+      "label": "qualitatively reproduces behavior of = characterizes ∘ qualitatively reproduces",
       "path_direct": [
         "A_rel_23_source",
         "A_rel_23_target"
@@ -1676,9 +2053,32 @@
         "hh_current_steps_pulses_correspond_bvp",
         "hh_model_has_similar_state_diagram",
         "hh_projection_similar_diagram",
-        "bvp_helps_understand_hh_model",
-        "hh_belongs_excitable_oscillatory_class",
+        "cannot_derive_bvp_class_from_hh",
+        "bvp_model_represents_excitable_oscillatory_systems"
+      ],
+      "confidence": 7
+    },
+    {
+      "fact_id": "F_rel_26",
+      "relationship_id": "rel_26",
+      "label": "captures = qualitatively reproduces ∘ belongs to",
+      "path_direct": [
+        "A_rel_26_source",
+        "A_rel_26_target"
+      ],
+      "path_mechanism": [
+        "A_rel_26_s1",
+        "A_rel_26_s2"
+      ],
+      "composes": true,
+      "evidence_nodes": [
+        "modified_fitzhugh_nagumo_model_used",
         "bvp_represents_excitable_oscillatory_systems",
+        "bvp_model_generalization",
+        "new_heart_muscle_models_expected_break_reexcitation",
+        "break_reexcitation_explained_by_bvp_state_diagrams",
+        "bvp_model_has_two_state_variables",
+        "bvp_model_represents_excitable_oscillatory_systems",
         "bvp_exhibits_basic_dynamic_interrelationships"
       ],
       "confidence": 8
@@ -1692,20 +2092,16 @@
       "relationship_id": "rel_1",
       "statement_id": null,
       "evidence_nodes": [
+        "micro_scale_rotors_higher_downward_flow",
         "macro_scale_rotors_lower_downward_flow",
-        "rotors_lower_information_flow_scale_4_5",
         "rotors_not_necessarily_higher_downward_flow",
-        "higher_rotor_numbers_not_necessarily_higher_downward_flow"
+        "higher_rotor_numbers_not_necessarily_higher_downward_flow",
+        "limited_extrapolation_to_realistic_cardiac_systems"
       ],
-      "confidence": 5
+      "confidence": 6
     }
   ],
   "issues": [
-    {
-      "level": "warning",
-      "element_id": "T_ent_multiple_scales",
-      "message": "olog label 'multiple scales' had no article; added one"
-    },
     {
       "level": "warning",
       "element_id": "N_rel_1",

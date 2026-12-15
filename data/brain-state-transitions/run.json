@@ -1,14 +1,14 @@
 {
   "project": "hyp_transition_predicts_flexibility_002",
   "hypothesis_id": "hyp_transition_predicts_flexibility_002",
-  "run": "pilot2b",
+  "run": "pilot2c",
   "model": "gpt-5.4",
   "provider": "openai",
-  "started_at": "2026-12-13T21:51:27.160444+00:00",
-  "ended_at": "2026-12-13T22:36:49.088577+00:00",
+  "started_at": "2026-12-15T16:09:41.388344+00:00",
+  "ended_at": "2026-12-15T16:39:38.846741+00:00",
   "rounds": 4,
-  "converged": false,
-  "total_cost_usd": 9.714974999999999,
+  "convergence": "Still developing after round 4: 5 substantive changes; 1 open gap.",
+  "total_cost_usd": 6.963850000000001,
   "papers": [
     {
       "code": "P1",

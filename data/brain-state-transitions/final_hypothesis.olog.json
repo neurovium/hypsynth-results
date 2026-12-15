@@ -3,36 +3,60 @@
   "version": 4,
   "types": [
     {
-      "type_id": "T_ent_transdiagnostic_dimensions_of_cognitive_flexibility",
-      "label": "a broad behavioral and cognitive trait variation",
+      "type_id": "T_ent_transition_graph_entropy",
+      "label": "a transition-graph entropy",
       "source": "entity",
-      "entity_id": "ent_transdiagnostic_dimensions_of_cognitive_flexibility",
+      "entity_id": "ent_transition_graph_entropy",
       "relationship_id": null,
       "evidence_nodes": [
-        "time_in_network_and_metastate_related_to_cognitive_traits",
-        "cross_subject_variability_related_to_behavior",
-        "time_spent_in_metastates_associated_with_behavioral_traits",
-        "cognitive_metastate_occupancy_positive_traits",
-        "positive_traits_correlate_higher_order_cognitive_metastate_fo",
-        "coordination_patterns_provide_flexibility",
-        "timevarying_fc_reveals_flexibility"
+        "hmm_transition_probability_matrix",
+        "transition_probabilities_not_random",
+        "predictable_spontaneous_transitions",
+        "temporal_organization_resting_brain"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_fractional_occupancy_of_single_state",
+      "label": "a single-state fractional occupancy",
+      "source": "entity",
+      "entity_id": "ent_fractional_occupancy_of_single_state",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "fractional_occupancy_definition",
+        "occupancy_definition",
+        "fractional_occupancy_behavior_relationship",
+        "fo_correlation_matrix_method"
+      ],
+      "confidence": null
+    },
+    {
+      "type_id": "T_ent_hmm_derived_brain_states",
+      "label": "a hMM-derived brain state system",
+      "source": "entity",
+      "entity_id": "ent_hmm_derived_brain_states",
+      "relationship_id": null,
+      "evidence_nodes": [
+        "hmm_method_discrete_brain_states",
+        "hmm_transition_probability_matrix",
+        "subject_characteristic_state_time_course"
       ],
       "confidence": null
     },
     {
       "type_id": "T_ent_hmm_transitions_between_large_scale_brain_networks",
-      "label": "an HMM transition between large-scale brain networks",
+      "label": "a large-scale-network HMM transition structure",
       "source": "entity",
       "entity_id": "ent_hmm_transitions_between_large_scale_brain_networks",
       "relationship_id": null,
       "evidence_nodes": [
         "hmm_transition_probability_matrix",
         "transition_probabilities_not_random",
-        "brain_transitions_stochastic_not_random",
-        "nonrandom_network_transitions",
+        "two_metastates_revealed",
         "hierarchical_organization_two_metastates",
-        "within_metastate_cycling",
-        "two_metastates_revealed"
+        "within_metastate_cycling_less_between",
+        "transition_probability_depends_on_fc_similarity",
+        "transition_probability_weakly_depends_on_activation_similarity"
       ],
       "confidence": null
     },
@@ -43,38 +67,16 @@
       "entity_id": "ent_metastates",
       "relationship_id": null,
       "evidence_nodes": [
-        "hierarchical_organization_two_metastates",
-        "temporal_hierarchy_two_metastates",
-        "within_metastate_cycling",
-        "hierarchical_metastate_organization",
-        "hierarchy_of_two_metastates",
         "two_metastates_revealed",
-        "hierarchical_clustering_confirms_metastates"
-      ],
-      "confidence": null
-    },
-    {
-      "type_id": "T_ent_metastate_transition_profiles",
-      "label": "a metastate occupancy/profile measure",
-      "source": "entity",
-      "entity_id": "ent_metastate_transition_profiles",
-      "relationship_id": null,
-      "evidence_nodes": [
-        "metastate_occupancy_subject_specific",
-        "metastate_fos_consistent_across_sessions",
-        "new_session_metastate_occupancy_predicted",
-        "familial_gradient_metastate_profile_similarity",
-        "related_subjects_more_similar_metastate_profiles",
-        "metastate_profile_heritability",
-        "metastate_occupancy_heritable",
-        "metastate_occupancy_predicted_by_behavior",
-        "time_spent_in_metastates_associated_with_behavioral_traits"
+        "hierarchical_organization_two_metastates",
+        "within_metastate_cycling",
+        "within_metastate_cycling_less_between"
       ],
       "confidence": null
     },
     {
       "type_id": "T_ent_subject_identity",
-      "label": "a subject identity",
+      "label": "a subject",
       "source": "entity",
       "entity_id": "ent_subject_identity",
       "relationship_id": null,
@@ -82,15 +84,14 @@
         "metastate_occupancy_subject_specific",
         "metastate_fos_consistent_across_sessions",
         "new_session_metastate_occupancy_predicted",
-        "related_subjects_more_similar_metastate_profiles",
-        "time_in_network_and_metastate_subject_specific",
-        "transition_probabilities_vary_across_subjects"
+        "familial_gradient_metastate_profile_similarity",
+        "related_subjects_more_similar_metastate_profiles"
       ],
       "confidence": null
     },
     {
       "type_id": "T_ent_heritability",
-      "label": "a heritability pattern",
+      "label": "a heritable structure",
       "source": "entity",
       "entity_id": "ent_heritability",
       "relationship_id": null,
@@ -98,41 +99,38 @@
         "metastate_profile_heritability",
         "metastate_occupancy_heritable",
         "states_and_metastates_fo_highly_heritable",
-        "time_in_network_and_metastate_heritable",
         "familial_gradient_metastate_profile_similarity",
-        "related_subjects_more_similar_metastate_profiles"
+        "time_in_network_and_metastate_heritable"
       ],
       "confidence": null
     },
     {
       "type_id": "T_ent_behavioural_traits",
-      "label": "a behavioral and cognitive trait",
+      "label": "a broad behavioural trait profile",
       "source": "entity",
       "entity_id": "ent_behavioural_traits",
       "relationship_id": null,
       "evidence_nodes": [
         "behavioural_traits_predict_states_and_metastates",
-        "fractional_occupancy_behavior_relationship",
-        "metastate_occupancy_predicted_by_behavior",
         "time_spent_in_metastates_associated_with_behavioral_traits",
+        "metastate_occupancy_predicted_by_behavior",
+        "fractional_occupancy_behavior_relationship",
         "time_in_network_and_metastate_related_to_cognitive_traits",
-        "cognitive_metastate_occupancy_positive_traits",
-        "positive_traits_correlate_higher_order_cognitive_metastate_fo"
+        "metastate_prediction_higher_than_single_states"
       ],
       "confidence": null
     },
     {
       "type_id": "T_ent_whole_brain_neural_activity",
-      "label": "a whole-brain neural activity",
+      "label": "a whole-brain neural activity pattern",
       "source": "entity",
       "entity_id": "ent_whole_brain_neural_activity",
       "relationship_id": null,
       "evidence_nodes": [
-        "resting_state_meg_recording",
-        "whole_brain_activity_distinct_connectivity_patterns",
-        "short_lived_states_identified",
         "study_identifies_transient_networks",
-        "hmm_methodology_inferring_discrete_brain_states"
+        "short_lived_states_identified",
+        "whole_brain_activity_distinct_connectivity_patterns",
+        "resting_state_meg_recording"
       ],
       "confidence": null
     },
@@ -152,98 +150,79 @@
     },
     {
       "type_id": "T_ent_sub_second_dwell_times",
-      "label": "a sub-second dwell time",
+      "label": "a hMM-inferred sub-second dwell time",
       "source": "entity",
       "entity_id": "ent_sub_second_dwell_times",
       "relationship_id": null,
       "evidence_nodes": [
         "state_life_times_100_to_200_ms",
         "resting_state_networks_stable_100_to_200_ms",
-        "sub_second_temporal_dynamics",
         "sub_second_temporal_dynamics_200_400_ms",
         "caution_interpreting_fast_switching",
-        "hmm_mutual_exclusion_prohibits_temporal_overlap"
-      ],
-      "confidence": null
-    },
-    {
-      "type_id": "T_ent_meg",
-      "label": "an MEG",
-      "source": "entity",
-      "entity_id": "ent_meg",
-      "relationship_id": null,
-      "evidence_nodes": [
-        "resting_state_meg_recording",
-        "brain_states_fluctuate_two_orders_faster",
-        "baker_used_meg_scan",
-        "meg_spontaneous_activity_method"
+        "mutual_exclusivity_may_be_oversimplification"
       ],
       "confidence": null
     },
     {
       "type_id": "T_ent_temporal_granularity_of_state_transitions",
-      "label": "a temporal granularity of state transitions",
+      "label": "a temporal transition structure",
       "source": "entity",
       "entity_id": "ent_temporal_granularity_of_state_transitions",
       "relationship_id": null,
       "evidence_nodes": [
         "sub_second_temporal_dynamics_200_400_ms",
+        "approach_accesses_fast_temporal_scales",
         "real_data_contrast_with_control",
-        "time_scales_absent_in_surrogates",
-        "transition_probability_depends_on_fc_similarity",
-        "transition_probability_weakly_depends_on_activation_similarity",
-        "brain_transitions_stochastic_not_random",
+        "predictable_spontaneous_transitions",
         "transition_probabilities_not_random",
-        "caution_interpreting_fast_switching",
-        "fast_within_state_timescale_limits_cross_network_insight",
-        "causal_link_between_timescales_not_established"
+        "transition_probability_depends_on_fc_similarity",
+        "transition_probability_weakly_depends_on_activation_similarity"
       ],
       "confidence": null
     },
     {
       "type_id": "T_ent_meaningful_neural_signal",
-      "label": "an informative neural structure",
+      "label": "a static activation-pattern identity",
       "source": "entity",
       "entity_id": "ent_meaningful_neural_signal",
       "relationship_id": null,
       "evidence_nodes": [
-        "rapid_neuronal_dynamics_underpin_connectivity",
-        "within_network_connectivity_rapid_fluctuations",
-        "real_data_contrast_with_control",
         "transition_probability_depends_on_fc_similarity",
         "transition_probability_weakly_depends_on_activation_similarity",
-        "brain_transitions_stochastic_not_random",
-        "caution_interpreting_fast_switching",
-        "fast_within_state_timescale_limits_cross_network_insight",
-        "causal_link_between_timescales_not_established"
+        "real_data_contrast_with_control"
       ],
       "confidence": null
     },
     {
-      "type_id": "T_ent_intelligence",
-      "label": "an intelligence-like cognitive trait",
+      "type_id": "T_ent_metastate_occupancy_profile_measures",
+      "label": "a metastate occupancy/profile measure",
       "source": "entity",
-      "entity_id": "ent_intelligence",
+      "entity_id": "ent_metastate_occupancy_profile_measures",
       "relationship_id": null,
       "evidence_nodes": [
-        "time_in_network_and_metastate_related_to_cognitive_traits",
-        "cognitive_metastate_occupancy_positive_traits",
-        "metastate_occupancy_predicted_by_behavior"
+        "metastate_occupancy_subject_specific",
+        "metastate_fos_consistent_across_sessions",
+        "new_session_metastate_occupancy_predicted",
+        "metastate_profile_heritability",
+        "metastate_occupancy_heritable",
+        "time_spent_in_metastates_associated_with_behavioral_traits",
+        "metastate_prediction_higher_than_single_states"
       ],
       "confidence": null
     },
     {
-      "type_id": "T_ent_personality",
-      "label": "a personality-like positive trait",
-      "source": "entity",
-      "entity_id": "ent_personality",
-      "relationship_id": null,
+      "type_id": "T_rel_1",
+      "label": "a case of transition-graph entropy is a stronger predictor of dimensional trait variation than fractional occupancy of a single state",
+      "source": "reified",
+      "entity_id": null,
+      "relationship_id": "rel_1",
       "evidence_nodes": [
-        "time_in_network_and_metastate_related_to_cognitive_traits",
-        "positive_traits_correlate_higher_order_cognitive_metastate_fo",
-        "cognitive_metastate_occupancy_positive_traits"
+        "fractional_occupancy_behavior_relationship",
+        "metastate_prediction_higher_than_single_states",
+        "transition_probabilities_not_random",
+        "hierarchical_organization_two_metastates"
       ],
-      "confidence": null
+      "confidence": 2
     },
     {
       "type_id": "T_rel_2",
@@ -253,102 +232,14 @@
       "relationship_id": "rel_2",
       "evidence_nodes": [
         "hmm_transition_probability_matrix",
-        "two_metastates_revealed",
-        "within_metastate_cycling",
-        "hierarchical_organization_two_metastates",
-        "hierarchical_metastate_organization",
-        "hierarchy_of_two_metastates",
         "transition_probabilities_not_random",
-        "brain_transitions_stochastic_not_random",
-        "hierarchical_clustering_confirms_metastates",
-        "fo_correlation_matrix_method",
-        "high_between_state_fo_correlations",
-        "states_divided_into_metastates"
-      ],
-      "confidence": 8
-    },
-    {
-      "type_id": "T_rel_10",
-      "label": "a case of MEG was used for whole-brain neural activity",
-      "source": "reified",
-      "entity_id": null,
-      "relationship_id": "rel_10",
-      "evidence_nodes": [
-        "resting_state_meg_recording",
-        "whole_brain_activity_distinct_connectivity_patterns",
-        "short_lived_states_identified"
-      ],
-      "confidence": 8
-    },
-    {
-      "type_id": "T_rel_6",
-      "label": "a case of whole-brain neural activity organises into fast transient states",
-      "source": "reified",
-      "entity_id": null,
-      "relationship_id": "rel_6",
-      "evidence_nodes": [
-        "resting_state_meg_recording",
-        "hmm_methodology_inferring_discrete_brain_states",
-        "study_identifies_transient_networks",
-        "short_lived_states_identified",
-        "transient_brain_states_100_200_ms",
-        "whole_brain_activity_distinct_connectivity_patterns",
-        "follow_up_analysis_inferred_state_time_courses"
-      ],
-      "confidence": 7
-    },
-    {
-      "type_id": "T_rel_7",
-      "label": "a having",
-      "source": "reified",
-      "entity_id": null,
-      "relationship_id": "rel_7",
-      "evidence_nodes": [
-        "transient_brain_states_100_200_ms",
-        "short_lived_states_identified",
-        "state_life_times_100_to_200_ms",
-        "resting_state_networks_stable_100_to_200_ms",
-        "sub_second_temporal_dynamics",
-        "sub_second_temporal_dynamics_200_400_ms"
-      ],
-      "confidence": 7
-    },
-    {
-      "type_id": "T_rel_5",
-      "label": "a case of metastate occupancy/profile measures are associated with behavioral and cognitive traits",
-      "source": "reified",
-      "entity_id": null,
-      "relationship_id": "rel_5",
-      "evidence_nodes": [
-        "behavioural_traits_predict_states_and_metastates",
-        "fractional_occupancy_behavior_relationship",
-        "metastate_occupancy_predicted_by_behavior",
-        "time_spent_in_metastates_associated_with_behavioral_traits",
-        "time_in_network_and_metastate_related_to_cognitive_traits",
-        "cognitive_metastate_occupancy_positive_traits",
-        "positive_traits_correlate_higher_order_cognitive_metastate_fo",
-        "metastate_prediction_higher_than_single_states"
-      ],
-      "confidence": 6
-    },
-    {
-      "type_id": "T_rel_8",
-      "label": "a case of temporal granularity of state transitions may carry informative neural structure",
-      "source": "reified",
-      "entity_id": null,
-      "relationship_id": "rel_8",
-      "evidence_nodes": [
-        "sub_second_temporal_dynamics_200_400_ms",
-        "real_data_contrast_with_control",
-        "time_scales_absent_in_surrogates",
-        "rapid_neuronal_dynamics_underpin_connectivity",
-        "within_network_connectivity_rapid_fluctuations",
+        "two_metastates_revealed",
+        "hierarchical_organization_two_metastates",
+        "within_metastate_cycling_less_between",
         "transition_probability_depends_on_fc_similarity",
-        "transition_probability_weakly_depends_on_activation_similarity",
-        "brain_transitions_stochastic_not_random",
-        "transition_probabilities_not_random"
+        "transition_probability_weakly_depends_on_activation_similarity"
       ],
-      "confidence": 4
+      "confidence": 8
     },
     {
       "type_id": "T_rel_3",
@@ -360,12 +251,10 @@
         "metastate_occupancy_subject_specific",
         "metastate_fos_consistent_across_sessions",
         "new_session_metastate_occupancy_predicted",
-        "related_subjects_more_similar_metastate_profiles",
         "familial_gradient_metastate_profile_similarity",
-        "time_in_network_and_metastate_subject_specific",
-        "transition_probabilities_vary_across_subjects"
+        "related_subjects_more_similar_metastate_profiles"
       ],
-      "confidence": 5
+      "confidence": 4
     },
     {
       "type_id": "T_rel_4",
@@ -377,53 +266,122 @@
         "metastate_profile_heritability",
         "metastate_occupancy_heritable",
         "states_and_metastates_fo_highly_heritable",
-        "time_in_network_and_metastate_heritable",
         "familial_gradient_metastate_profile_similarity",
-        "related_subjects_more_similar_metastate_profiles"
+        "time_in_network_and_metastate_heritable"
+      ],
+      "confidence": 4
+    },
+    {
+      "type_id": "T_rel_5",
+      "label": "a predicting",
+      "source": "reified",
+      "entity_id": null,
+      "relationship_id": "rel_5",
+      "evidence_nodes": [
+        "behavioural_traits_predict_states_and_metastates",
+        "time_spent_in_metastates_associated_with_behavioral_traits",
+        "metastate_occupancy_predicted_by_behavior",
+        "fractional_occupancy_behavior_relationship",
+        "time_in_network_and_metastate_related_to_cognitive_traits",
+        "metastate_prediction_higher_than_single_states"
+      ],
+      "confidence": 4
+    },
+    {
+      "type_id": "T_rel_6",
+      "label": "a case of whole-brain neural activity organises into fast transient states",
+      "source": "reified",
+      "entity_id": null,
+      "relationship_id": "rel_6",
+      "evidence_nodes": [
+        "study_identifies_transient_networks",
+        "short_lived_states_identified",
+        "transient_brain_states_100_200_ms",
+        "whole_brain_activity_distinct_connectivity_patterns",
+        "resting_state_meg_recording"
+      ],
+      "confidence": 7
+    },
+    {
+      "type_id": "T_rel_7",
+      "label": "a having",
+      "source": "reified",
+      "entity_id": null,
+      "relationship_id": "rel_7",
+      "evidence_nodes": [
+        "state_life_times_100_to_200_ms",
+        "resting_state_networks_stable_100_to_200_ms",
+        "sub_second_temporal_dynamics_200_400_ms",
+        "transient_brain_states_100_200_ms"
+      ],
+      "confidence": 6
+    },
+    {
+      "type_id": "T_rel_8",
+      "label": "a case of temporal transition structure appears informative beyond static activation-pattern identity",
+      "source": "reified",
+      "entity_id": null,
+      "relationship_id": "rel_8",
+      "evidence_nodes": [
+        "real_data_contrast_with_control",
+        "approach_accesses_fast_temporal_scales",
+        "predictable_spontaneous_transitions",
+        "transition_probabilities_not_random",
+        "transition_probability_depends_on_fc_similarity",
+        "transition_probability_weakly_depends_on_activation_similarity",
+        "within_network_connectivity_rapid_fluctuations",
+        "sub_second_temporal_dynamics_200_400_ms"
       ],
       "confidence": 4
     },
     {
       "type_id": "T_rel_9",
-      "label": "a case of broad behavioral and cognitive trait variation overlaps with behavioral and cognitive traits",
+      "label": "a case of HMM-derived brain states are summarized by fractional occupancy of a single state",
       "source": "reified",
       "entity_id": null,
       "relationship_id": "rel_9",
       "evidence_nodes": [
-        "time_in_network_and_metastate_related_to_cognitive_traits",
-        "coordination_patterns_provide_flexibility",
-        "timevarying_fc_reveals_flexibility"
+        "fractional_occupancy_definition",
+        "occupancy_definition",
+        "fractional_occupancy_behavior_relationship",
+        "fo_correlation_matrix_method"
       ],
-      "confidence": 4
-    },
-    {
-      "type_id": "T_rel_11",
-      "label": "a case of intelligence-like cognitive traits belongs to behavioral and cognitive traits",
-      "source": "reified",
-      "entity_id": null,
-      "relationship_id": "rel_11",
-      "evidence_nodes": [
-        "time_in_network_and_metastate_related_to_cognitive_traits",
-        "cognitive_metastate_occupancy_positive_traits",
-        "metastate_occupancy_predicted_by_behavior"
-      ],
-      "confidence": 3
-    },
-    {
-      "type_id": "T_rel_12",
-      "label": "a case of personality-like positive traits belongs to behavioral and cognitive traits",
-      "source": "reified",
-      "entity_id": null,
-      "relationship_id": "rel_12",
-      "evidence_nodes": [
-        "time_in_network_and_metastate_related_to_cognitive_traits",
-        "positive_traits_correlate_higher_order_cognitive_metastate_fo",
-        "cognitive_metastate_occupancy_positive_traits"
-      ],
-      "confidence": 3
+      "confidence": 7
     }
   ],
   "aspects": [
+    {
+      "aspect_id": "A_rel_1_source",
+      "source": "T_rel_1",
+      "target": "T_ent_transition_graph_entropy",
+      "label": "has as source",
+      "role": "span_source",
+      "relationship_id": "rel_1",
+      "functional": true,
+      "evidence_nodes": [
+        "fractional_occupancy_behavior_relationship",
+        "metastate_prediction_higher_than_single_states",
+        "transition_probabilities_not_random",
+        "hierarchical_organization_two_metastates"
+      ],
+      "confidence": 2
+    },
+    {
+      "aspect_id": "A_rel_1_target",
+      "source": "T_rel_1",
+      "target": "T_ent_fractional_occupancy_of_single_state",
+      "label": "has as target",
+      "role": "span_target",
+      "relationship_id": "rel_1",
+      "functional": true,
+      "evidence_nodes": [
+        "fractional_occupancy_behavior_relationship",
+        "metastate_prediction_higher_than_single_states",
+        "transition_probabilities_not_random",
+        "hierarchical_organization_two_metastates"
+      ],
+      "confidence": 2
+    },
     {
       "aspect_id": "A_rel_2_source",
       "source": "T_rel_2",
@@ -434,17 +392,12 @@
       "functional": true,
       "evidence_nodes": [
         "hmm_transition_probability_matrix",
-        "two_metastates_revealed",
-        "within_metastate_cycling",
-        "hierarchical_organization_two_metastates",
-        "hierarchical_metastate_organization",
-        "hierarchy_of_two_metastates",
         "transition_probabilities_not_random",
-        "brain_transitions_stochastic_not_random",
-        "hierarchical_clustering_confirms_metastates",
-        "fo_correlation_matrix_method",
-        "high_between_state_fo_correlations",
-        "states_divided_into_metastates"
+        "two_metastates_revealed",
+        "hierarchical_organization_two_metastates",
+        "within_metastate_cycling_less_between",
+        "transition_probability_depends_on_fc_similarity",
+        "transition_probability_weakly_depends_on_activation_similarity"
       ],
       "confidence": 8
     },
@@ -458,298 +411,19 @@
       "functional": true,
       "evidence_nodes": [
         "hmm_transition_probability_matrix",
-        "two_metastates_revealed",
-        "within_metastate_cycling",
-        "hierarchical_organization_two_metastates",
-        "hierarchical_metastate_organization",
-        "hierarchy_of_two_metastates",
         "transition_probabilities_not_random",
-        "brain_transitions_stochastic_not_random",
-        "hierarchical_clustering_confirms_metastates",
-        "fo_correlation_matrix_method",
-        "high_between_state_fo_correlations",
-        "states_divided_into_metastates"
-      ],
-      "confidence": 8
-    },
-    {
-      "aspect_id": "A_rel_10_source",
-      "source": "T_rel_10",
-      "target": "T_ent_meg",
-      "label": "has as source",
-      "role": "span_source",
-      "relationship_id": "rel_10",
-      "functional": true,
-      "evidence_nodes": [
-        "resting_state_meg_recording",
-        "whole_brain_activity_distinct_connectivity_patterns",
-        "short_lived_states_identified"
-      ],
-      "confidence": 8
-    },
-    {
-      "aspect_id": "A_rel_10_target",
-      "source": "T_rel_10",
-      "target": "T_ent_whole_brain_neural_activity",
-      "label": "has as target",
-      "role": "span_target",
-      "relationship_id": "rel_10",
-      "functional": true,
-      "evidence_nodes": [
-        "resting_state_meg_recording",
-        "whole_brain_activity_distinct_connectivity_patterns",
-        "short_lived_states_identified"
-      ],
-      "confidence": 8
-    },
-    {
-      "aspect_id": "A_rel_6_source",
-      "source": "T_rel_6",
-      "target": "T_ent_whole_brain_neural_activity",
-      "label": "has as source",
-      "role": "span_source",
-      "relationship_id": "rel_6",
-      "functional": true,
-      "evidence_nodes": [
-        "resting_state_meg_recording",
-        "hmm_methodology_inferring_discrete_brain_states",
-        "study_identifies_transient_networks",
-        "short_lived_states_identified",
-        "transient_brain_states_100_200_ms",
-        "whole_brain_activity_distinct_connectivity_patterns",
-        "follow_up_analysis_inferred_state_time_courses"
-      ],
-      "confidence": 7
-    },
-    {
-      "aspect_id": "A_rel_6_target",
-      "source": "T_rel_6",
-      "target": "T_ent_fast_transient_states",
-      "label": "has as target",
-      "role": "span_target",
-      "relationship_id": "rel_6",
-      "functional": true,
-      "evidence_nodes": [
-        "resting_state_meg_recording",
-        "hmm_methodology_inferring_discrete_brain_states",
-        "study_identifies_transient_networks",
-        "short_lived_states_identified",
-        "transient_brain_states_100_200_ms",
-        "whole_brain_activity_distinct_connectivity_patterns",
-        "follow_up_analysis_inferred_state_time_courses"
-      ],
-      "confidence": 7
-    },
-    {
-      "aspect_id": "A_rel_6_s1",
-      "source": "T_ent_whole_brain_neural_activity",
-      "target": "T_ent_meg",
-      "label": "was recorded by",
-      "role": "step",
-      "relationship_id": "rel_6",
-      "functional": false,
-      "evidence_nodes": [
-        "resting_state_meg_recording",
-        "meg_spontaneous_activity_method"
-      ],
-      "confidence": 7
-    },
-    {
-      "aspect_id": "A_rel_6_s2",
-      "source": "T_ent_meg",
-      "target": "T_ent_fast_transient_states",
-      "label": "inferred",
-      "role": "step",
-      "relationship_id": "rel_6",
-      "functional": false,
-      "evidence_nodes": [
-        "hmm_methodology_inferring_discrete_brain_states",
-        "study_identifies_transient_networks",
-        "short_lived_states_identified"
-      ],
-      "confidence": 7
-    },
-    {
-      "aspect_id": "A_rel_7_source",
-      "source": "T_rel_7",
-      "target": "T_ent_fast_transient_states",
-      "label": "has as source",
-      "role": "span_source",
-      "relationship_id": "rel_7",
-      "functional": true,
-      "evidence_nodes": [
-        "transient_brain_states_100_200_ms",
-        "short_lived_states_identified",
-        "state_life_times_100_to_200_ms",
-        "resting_state_networks_stable_100_to_200_ms",
-        "sub_second_temporal_dynamics",
-        "sub_second_temporal_dynamics_200_400_ms"
-      ],
-      "confidence": 7
-    },
-    {
-      "aspect_id": "A_rel_7_target",
-      "source": "T_rel_7",
-      "target": "T_ent_sub_second_dwell_times",
-      "label": "has as target",
-      "role": "span_target",
-      "relationship_id": "rel_7",
-      "functional": true,
-      "evidence_nodes": [
-        "transient_brain_states_100_200_ms",
-        "short_lived_states_identified",
-        "state_life_times_100_to_200_ms",
-        "resting_state_networks_stable_100_to_200_ms",
-        "sub_second_temporal_dynamics",
-        "sub_second_temporal_dynamics_200_400_ms"
-      ],
-      "confidence": 7
-    },
-    {
-      "aspect_id": "A_rel_7_s1",
-      "source": "T_ent_fast_transient_states",
-      "target": "T_ent_whole_brain_neural_activity",
-      "label": "were inferred from",
-      "role": "step",
-      "relationship_id": "rel_7",
-      "functional": false,
-      "evidence_nodes": [
-        "whole_brain_activity_distinct_connectivity_patterns",
-        "short_lived_states_identified",
-        "study_identifies_transient_networks"
-      ],
-      "confidence": 7
-    },
-    {
-      "aspect_id": "A_rel_7_s2",
-      "source": "T_ent_whole_brain_neural_activity",
-      "target": "T_ent_sub_second_dwell_times",
-      "label": "showed",
-      "role": "step",
-      "relationship_id": "rel_7",
-      "functional": false,
-      "evidence_nodes": [
-        "state_life_times_100_to_200_ms",
-        "resting_state_networks_stable_100_to_200_ms",
-        "sub_second_temporal_dynamics_200_400_ms"
-      ],
-      "confidence": 7
-    },
-    {
-      "aspect_id": "A_rel_5_source",
-      "source": "T_rel_5",
-      "target": "T_ent_metastate_transition_profiles",
-      "label": "has as source",
-      "role": "span_source",
-      "relationship_id": "rel_5",
-      "functional": true,
-      "evidence_nodes": [
-        "behavioural_traits_predict_states_and_metastates",
-        "fractional_occupancy_behavior_relationship",
-        "metastate_occupancy_predicted_by_behavior",
-        "time_spent_in_metastates_associated_with_behavioral_traits",
-        "time_in_network_and_metastate_related_to_cognitive_traits",
-        "cognitive_metastate_occupancy_positive_traits",
-        "positive_traits_correlate_higher_order_cognitive_metastate_fo",
-        "metastate_prediction_higher_than_single_states"
-      ],
-      "confidence": 6
-    },
-    {
-      "aspect_id": "A_rel_5_target",
-      "source": "T_rel_5",
-      "target": "T_ent_behavioural_traits",
-      "label": "has as target",
-      "role": "span_target",
-      "relationship_id": "rel_5",
-      "functional": true,
-      "evidence_nodes": [
-        "behavioural_traits_predict_states_and_metastates",
-        "fractional_occupancy_behavior_relationship",
-        "metastate_occupancy_predicted_by_behavior",
-        "time_spent_in_metastates_associated_with_behavioral_traits",
-        "time_in_network_and_metastate_related_to_cognitive_traits",
-        "cognitive_metastate_occupancy_positive_traits",
-        "positive_traits_correlate_higher_order_cognitive_metastate_fo",
-        "metastate_prediction_higher_than_single_states"
-      ],
-      "confidence": 6
-    },
-    {
-      "aspect_id": "A_rel_8_source",
-      "source": "T_rel_8",
-      "target": "T_ent_temporal_granularity_of_state_transitions",
-      "label": "has as source",
-      "role": "span_source",
-      "relationship_id": "rel_8",
-      "functional": true,
-      "evidence_nodes": [
-        "sub_second_temporal_dynamics_200_400_ms",
-        "real_data_contrast_with_control",
-        "time_scales_absent_in_surrogates",
-        "rapid_neuronal_dynamics_underpin_connectivity",
-        "within_network_connectivity_rapid_fluctuations",
+        "two_metastates_revealed",
+        "hierarchical_organization_two_metastates",
+        "within_metastate_cycling_less_between",
         "transition_probability_depends_on_fc_similarity",
-        "transition_probability_weakly_depends_on_activation_similarity",
-        "brain_transitions_stochastic_not_random",
-        "transition_probabilities_not_random"
+        "transition_probability_weakly_depends_on_activation_similarity"
       ],
-      "confidence": 4
-    },
-    {
-      "aspect_id": "A_rel_8_target",
-      "source": "T_rel_8",
-      "target": "T_ent_meaningful_neural_signal",
-      "label": "has as target",
-      "role": "span_target",
-      "relationship_id": "rel_8",
-      "functional": true,
-      "evidence_nodes": [
-        "sub_second_temporal_dynamics_200_400_ms",
-        "real_data_contrast_with_control",
-        "time_scales_absent_in_surrogates",
-        "rapid_neuronal_dynamics_underpin_connectivity",
-        "within_network_connectivity_rapid_fluctuations",
-        "transition_probability_depends_on_fc_similarity",
-        "transition_probability_weakly_depends_on_activation_similarity",
-        "brain_transitions_stochastic_not_random",
-        "transition_probabilities_not_random"
-      ],
-      "confidence": 4
-    },
-    {
-      "aspect_id": "A_rel_8_s1",
-      "source": "T_ent_temporal_granularity_of_state_transitions",
-      "target": "T_ent_sub_second_dwell_times",
-      "label": "was supported by",
-      "role": "step",
-      "relationship_id": "rel_8",
-      "functional": false,
-      "evidence_nodes": [
-        "sub_second_temporal_dynamics_200_400_ms",
-        "real_data_contrast_with_control",
-        "time_scales_absent_in_surrogates"
-      ],
-      "confidence": 4
-    },
-    {
-      "aspect_id": "A_rel_8_s2",
-      "source": "T_ent_sub_second_dwell_times",
-      "target": "T_ent_meaningful_neural_signal",
-      "label": "qualified",
-      "role": "step",
-      "relationship_id": "rel_8",
-      "functional": false,
-      "evidence_nodes": [
-        "rapid_neuronal_dynamics_underpin_connectivity",
-        "caution_interpreting_fast_switching"
-      ],
-      "confidence": 4
+      "confidence": 8
     },
     {
       "aspect_id": "A_rel_3_source",
       "source": "T_rel_3",
-      "target": "T_ent_metastate_transition_profiles",
+      "target": "T_ent_metastate_occupancy_profile_measures",
       "label": "has as source",
       "role": "span_source",
       "relationship_id": "rel_3",
@@ -758,12 +432,10 @@
         "metastate_occupancy_subject_specific",
         "metastate_fos_consistent_across_sessions",
         "new_session_metastate_occupancy_predicted",
-        "related_subjects_more_similar_metastate_profiles",
         "familial_gradient_metastate_profile_similarity",
-        "time_in_network_and_metastate_subject_specific",
-        "transition_probabilities_vary_across_subjects"
+        "related_subjects_more_similar_metastate_profiles"
       ],
-      "confidence": 5
+      "confidence": 4
     },
     {
       "aspect_id": "A_rel_3_target",
@@ -777,17 +449,15 @@
         "metastate_occupancy_subject_specific",
         "metastate_fos_consistent_across_sessions",
         "new_session_metastate_occupancy_predicted",
-        "related_subjects_more_similar_metastate_profiles",
         "familial_gradient_metastate_profile_similarity",
-        "time_in_network_and_metastate_subject_specific",
-        "transition_probabilities_vary_across_subjects"
+        "related_subjects_more_similar_metastate_profiles"
       ],
-      "confidence": 5
+      "confidence": 4
     },
     {
       "aspect_id": "A_rel_4_source",
       "source": "T_rel_4",
-      "target": "T_ent_metastate_transition_profiles",
+      "target": "T_ent_metastate_occupancy_profile_measures",
       "label": "has as source",
       "role": "span_source",
       "relationship_id": "rel_4",
@@ -796,9 +466,8 @@
         "metastate_profile_heritability",
         "metastate_occupancy_heritable",
         "states_and_metastates_fo_highly_heritable",
-        "time_in_network_and_metastate_heritable",
         "familial_gradient_metastate_profile_similarity",
-        "related_subjects_more_similar_metastate_profiles"
+        "time_in_network_and_metastate_heritable"
       ],
       "confidence": 4
     },
@@ -814,182 +483,187 @@
         "metastate_profile_heritability",
         "metastate_occupancy_heritable",
         "states_and_metastates_fo_highly_heritable",
-        "time_in_network_and_metastate_heritable",
         "familial_gradient_metastate_profile_similarity",
-        "related_subjects_more_similar_metastate_profiles"
+        "time_in_network_and_metastate_heritable"
+      ],
+      "confidence": 4
+    },
+    {
+      "aspect_id": "A_rel_5_source",
+      "source": "T_rel_5",
+      "target": "T_ent_metastate_occupancy_profile_measures",
+      "label": "has as source",
+      "role": "span_source",
+      "relationship_id": "rel_5",
+      "functional": true,
+      "evidence_nodes": [
+        "behavioural_traits_predict_states_and_metastates",
+        "time_spent_in_metastates_associated_with_behavioral_traits",
+        "metastate_occupancy_predicted_by_behavior",
+        "fractional_occupancy_behavior_relationship",
+        "time_in_network_and_metastate_related_to_cognitive_traits",
+        "metastate_prediction_higher_than_single_states"
+      ],
+      "confidence": 4
+    },
+    {
+      "aspect_id": "A_rel_5_target",
+      "source": "T_rel_5",
+      "target": "T_ent_behavioural_traits",
+      "label": "has as target",
+      "role": "span_target",
+      "relationship_id": "rel_5",
+      "functional": true,
+      "evidence_nodes": [
+        "behavioural_traits_predict_states_and_metastates",
+        "time_spent_in_metastates_associated_with_behavioral_traits",
+        "metastate_occupancy_predicted_by_behavior",
+        "fractional_occupancy_behavior_relationship",
+        "time_in_network_and_metastate_related_to_cognitive_traits",
+        "metastate_prediction_higher_than_single_states"
+      ],
+      "confidence": 4
+    },
+    {
+      "aspect_id": "A_rel_6_source",
+      "source": "T_rel_6",
+      "target": "T_ent_whole_brain_neural_activity",
+      "label": "has as source",
+      "role": "span_source",
+      "relationship_id": "rel_6",
+      "functional": true,
+      "evidence_nodes": [
+        "study_identifies_transient_networks",
+        "short_lived_states_identified",
+        "transient_brain_states_100_200_ms",
+        "whole_brain_activity_distinct_connectivity_patterns",
+        "resting_state_meg_recording"
+      ],
+      "confidence": 7
+    },
+    {
+      "aspect_id": "A_rel_6_target",
+      "source": "T_rel_6",
+      "target": "T_ent_fast_transient_states",
+      "label": "has as target",
+      "role": "span_target",
+      "relationship_id": "rel_6",
+      "functional": true,
+      "evidence_nodes": [
+        "study_identifies_transient_networks",
+        "short_lived_states_identified",
+        "transient_brain_states_100_200_ms",
+        "whole_brain_activity_distinct_connectivity_patterns",
+        "resting_state_meg_recording"
+      ],
+      "confidence": 7
+    },
+    {
+      "aspect_id": "A_rel_7_source",
+      "source": "T_rel_7",
+      "target": "T_ent_fast_transient_states",
+      "label": "has as source",
+      "role": "span_source",
+      "relationship_id": "rel_7",
+      "functional": true,
+      "evidence_nodes": [
+        "state_life_times_100_to_200_ms",
+        "resting_state_networks_stable_100_to_200_ms",
+        "sub_second_temporal_dynamics_200_400_ms",
+        "transient_brain_states_100_200_ms"
+      ],
+      "confidence": 6
+    },
+    {
+      "aspect_id": "A_rel_7_target",
+      "source": "T_rel_7",
+      "target": "T_ent_sub_second_dwell_times",
+      "label": "has as target",
+      "role": "span_target",
+      "relationship_id": "rel_7",
+      "functional": true,
+      "evidence_nodes": [
+        "state_life_times_100_to_200_ms",
+        "resting_state_networks_stable_100_to_200_ms",
+        "sub_second_temporal_dynamics_200_400_ms",
+        "transient_brain_states_100_200_ms"
+      ],
+      "confidence": 6
+    },
+    {
+      "aspect_id": "A_rel_8_source",
+      "source": "T_rel_8",
+      "target": "T_ent_temporal_granularity_of_state_transitions",
+      "label": "has as source",
+      "role": "span_source",
+      "relationship_id": "rel_8",
+      "functional": true,
+      "evidence_nodes": [
+        "real_data_contrast_with_control",
+        "approach_accesses_fast_temporal_scales",
+        "predictable_spontaneous_transitions",
+        "transition_probabilities_not_random",
+        "transition_probability_depends_on_fc_similarity",
+        "transition_probability_weakly_depends_on_activation_similarity",
+        "within_network_connectivity_rapid_fluctuations",
+        "sub_second_temporal_dynamics_200_400_ms"
+      ],
+      "confidence": 4
+    },
+    {
+      "aspect_id": "A_rel_8_target",
+      "source": "T_rel_8",
+      "target": "T_ent_meaningful_neural_signal",
+      "label": "has as target",
+      "role": "span_target",
+      "relationship_id": "rel_8",
+      "functional": true,
+      "evidence_nodes": [
+        "real_data_contrast_with_control",
+        "approach_accesses_fast_temporal_scales",
+        "predictable_spontaneous_transitions",
+        "transition_probabilities_not_random",
+        "transition_probability_depends_on_fc_similarity",
+        "transition_probability_weakly_depends_on_activation_similarity",
+        "within_network_connectivity_rapid_fluctuations",
+        "sub_second_temporal_dynamics_200_400_ms"
       ],
       "confidence": 4
     },
     {
       "aspect_id": "A_rel_9_source",
       "source": "T_rel_9",
-      "target": "T_ent_transdiagnostic_dimensions_of_cognitive_flexibility",
+      "target": "T_ent_hmm_derived_brain_states",
       "label": "has as source",
       "role": "span_source",
       "relationship_id": "rel_9",
       "functional": true,
       "evidence_nodes": [
-        "time_in_network_and_metastate_related_to_cognitive_traits",
-        "coordination_patterns_provide_flexibility",
-        "timevarying_fc_reveals_flexibility"
+        "fractional_occupancy_definition",
+        "occupancy_definition",
+        "fractional_occupancy_behavior_relationship",
+        "fo_correlation_matrix_method"
       ],
-      "confidence": 4
+      "confidence": 7
     },
     {
       "aspect_id": "A_rel_9_target",
       "source": "T_rel_9",
-      "target": "T_ent_behavioural_traits",
+      "target": "T_ent_fractional_occupancy_of_single_state",
       "label": "has as target",
       "role": "span_target",
       "relationship_id": "rel_9",
       "functional": true,
       "evidence_nodes": [
-        "time_in_network_and_metastate_related_to_cognitive_traits",
-        "coordination_patterns_provide_flexibility",
-        "timevarying_fc_reveals_flexibility"
-      ],
-      "confidence": 4
-    },
-    {
-      "aspect_id": "A_rel_11_source",
-      "source": "T_rel_11",
-      "target": "T_ent_intelligence",
-      "label": "has as source",
-      "role": "span_source",
-      "relationship_id": "rel_11",
-      "functional": true,
-      "evidence_nodes": [
-        "time_in_network_and_metastate_related_to_cognitive_traits",
-        "cognitive_metastate_occupancy_positive_traits",
-        "metastate_occupancy_predicted_by_behavior"
-      ],
-      "confidence": 3
-    },
-    {
-      "aspect_id": "A_rel_11_target",
-      "source": "T_rel_11",
-      "target": "T_ent_behavioural_traits",
-      "label": "has as target",
-      "role": "span_target",
-      "relationship_id": "rel_11",
-      "functional": true,
-      "evidence_nodes": [
-        "time_in_network_and_metastate_related_to_cognitive_traits",
-        "cognitive_metastate_occupancy_positive_traits",
-        "metastate_occupancy_predicted_by_behavior"
-      ],
-      "confidence": 3
-    },
-    {
-      "aspect_id": "A_rel_12_source",
-      "source": "T_rel_12",
-      "target": "T_ent_personality",
-      "label": "has as source",
-      "role": "span_source",
-      "relationship_id": "rel_12",
-      "functional": true,
-      "evidence_nodes": [
-        "time_in_network_and_metastate_related_to_cognitive_traits",
-        "positive_traits_correlate_higher_order_cognitive_metastate_fo",
-        "cognitive_metastate_occupancy_positive_traits"
-      ],
-      "confidence": 3
-    },
-    {
-      "aspect_id": "A_rel_12_target",
-      "source": "T_rel_12",
-      "target": "T_ent_behavioural_traits",
-      "label": "has as target",
-      "role": "span_target",
-      "relationship_id": "rel_12",
-      "functional": true,
-      "evidence_nodes": [
-        "time_in_network_and_metastate_related_to_cognitive_traits",
-        "positive_traits_correlate_higher_order_cognitive_metastate_fo",
-        "cognitive_metastate_occupancy_positive_traits"
-      ],
-      "confidence": 3
-    }
-  ],
-  "facts": [
-    {
-      "fact_id": "F_rel_6",
-      "relationship_id": "rel_6",
-      "label": "organises into = inferred ∘ was recorded by",
-      "path_direct": [
-        "A_rel_6_source",
-        "A_rel_6_target"
-      ],
-      "path_mechanism": [
-        "A_rel_6_s1",
-        "A_rel_6_s2"
-      ],
-      "composes": true,
-      "evidence_nodes": [
-        "resting_state_meg_recording",
-        "hmm_methodology_inferring_discrete_brain_states",
-        "study_identifies_transient_networks",
-        "short_lived_states_identified",
-        "transient_brain_states_100_200_ms",
-        "whole_brain_activity_distinct_connectivity_patterns",
-        "follow_up_analysis_inferred_state_time_courses",
-        "meg_spontaneous_activity_method"
+        "fractional_occupancy_definition",
+        "occupancy_definition",
+        "fractional_occupancy_behavior_relationship",
+        "fo_correlation_matrix_method"
       ],
       "confidence": 7
-    },
-    {
-      "fact_id": "F_rel_7",
-      "relationship_id": "rel_7",
-      "label": "have = showed ∘ were inferred from",
-      "path_direct": [
-        "A_rel_7_source",
-        "A_rel_7_target"
-      ],
-      "path_mechanism": [
-        "A_rel_7_s1",
-        "A_rel_7_s2"
-      ],
-      "composes": true,
-      "evidence_nodes": [
-        "transient_brain_states_100_200_ms",
-        "short_lived_states_identified",
-        "state_life_times_100_to_200_ms",
-        "resting_state_networks_stable_100_to_200_ms",
-        "sub_second_temporal_dynamics",
-        "sub_second_temporal_dynamics_200_400_ms",
-        "whole_brain_activity_distinct_connectivity_patterns",
-        "study_identifies_transient_networks"
-      ],
-      "confidence": 7
-    },
-    {
-      "fact_id": "F_rel_8",
-      "relationship_id": "rel_8",
-      "label": "may carry = qualified ∘ was supported by",
-      "path_direct": [
-        "A_rel_8_source",
-        "A_rel_8_target"
-      ],
-      "path_mechanism": [
-        "A_rel_8_s1",
-        "A_rel_8_s2"
-      ],
-      "composes": true,
-      "evidence_nodes": [
-        "sub_second_temporal_dynamics_200_400_ms",
-        "real_data_contrast_with_control",
-        "time_scales_absent_in_surrogates",
-        "rapid_neuronal_dynamics_underpin_connectivity",
-        "within_network_connectivity_rapid_fluctuations",
-        "transition_probability_depends_on_fc_similarity",
-        "transition_probability_weakly_depends_on_activation_similarity",
-        "brain_transitions_stochastic_not_random",
-        "transition_probabilities_not_random",
-        "caution_interpreting_fast_switching"
-      ],
-      "confidence": 4
     }
   ],
+  "facts": [],
   "notes": [],
   "issues": []
 }

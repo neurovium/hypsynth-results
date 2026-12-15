@@ -1,6 +1,6 @@
 {
   "hypothesis_id": "hyp_thalamic_state_activation_004",
-  "hypothesis_text": "In mouse ALM delayed-response preparation, ALM-linked motor thalamus acts as a major active driver of ALM preparatory state and is not merely a passive relay, while reciprocal thalamocortical interactions are supported as the circuit-level architecture required to maintain preparatory activity. This hypothesis is narrowed to the ALM-linked motor-thalamic preparation circuit most directly studied in mouse delayed-response tasks. Within that scope, direct perturbation, whole-cell, selectivity, and latency evidence support an active, non-relay role for motor thalamus in maintaining preparatory cortical activity. The reciprocal maintenance mechanism is supported at circuit level, but its exact bidirectional, synaptic, or nonlinear implementation and the degree of residual local cortical contribution remain unresolved. (contested)\n\nMechanisms:\n\nReciprocal cortex-thalamus interactions provide a supported circuit-level maintenance architecture for preparatory activity in the tested ALM circuit. The supported mechanism is a reciprocal thalamocortical loop between ALM or related motor cortex and ALM-linked motor thalamus. Perturbation evidence shows that thalamic silencing collapses ALM preparatory activity, while whole-cell and latency evidence support a strong thalamus-to-ALM influence, including a short-latency effect that does not require an M1 relay. Anatomical and cross-paper evidence supports reciprocal loop architecture. The exact bidirectional implementation, synaptic or nonlinear mechanism, and the degree of additional local cortical contribution remain unresolved. (contested)\n\nConditions:\n\nin mouse ALM delayed-response preparation The central mechanistic and non-relay claims are limited to the ALM-linked thalamocortical preparation circuit and should not be generalized across all motor thalamic nuclei, species, or behaviors.\n\nClaims:\n\nTargeted central thalamic DBS was associated with improved behavioral responsiveness and some purposeful behaviors in one chronic minimally conscious state patient, with only indirect anatomically non-specific evidence compatible with cortical engagement. The clinical DBS component is retained only in narrowed form. The evidence supports DBS-linked behavioral modulation in one chronic upper-end minimally conscious state patient and documents application of stimulation to a defined central thalamic target region. Evidence for cortical involvement remains indirect and anatomically non-specific, based on evoked-potential localization and anatomical plausibility rather than direct measurement of frontal or motor-cortical dynamics during improvement. It does not demonstrate full restoration of goal-directed behavior, broad causal recovery, or generalization across disorders of consciousness. (contested)\n\n  in one chronic upper-end minimally conscious state patient with preserved structure and intermittent command following This clinical scope is limited to the single patient actually studied, rather than patients with severe disorders of consciousness broadly.\n\nStrongest direct evidence from mouse ALM-related preparation indicates that recurrent cortex-motor thalamus interactions are required for motor preparation, with only a narrower extension to motor-planning short-term-memory-like maintenance. Direct experimental support is strongest for maintaining ALM preparatory activity and associated behavior in mouse ALM-related delayed-response behavior. Broader relevance to mammalian delayed-response movement-planning contexts is suggested by review and cross-paper framing rather than established by matched causal tests. The recurrent-interaction wording is strongest as thalamic participation necessity plus reciprocal-loop architecture, not as a fully specified bidirectional implementation. The extension to short-term-memory-like maintenance is accepted only within motor-planning framing; the corpus does not establish a broad short-term-memory requirement across domains. (speculative)\n\n  in mammalian delayed-response movement-planning contexts, with strongest direct evidence from mouse ALM-related preparation This scope keeps the recurrent-interaction claim tied to the movement-planning contexts directly grounded in the corpus while making clear that the strongest direct causal evidence comes from the mouse ALM delayed-response preparation task.\n\nGaps (what the evidence does not connect):\n\nclinical central thalamic target region, targeted central thalamic DBS, improved behavioral responsiveness and purposeful behavior and 1 more is not connected to the core (ALM-linked motor thalamus, ALM cortical preparatory state, reciprocal thalamocortical interactions and 6 more) by any grounded link in this corpus (a conjectured link is recorded for the scientist to check). Decision (round 2): Candidate link: central thalamic DBS may improve responsiveness by recruiting thalamocortical loops functionally analogous, but not proven identical, to the ALM-related recurrent loops required for preparatory maintenance. This is worth checking because the graph contains anatomical links from central thalamic regions to premotor/supplementary motor cortex and cross-paper links from thalamocortical-loop necessity to DBS-linked behavioral responsiveness, but no direct patient experiment measures such recurrent-loop engagement. The Searchlight found 3 graph path(s) of at most 4 edges between the sides, e.g. central_thalamic_dbs_for_arousal_regulation; no auditor has filed one as a connection. Conjectured link (Methodology, round 2; not evidence): Central thalamic DBS may improve responsiveness by recruiting thalamocortical loops functionally analogous, but not proven identical, to the ALM-related recurrent loops required for preparatory maintenance. Would be established by: Simultaneous cortical and thalamic recordings or imaging during central thalamic DBS showing DBS-dependent recruitment of recurrent thalamocortical dynamics tied to behavioral improvement, and disruption of those dynamics abolishing the benefit, would support it; absence of such loop recruitment despite behavioral effects would weigh against it. Conjectured link (Theoretical, round 2; not evidence): Central thalamic DBS may improve responsiveness by recruiting thalamocortical networks that overlap functionally, but not necessarily anatomically, with the recurrent thalamocortical mechanisms shown in mouse ALM preparation. Would be established by: Simultaneous cortical recordings/imaging during central thalamic DBS showing stimulation-dependent recruitment of recurrent thalamocortical dynamics analogous to those implicated in preparatory maintenance, and disruption of those dynamics abolishing the behavioral benefit; absence of such loop recruitment would weigh against the link. Conjectured link (Empirical, round 2; not evidence): Central thalamic DBS may recruit frontal/motor thalamocortical loops that are analogous in architecture, but not demonstrated identical in mechanism, to the ALM-related preparatory loop. Would be established by: Simultaneous cortical and thalamic recordings or imaging during central thalamic DBS showing recurrent thalamocortical activity changes with behavioral improvement, and showing dependence on loop integrity analogous to the mouse ALM circuit, would support it; absence of such loop engagement during behavioral changes would weigh against it.\n\nOpen questions:\n\nWhether modeled thalamocortical sequence-transition mechanisms correspond to real in vivo maintenance of goal-directed multi-step sequences remains open. The corpus supports sequence-related roles mainly through simulated motif transitions and broader background framing, while the clinical DBS paper explicitly reports no fully executed movement sequences. Real in vivo maintenance of goal-directed multi-step sequences by these loops is therefore not established here.\n\nWhether recurrent cortex-motor thalamus interactions are necessary for temporal bridging in vivo remains open. Temporal bridging is supported here only indirectly through delay-period persistence and modeled transitions. The corpus does not directly establish in vivo necessity of recurrent cortex-motor thalamus interactions for temporal bridging, especially in sequence generation.\n\nWhether central thalamic DBS recruits thalamocortical loops functionally analogous to those supporting ALM preparatory activity remains a candidate link. The graph contains anatomical links from central thalamic regions to premotor or supplementary motor cortex and cross-paper links from thalamocortical-loop necessity to DBS-linked behavioral responsiveness, but no direct patient experiment tests whether analogous recurrent-loop engagement operated in the DBS patient.\n\nSequence initiation is retained only as a modeled thalamocortical function, not as an established in vivo causal role. The corpus supports sequence initiation mainly through simulated preparatory-loop and motif-transition models. It does not directly establish that motor thalamus causally initiates behavioral sequences in vivo in the same way it supports preparatory maintenance.",
+  "hypothesis_text": "In the mouse ALM delayed-response task, motor thalamus is not merely a passive relay but an active driver of ALM preparatory cortical state that, through reciprocal thalamocortical interactions, is necessary to maintain preparatory activity. The strongest evidence in this corpus supports a narrowed version of the original hypothesis: in the studied mouse ALM-related delayed-response preparation, motor thalamus actively drives ALM preparatory cortical state and contributes necessary reciprocal thalamocortical interactions for maintaining preparatory activity, rather than acting merely as a passive relay. This support is specific to ALM-linked motor preparation and should not be generalized here to all cortical states, thalamic nuclei, behaviors, or species. The original extension to sequence initiation and maintenance of goal-directed sequences is retained only as an open, model-suggested possibility because it is not directly established in vivo in this corpus. (contested)\n\nMechanisms:\n\nA supported mechanism is that thalamic silencing rapidly removes excitatory drive to ALM and collapses delay-period preparatory activity within a reciprocal loop. In the ALM task, thalamic support of preparatory cortical activity is mechanistically sharpened beyond the original wording. Thal ALM photoinhibition rapidly reduces excitatory input to ALM, hyperpolarizes ALM neurons, prevents spiking, and collapses delay-period activity and selectivity, consistent with reciprocal thalamocortical excitation being required for maintenance. This support is not consistent with a simple uniform additive-drive account of thalamic input to ALM neurons under low photoinhibition conditions and is not primarily explained on the measured short-latency timescale by an early indirect SNr-mediated pathway. Under the tested conditions, examined M1 and contralateral ALM perturbations had smaller observed effects on ALM, but those comparisons are based on small samples and sparse or absent formal statistics and do not rank all possible ALM inputs. Exact synaptic architecture, cell types, sufficiency, and nonlinear implementation of the recurrent loop remain unresolved. (contested)\n\nConditions:\n\nin the mouse ALM-related delayed-response motor-preparation task The strongest support for the core and recurrent-loop claims comes from the ALM-linked delayed-response preparation in mice. This scope limit matters: the evidence does not justify treating these claims as established across all cortical areas, species, motor behaviors, or thalamic nuclei.\n\nClaims:\n\nPersistent recurrent thalamocortical interactions are required for ALM-related motor preparation, and broader short-term-memory and delay-bridging readings remain interpretive. The direct requirement is strongest for ALM-related motor preparation in the mouse delayed-response task. This ALM result may be interpreted as a mechanistic instance of motor-planning-related short-term memory and delay bridging, but those broader extensions are conceptual and model-supported here rather than directly tested across tasks, regions, species, or sequence contexts. (contested)\n\nIn one chronic minimally conscious patient, bilateral central thalamic DBS was associated with improved behavioral responsiveness and some functional/goal-directed behaviors. The clinical DBS finding is retained as a separate, narrowed claim rather than folded into the motor-thalamus core. In one selected chronic minimally conscious patient, bilateral central thalamic DBS was associated with improved behavioral responsiveness and some functional/goal-directed behaviors during DBS-on periods, with indirect physiological findings consistent with, but not demonstrating, cortical engagement from evoked-potential/localization data. However, direct cortical-dynamics reorganization was not shown, region-specific frontal activation and precise target specificity remain uncertain, and the result should not be generalized beyond this patient. (contested)\n\n  in one chronic minimally conscious state patient, not generalized to patients with severe disorders of consciousness broadly This clinical claim is limited to one selected chronic minimally conscious patient studied with bilateral central thalamic DBS. The evidence does not establish the same effect across severe disorders of consciousness broadly.\n\nIn the ALM task, thalamic support of preparatory cortical activity is most consistent with a short-latency influence produced by direct loss of thalamic excitation under the tested perturbations. In the ALM task, thalamic support of preparatory cortical activity is most consistent with a short-latency influence produced by direct loss of thalamic excitation under the tested perturbations, is inconsistent with a simple uniform additive-drive model, and is not primarily explained by an early indirect SNr-mediated pathway on the measured short-latency timescale. Under the tested conditions, the examined M1 and contralateral ALM perturbations had smaller observed effects on ALM, but these comparator results are based on small samples and sparse or absent formal statistics and should not be used to rank all possible ALM inputs.\n\nmotor thalamus functions as an active driver of sequence initiation. (contested)\n\nmotor thalamus provides necessary persistent recurrent interactions for maintaining goal-directed sequences. through persistent recurrent interactions (contested)\n\nGaps (what the evidence does not connect):\n\ntargeted deep-brain stimulation, goal-directed behavior, patients with severe disorders of consciousness is not connected to the core (motor thalamus, cortical state, persistent recurrent interactions and 9 more) by any grounded link in this corpus (a conjectured link is recorded for the scientist to check). Decision (round 3): A candidate conjectured link worth checking is the one proposed in P28/P56/P105: thalamocortical dependence of maintained cortical preparatory states could be a mechanistic analogue for why central thalamic DBS was associated with improved responsiveness and some goal-directed behavior in one chronic minimally conscious patient. This is worth retaining as a labeled conjecture because the graph and auditors identify a plausible route via cortical-state dependence and DBS-associated behavioral modulation, but no direct human evidence here shows DBS restored recurrent cortical-state organization or that the same motor-thalamocortical mechanism operated in the patient. The referred-style graph route was effectively checked via the auditors' conjectures and still remains ungrounded as a connection, so candidate is more appropriate than refer. 7 node(s) refer to both sides and 33 edge(s) join the sides; the most specific are kept. Conjectured link (Methodology, round 3; not evidence): A conjectured link is that thalamocortical dependence of maintained cortical preparatory states could help explain why central thalamic DBS was associated with improved responsiveness in one chronic minimally conscious patient. Would be established by: Record cortical population dynamics before and during central thalamic DBS in comparable patients and show that DBS selectively restores organized thalamocortical state structure that covaries with improved behavior; refute it by finding behavioral improvement without corresponding cortical-state stabilization or by showing effects arise from non-thalamocortical confounds. Conjectured link (Theoretical, round 3; not evidence): Motor-thalamic recurrent control of cortical state could be a mechanistic analogue, not direct evidence, for why central thalamic DBS is associated with improved goal-directed behavior in a minimally conscious patient. Would be established by: Direct recording or imaging showing DBS-dependent reorganization of identified thalamocortical network dynamics that covaries with and predicts restored goal-directed behavior, and loss of that behavior when those dynamics are disrupted, would establish it; failure to detect such network changes despite behavioral modulation would weaken it. Conjectured link (Empirical, round 3; not evidence): Motor-thalamic recurrent control of cortical state in preparation tasks could be mechanistically related to DBS-associated gains in responsiveness and goal-directed behavior through thalamic modulation of connected cortical networks. Would be established by: Direct cortical recordings in DBS-on versus DBS-off states showing stimulation-linked reorganization of frontal/motor cortical dynamics that covaries with improved goal-directed behavior, or absence of such changes despite behavioral effects.\n\nOpen questions:\n\nWhether motor thalamus actively drives sequence initiation in vivo remains open. Current evidence does not directly test whether motor thalamus actively drives sequence initiation in vivo. Support comes mainly from simulations of motif transitions and flexible sequence generation, while the direct in vivo mouse evidence concerns maintenance of preparatory activity before a single upcoming action rather than initiation of real behavioral sequences. A critical test would causally perturb identified motor-thalamic circuits at actual sequence onset in behaving animals while measuring both neural and behavioral sequence initiation.\n\nWhether motor thalamus provides necessary persistent recurrent interactions for maintaining real goal-directed sequences in vivo remains open. The corpus does not directly establish that motor thalamus provides necessary persistent recurrent interactions for maintaining real goal-directed sequences in vivo. Positive support here is model based, while the human DBS paper does not show fully executed movement sequences; that limits support but does not directly falsify the original component. A decisive test would disrupt motor-thalamocortical recurrence during execution of real multi-step goal-directed sequences with selective loss of sequence maintenance.\n\nWhether the model-supported sequence constructs in this corpus correspond to real in vivo goal-directed sequences remains open. The corpus supports sequence-related constructs mainly through simulations of motif transitions and flexible sequence generation, not through direct in vivo demonstration of maintained real goal-directed sequences. The human DBS case explicitly did not show fully executed movement sequences. A strong test would combine identified motor-thalamocortical perturbations with behavioral assays of real multi-step sequence execution and maintenance.\n\nWhether thalamocortical maintenance of preparatory cortical states is mechanistically analogous to DBS-associated behavioral improvement in one minimally conscious patient remains open. A candidate conjectured link worth checking is that thalamocortical dependence of maintained cortical preparatory states could be a mechanistic analogue for why central thalamic DBS was associated with improved responsiveness and some goal-directed behavior in one chronic minimally conscious patient. The graph identifies a plausible route via cortical-state dependence and DBS-associated behavioral modulation, but no direct human evidence here shows DBS restored recurrent cortical-state organization or that the same motor-thalamocortical mechanism operated in the patient. This would be tested by recording cortical population dynamics before and during central thalamic DBS and showing stimulation-linked restoration of organized thalamocortical state structure that covaries with improved behavior.",
   "key_claims": [
     {
       "claim_text": "Targeted deep-brain stimulation of the central thalamus can restore goal-directed behavior and reorganize cortical dynamics in patients with severe disorders of consciousness.",
@@ -16,7 +16,7 @@
   "claims": [
     {
       "claim_id": "claim_0",
-      "text": "In mouse ALM-related motor preparation, ALM-linked motor thalamus is not merely a passive relay and is necessary for maintaining ALM preparatory activity; reciprocal thalamocortical interactions are supported as the circuit-level maintenance architecture, but the exact bidirectional implementation remains inferred rather than directly isolated. Model-based evidence separately suggests that analogous loop architectures could support sequence transitions, but this sequence role is not established in vivo here.",
+      "text": "In the mouse ALM-related delayed-response task, ALM-linked motor thalamus is not merely a passive relay: it participates in a reciprocal thalamocortical loop that is necessary to maintain ALM preparatory activity and preparatory cortical state. A supported mechanism is that silencing thal ALM rapidly removes excitatory drive to ALM, hyperpolarizes ALM neurons, and collapses delay-period spiking/selectivity; this support is not consistent with a simple uniform additive-drive account of thalamic input to ALM neurons under low photoinhibition conditions and is not primarily explained on the measured short-latency timescale by an early indirect SNr pathway. Under the tested conditions, examined M1 and contralateral ALM perturbations produced smaller observed effects on ALM, but these comparator results rely on small samples and sparse or absent formal statistics and do not rank all possible ALM inputs. Whether the same circuitry initiates movement sequences in vivo remains untested here.",
       "qualifier": "contested",
       "provenance": [],
       "history": [
@@ -24,7 +24,7 @@
           "edit_id": "thalmod_1_claim_0",
           "op": "modify_claim",
           "claim_id": "claim_0",
-          "new_text": "In mouse ALM-related motor preparation, the motor thalamus is not merely a passive relay; it participates in reciprocal thalamocortical interactions necessary to maintain preparatory activity, while model-based evidence further suggests that similar loop mechanisms could support sequence transitions.",
+          "new_text": "In the mouse ALM-related delayed-response task, ALM-linked motor thalamus is not merely a passive relay: it participates in a reciprocal thalamocortical loop that is necessary to maintain preparatory cortical activity and strongly influences ALM preparatory state. A supported mechanism is that silencing thal ALM rapidly removes excitatory drive to ALM, hyperpolarizes ALM neurons, and collapses delay-period spiking/selectivity; this support is not a simple uniform additive drive and is not primarily explained on the measured timescale by indirect SNr or M1 pathways. Whether the same circuitry initiates movement sequences in vivo remains untested here.",
           "new_qualifier": "contested",
           "merge_with": null,
           "proposing_agent": "ThalMod",
@@ -32,22 +32,26 @@
           "provenance": [],
           "supporting_nodes": [
             "thalamus_necessary_for_alm_preparation_activity",
-            "cortical_circuits_alone_insufficient",
+            "thalamus_photoinhibition_collapse_alm_activity",
+            "thal_alm_photoinhibition_hyperpolarizes_alm",
+            "hyperpolarization_due_to_reduced_excitation",
             "persistent_activity_requires_thalamic_excitation_and_vice_versa",
             "thalamic_selective_persistent_delay_activity",
-            "preparatory_loops_mediate_transitions",
-            "preparatory_thalamocortical_network_supports_transitions",
-            "motor_thalamus_considered_relay"
+            "thal_alm_major_driver_of_alm_neurons",
+            "not_uniform_additive_drive",
+            "alm_to_snr_not_early_phase_vm_val_inhibition",
+            "m1_photoinhibition_negligible_effect_on_alm",
+            "thalamus_to_alm_delay"
           ],
           "confidence": 0.5,
           "iteration": 1,
-          "created_at": "2026-12-13T22:20:08.631659"
+          "created_at": "2026-12-15T17:36:03.677231"
         },
         {
           "edit_id": "thalmod_2_claim_0",
           "op": "modify_claim",
           "claim_id": "claim_0",
-          "new_text": "In mouse ALM-related motor preparation, ALM-linked motor thalamus is not merely a passive relay and participates in reciprocal thalamocortical interactions necessary to maintain preparatory activity; model-based evidence separately suggests that analogous loop architectures could support sequence transitions, but this sequence role is not established in vivo here.",
+          "new_text": "In the mouse ALM-related delayed-response task, ALM-linked motor thalamus is not merely a passive relay: it participates in a reciprocal thalamocortical loop that is necessary to maintain ALM preparatory activity and preparatory cortical state. A supported mechanism is that silencing thal ALM rapidly removes excitatory drive to ALM, hyperpolarizes ALM neurons, and collapses delay-period spiking/selectivity; this support is not a simple uniform additive drive and is not primarily explained on the measured short-latency timescale by indirect SNr or M1 pathways. Whether the same circuitry initiates movement sequences in vivo remains untested here.",
           "new_qualifier": "contested",
           "merge_with": null,
           "proposing_agent": "ThalMod",
@@ -55,22 +59,26 @@
           "provenance": [],
           "supporting_nodes": [
             "thalamus_necessary_for_alm_preparation_activity",
-            "cortical_circuits_alone_insufficient",
+            "thalamus_photoinhibition_collapse_alm_activity",
+            "thal_alm_photoinhibition_hyperpolarizes_alm",
+            "hyperpolarization_due_to_reduced_excitation",
             "persistent_activity_requires_thalamic_excitation_and_vice_versa",
             "thalamic_selective_persistent_delay_activity",
-            "preparatory_loops_mediate_transitions",
-            "preparatory_thalamocortical_network_supports_transitions",
-            "motor_thalamus_considered_relay"
+            "thal_alm_major_driver_of_alm_neurons",
+            "not_uniform_additive_drive",
+            "alm_to_snr_not_early_phase_vm_val_inhibition",
+            "m1_photoinhibition_negligible_effect_on_alm",
+            "thalamus_to_alm_delay"
           ],
           "confidence": 0.5,
           "iteration": 2,
-          "created_at": "2026-12-13T22:27:02.068184"
+          "created_at": "2026-12-15T17:46:26.151673"
         },
         {
           "edit_id": "thalmod_3_claim_0",
           "op": "modify_claim",
           "claim_id": "claim_0",
-          "new_text": "In mouse ALM-related motor preparation, ALM-linked motor thalamus is not merely a passive relay and is necessary for maintaining ALM preparatory activity; reciprocal thalamocortical interactions are supported as the circuit-level maintenance architecture, but the exact bidirectional implementation remains inferred rather than directly isolated. Model-based evidence separately suggests that analogous loop architectures could support sequence transitions, but this sequence role is not established in vivo here.",
+          "new_text": "In the mouse ALM-related delayed-response task, ALM-linked motor thalamus is not merely a passive relay: it participates in a reciprocal thalamocortical loop that is necessary to maintain ALM preparatory activity and preparatory cortical state. A supported mechanism is that silencing thal ALM rapidly removes excitatory drive to ALM, hyperpolarizes ALM neurons, and collapses delay-period spiking/selectivity; this support is not a simple uniform additive drive and is not primarily explained on the measured short-latency timescale by indirect SNr or M1 pathways. Under the tested conditions, examined M1 and contralateral ALM perturbations produced smaller observed effects on ALM, but these comparisons are limited and do not rank all possible ALM inputs. Whether the same circuitry initiates movement sequences in vivo remains untested here.",
           "new_qualifier": "contested",
           "merge_with": null,
           "proposing_agent": "ThalMod",
@@ -78,19 +86,51 @@
           "provenance": [],
           "supporting_nodes": [
             "thalamus_necessary_for_alm_preparation_activity",
-            "cortical_circuits_alone_insufficient",
+            "thalamus_photoinhibition_collapse_alm_activity",
+            "thal_alm_photoinhibition_hyperpolarizes_alm",
+            "hyperpolarization_due_to_reduced_excitation",
             "persistent_activity_requires_thalamic_excitation_and_vice_versa",
             "thalamic_selective_persistent_delay_activity",
-            "preparatory_loops_mediate_transitions",
-            "preparatory_thalamocortical_network_supports_transitions",
-            "motor_thalamus_considered_relay",
-            "motor_thalamus_receives_motor_cortex_feedback",
-            "direct_cortex_thalamus_loop",
-            "thalamus_photoinhibition_collapse_alm_activity"
+            "thal_alm_major_driver_of_alm_neurons",
+            "not_uniform_additive_drive",
+            "alm_to_snr_not_early_phase_vm_val_inhibition",
+            "m1_photoinhibition_negligible_effect_on_alm",
+            "contralateral_alm_photoinhibition_little_effect",
+            "thalamus_to_alm_delay"
           ],
           "confidence": 0.5,
           "iteration": 3,
-          "created_at": "2026-12-13T22:33:09.028862"
+          "created_at": "2026-12-15T17:54:41.897559"
+        },
+        {
+          "edit_id": "thalmod_4_claim_0",
+          "op": "modify_claim",
+          "claim_id": "claim_0",
+          "new_text": "In the mouse ALM-related delayed-response task, ALM-linked motor thalamus is not merely a passive relay: it participates in a reciprocal thalamocortical loop that is necessary to maintain ALM preparatory activity and preparatory cortical state. A supported mechanism is that silencing thal ALM rapidly removes excitatory drive to ALM, hyperpolarizes ALM neurons, and collapses delay-period spiking/selectivity; this support is not consistent with a simple uniform additive-drive account of thalamic input to ALM neurons under low photoinhibition conditions and is not primarily explained on the measured short-latency timescale by an early indirect SNr pathway. Under the tested conditions, examined M1 and contralateral ALM perturbations produced smaller observed effects on ALM, but these comparator results rely on small samples and sparse or absent formal statistics and do not rank all possible ALM inputs. Whether the same circuitry initiates movement sequences in vivo remains untested here.",
+          "new_qualifier": "contested",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "thalamus_necessary_for_alm_preparation_activity",
+            "thalamus_photoinhibition_collapse_alm_activity",
+            "thal_alm_photoinhibition_hyperpolarizes_alm",
+            "hyperpolarization_due_to_reduced_excitation",
+            "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+            "thalamic_selective_persistent_delay_activity",
+            "thal_alm_major_driver_of_alm_neurons",
+            "not_uniform_additive_drive",
+            "increased_spike_rate_fraction",
+            "low_photoinhibition_changed_spike_rate",
+            "alm_to_snr_not_early_phase_vm_val_inhibition",
+            "m1_photoinhibition_negligible_effect_on_alm",
+            "contralateral_alm_photoinhibition_little_effect",
+            "thalamus_to_alm_delay"
+          ],
+          "confidence": 0.5,
+          "iteration": 4,
+          "created_at": "2026-12-15T18:02:35.990081"
         }
       ],
       "relationship_ids": [
@@ -100,23 +140,27 @@
       ],
       "supporting_nodes": [
         "thalamus_necessary_for_alm_preparation_activity",
-        "cortical_circuits_alone_insufficient",
+        "thalamus_photoinhibition_collapse_alm_activity",
+        "thal_alm_photoinhibition_hyperpolarizes_alm",
+        "hyperpolarization_due_to_reduced_excitation",
         "persistent_activity_requires_thalamic_excitation_and_vice_versa",
         "thalamic_selective_persistent_delay_activity",
-        "preparatory_loops_mediate_transitions",
-        "preparatory_thalamocortical_network_supports_transitions",
-        "motor_thalamus_considered_relay",
-        "motor_thalamus_receives_motor_cortex_feedback",
-        "direct_cortex_thalamus_loop",
-        "thalamus_photoinhibition_collapse_alm_activity"
+        "thal_alm_major_driver_of_alm_neurons",
+        "not_uniform_additive_drive",
+        "increased_spike_rate_fraction",
+        "low_photoinhibition_changed_spike_rate",
+        "alm_to_snr_not_early_phase_vm_val_inhibition",
+        "m1_photoinhibition_negligible_effect_on_alm",
+        "contralateral_alm_photoinhibition_little_effect",
+        "thalamus_to_alm_delay"
       ],
       "merged_from": [],
-      "confidence": 7,
-      "confidence_reason": "Direct perturbation, whole-cell, and delay-activity evidence strongly support the mouse ALM core, while the reciprocal-mechanism wording and sequence-transition clause remain partly architectural or model-based."
+      "confidence": 8,
+      "confidence_reason": "Convergent direct perturbation, latency, and whole-cell evidence strongly support the narrowed ALM-loop claim, with accepted wording adjustments matching the exact tested contrasts and comparator limitations."
     },
     {
       "claim_id": "claim_1",
-      "text": "In a single chronic minimally conscious state patient, targeted central thalamic DBS was associated with improved behavioral responsiveness and some purposeful behaviors, with only indirect, anatomically non-specific evidence compatible with cortical engagement inferred from evoked-potential localization and anatomy rather than direct measurement of frontal or motor-cortical dynamics during improvement.",
+      "text": "In one chronic minimally conscious patient, bilateral central thalamic DBS was associated with improved behavioral responsiveness and some functional/goal-directed behaviors during DBS-on periods, with indirect physiological findings consistent with, but not demonstrating, cortical engagement from evoked-potential/localization data. The evidence does not show direct cortical-dynamics reorganization, region-specific frontal activation, precise target specificity, or generalization beyond this patient.",
       "qualifier": "contested",
       "provenance": [
         {
@@ -131,8 +175,8 @@
           "edit_id": "thalmod_1_claim_1",
           "op": "modify_claim",
           "claim_id": "claim_1",
-          "new_text": "In a single chronic minimally conscious state patient, targeted central thalamic DBS was associated with improved behavioral responsiveness and some purposeful behaviors, with indirect evidence consistent with frontal cortical recruitment.",
-          "new_qualifier": "contested",
+          "new_text": "In one chronic minimally conscious state patient, bilateral central thalamic DBS was associated with improved behavioral responsiveness and some goal-directed behaviors, with evidence consistent with frontal cortical engagement; direct reorganization of cortical dynamics and generalization to severe disorders of consciousness broadly remain unestablished.",
+          "new_qualifier": "speculative",
           "merge_with": null,
           "proposing_agent": "ThalMod",
           "rationale": "ThalMod synthesis",
@@ -140,22 +184,26 @@
           "supporting_nodes": [
             "dbs_modulates_behavioural_responsiveness",
             "behaviours_increased_when_dbs_on",
-            "logistic_regression_links_improvement_to_stimulation",
             "dbs_improved_functional_limb_sequences",
             "dbs_improved_chewing_swallowing",
+            "logistic_regression_links_improvement_to_stimulation",
             "frontocentral_cortical_activations_support_localization",
-            "central_thalamic_regions_innervate_premotor_and_supplementary_motor_cortices"
+            "electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions",
+            "dbs_evaluation_not_blinded",
+            "generalizability_unknown",
+            "surrounding_thalamic_neuron_contributions_cannot_be_excluded",
+            "dbs_implantation_central_thalamus_patient"
           ],
           "confidence": 0.5,
           "iteration": 1,
-          "created_at": "2026-12-13T22:20:08.631764"
+          "created_at": "2026-12-15T17:36:03.677366"
         },
         {
           "edit_id": "thalmod_2_claim_1",
           "op": "modify_claim",
           "claim_id": "claim_1",
-          "new_text": "In a single chronic minimally conscious state patient, targeted central thalamic DBS was associated with improved behavioral responsiveness and some purposeful behaviors, with only indirect, anatomically non-specific evidence compatible with frontal cortical engagement.",
-          "new_qualifier": "contested",
+          "new_text": "In one chronic minimally conscious state patient, bilateral central thalamic DBS was associated with improved behavioral responsiveness and some goal-directed behaviors, with indirect physiological evidence consistent with frontal cortical engagement from evoked-potential/localization data; direct reorganization of cortical dynamics, precise target specificity, and generalization to severe disorders of consciousness broadly remain unestablished.",
+          "new_qualifier": "speculative",
           "merge_with": null,
           "proposing_agent": "ThalMod",
           "rationale": "ThalMod synthesis",
@@ -163,23 +211,27 @@
           "supporting_nodes": [
             "dbs_modulates_behavioural_responsiveness",
             "behaviours_increased_when_dbs_on",
-            "logistic_regression_links_improvement_to_stimulation",
             "dbs_improved_functional_limb_sequences",
             "dbs_improved_chewing_swallowing",
+            "logistic_regression_links_improvement_to_stimulation",
             "frontocentral_cortical_activations_support_localization",
-            "central_thalamic_stimulation_may_use_monosynaptic_pathways_to_motor_cortices",
+            "electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions",
+            "dbs_implantation_central_thalamus_patient",
+            "dbs_evaluation_not_blinded",
+            "generalizability_unknown",
             "surrounding_thalamic_neuron_contributions_cannot_be_excluded",
-            "central_thalamic_regions_innervate_premotor_and_supplementary_motor_cortices"
+            "disinhibited_thalamic_neurons_control_cortical_dynamics",
+            "preparatory_thalamocortical_network_supports_transitions"
           ],
           "confidence": 0.5,
           "iteration": 2,
-          "created_at": "2026-12-13T22:27:02.068358"
+          "created_at": "2026-12-15T17:46:26.151809"
         },
         {
           "edit_id": "thalmod_3_claim_1",
           "op": "modify_claim",
           "claim_id": "claim_1",
-          "new_text": "In a single chronic minimally conscious state patient, targeted central thalamic DBS was associated with improved behavioral responsiveness and some purposeful behaviors, with only indirect, anatomically non-specific evidence compatible with cortical engagement inferred from evoked-potential localization and anatomy rather than direct measurement of frontal or motor-cortical dynamics during improvement.",
+          "new_text": "In one chronic minimally conscious patient, bilateral central thalamic DBS was associated with improved behavioral responsiveness and some functional/goal-directed behaviors during DBS-on periods, with indirect physiological findings consistent with, but not demonstrating, frontal cortical engagement from evoked-potential/localization data. The evidence does not show direct cortical-dynamics reorganization, region-specific frontal activation, precise target specificity, or generalization beyond this patient.",
           "new_qualifier": "contested",
           "merge_with": null,
           "proposing_agent": "ThalMod",
@@ -188,17 +240,47 @@
           "supporting_nodes": [
             "dbs_modulates_behavioural_responsiveness",
             "behaviours_increased_when_dbs_on",
-            "logistic_regression_links_improvement_to_stimulation",
             "dbs_improved_functional_limb_sequences",
             "dbs_improved_chewing_swallowing",
+            "logistic_regression_links_improvement_to_stimulation",
             "frontocentral_cortical_activations_support_localization",
-            "central_thalamic_stimulation_may_use_monosynaptic_pathways_to_motor_cortices",
-            "central_thalamic_regions_innervate_premotor_and_supplementary_motor_cortices",
-            "surrounding_thalamic_neuron_contributions_cannot_be_excluded"
+            "electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions",
+            "dbs_implantation_central_thalamus_patient",
+            "surrounding_thalamic_neuron_contributions_cannot_be_excluded",
+            "dbs_evaluation_not_blinded",
+            "generalizability_unknown"
           ],
           "confidence": 0.5,
           "iteration": 3,
-          "created_at": "2026-12-13T22:33:09.029018"
+          "created_at": "2026-12-15T17:54:41.897732"
+        },
+        {
+          "edit_id": "thalmod_4_claim_1",
+          "op": "modify_claim",
+          "claim_id": "claim_1",
+          "new_text": "In one chronic minimally conscious patient, bilateral central thalamic DBS was associated with improved behavioral responsiveness and some functional/goal-directed behaviors during DBS-on periods, with indirect physiological findings consistent with, but not demonstrating, cortical engagement from evoked-potential/localization data. The evidence does not show direct cortical-dynamics reorganization, region-specific frontal activation, precise target specificity, or generalization beyond this patient.",
+          "new_qualifier": "contested",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "dbs_modulates_behavioural_responsiveness",
+            "behaviours_increased_when_dbs_on",
+            "dbs_improved_functional_limb_sequences",
+            "dbs_improved_chewing_swallowing",
+            "logistic_regression_links_improvement_to_stimulation",
+            "frontocentral_cortical_activations_support_localization",
+            "recorded_cortical_potentials_evoked_by_dbs",
+            "dbs_implantation_central_thalamus_patient",
+            "surrounding_thalamic_neuron_contributions_cannot_be_excluded",
+            "dbs_evaluation_not_blinded",
+            "generalizability_unknown",
+            "electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions"
+          ],
+          "confidence": 0.5,
+          "iteration": 4,
+          "created_at": "2026-12-15T18:02:35.990213"
         }
       ],
       "relationship_ids": [
@@ -209,85 +291,53 @@
       "supporting_nodes": [
         "dbs_modulates_behavioural_responsiveness",
         "behaviours_increased_when_dbs_on",
-        "logistic_regression_links_improvement_to_stimulation",
         "dbs_improved_functional_limb_sequences",
         "dbs_improved_chewing_swallowing",
+        "logistic_regression_links_improvement_to_stimulation",
         "frontocentral_cortical_activations_support_localization",
-        "central_thalamic_stimulation_may_use_monosynaptic_pathways_to_motor_cortices",
-        "central_thalamic_regions_innervate_premotor_and_supplementary_motor_cortices",
-        "surrounding_thalamic_neuron_contributions_cannot_be_excluded"
+        "recorded_cortical_potentials_evoked_by_dbs",
+        "dbs_implantation_central_thalamus_patient",
+        "surrounding_thalamic_neuron_contributions_cannot_be_excluded",
+        "dbs_evaluation_not_blinded",
+        "generalizability_unknown",
+        "electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions"
       ],
       "merged_from": [],
       "confidence": 4,
-      "confidence_reason": "The within-patient behavioral association is supported, but cortical engagement remains indirect and low-specificity, and overall confidence is limited by single-case design, incomplete blinding, arousal confounding, and mixed outcomes."
+      "confidence_reason": "Supported only as a single-case behavioral association with indirect physiology; n=1, incomplete blinding, uncertain spread/target specificity, and non-generalizability substantially limit confidence."
     },
     {
-      "claim_id": "claim_2",
-      "text": "In mammalian delayed-response movement-planning tasks, strongest direct evidence from mouse ALM-related preparation indicates that recurrent cortex-motor thalamus interactions are required for maintaining ALM preparatory activity and associated behavior; broader mammalian relevance is review-framed rather than directly established, and extension to short-term-memory-like maintenance is supported only within motor-planning framing, not across short-term-memory domains generally.",
-      "qualifier": "proposed",
-      "provenance": [
-        {
-          "source_paper": "Guo et al., 2017, Nature",
-          "source_section": "Introduction, Mammalian models of movement planning",
-          "passage": null,
-          "tier": 0
-        }
-      ],
+      "claim_id": "claim_2a",
+      "text": "In ALM-related motor preparation, maintaining delay-period preparatory activity requires persistent recurrent thalamocortical interactions.",
+      "qualifier": "established",
+      "provenance": [],
       "history": [
         {
-          "edit_id": "thalmod_1_claim_2",
-          "op": "modify_claim",
-          "claim_id": "claim_2",
-          "new_text": "Motor preparation in mammalian delayed-response movement-planning tasks requires recurrent interactions between cortex and motor thalamus; extension of this requirement to short-term-memory-like maintenance is supported mainly within motor-planning framing rather than across short-term memory domains generally.",
-          "new_qualifier": "proposed",
-          "merge_with": null,
+          "edit_id": "thalmod_2_claim_2a",
+          "op": "merge_claims",
+          "claim_id": "claim_2a",
+          "new_text": "In ALM-related motor preparation, maintaining delay-period preparatory activity requires persistent recurrent thalamocortical interactions.",
+          "new_qualifier": "established",
+          "merge_with": "claim_2",
           "proposing_agent": "ThalMod",
           "rationale": "ThalMod synthesis",
           "provenance": [],
           "supporting_nodes": [
             "thalamus_necessary_for_alm_preparation_activity",
             "cortical_circuits_alone_insufficient",
-            "thalamus_required_for_motor_preparation",
-            "persistent_activity_requires_thalamic_excitation_and_vice_versa",
             "persistent_activity_requires_reciprocal_excitation",
-            "direct_cortex_thalamus_loop",
-            "motor_planning_as_short_term_memory",
-            "stm_persistent_spike_rate_changes"
-          ],
-          "confidence": 0.5,
-          "iteration": 1,
-          "created_at": "2026-12-13T22:20:08.631919"
-        },
-        {
-          "edit_id": "thalmod_2_claim_2",
-          "op": "modify_claim",
-          "claim_id": "claim_2",
-          "new_text": "In mammalian delayed-response movement-planning tasks, strongest direct evidence from mouse ALM-related preparation indicates that recurrent cortex-motor thalamus interactions are required for motor preparation; extension of this requirement to short-term-memory-like maintenance is supported only within motor-planning framing, not across short-term-memory domains generally.",
-          "new_qualifier": "proposed",
-          "merge_with": null,
-          "proposing_agent": "ThalMod",
-          "rationale": "ThalMod synthesis",
-          "provenance": [],
-          "supporting_nodes": [
-            "thalamus_necessary_for_alm_preparation_activity",
-            "cortical_circuits_alone_insufficient",
-            "thalamus_required_for_motor_preparation",
-            "persistent_activity_requires_thalamic_excitation_and_vice_versa",
-            "persistent_activity_requires_reciprocal_excitation",
-            "direct_cortex_thalamus_loop",
-            "motor_planning_as_short_term_memory",
-            "stm_persistent_spike_rate_changes"
+            "persistent_activity_requires_thalamic_excitation_and_vice_versa"
           ],
           "confidence": 0.5,
           "iteration": 2,
-          "created_at": "2026-12-13T22:27:02.068579"
+          "created_at": "2026-12-15T17:46:26.151890"
         },
         {
-          "edit_id": "thalmod_3_claim_2",
+          "edit_id": "thalmod_3_claim_2a",
           "op": "modify_claim",
-          "claim_id": "claim_2",
-          "new_text": "In mammalian delayed-response movement-planning tasks, strongest direct evidence from mouse ALM-related preparation indicates that recurrent cortex-motor thalamus interactions are required for maintaining ALM preparatory activity and associated behavior; broader mammalian relevance is review-framed rather than directly established, and extension to short-term-memory-like maintenance is supported only within motor-planning framing, not across short-term-memory domains generally.",
-          "new_qualifier": "proposed",
+          "claim_id": "claim_2a",
+          "new_text": "In ALM-related motor preparation, maintaining delay-period preparatory activity requires persistent recurrent thalamocortical interactions.",
+          "new_qualifier": "established",
           "merge_with": null,
           "proposing_agent": "ThalMod",
           "rationale": "ThalMod synthesis",
@@ -295,39 +345,255 @@
           "supporting_nodes": [
             "thalamus_necessary_for_alm_preparation_activity",
             "cortical_circuits_alone_insufficient",
-            "thalamus_required_for_motor_preparation",
-            "persistent_activity_requires_thalamic_excitation_and_vice_versa",
             "persistent_activity_requires_reciprocal_excitation",
-            "direct_cortex_thalamus_loop",
-            "motor_planning_as_short_term_memory",
-            "stm_persistent_spike_rate_changes",
-            "distributed_network_supports_motor_planning",
-            "motor_thalamus_receives_motor_cortex_feedback"
+            "persistent_activity_requires_thalamic_excitation_and_vice_versa"
           ],
           "confidence": 0.5,
           "iteration": 3,
-          "created_at": "2026-12-13T22:33:09.029235"
+          "created_at": "2026-12-15T17:54:41.897824"
+        },
+        {
+          "edit_id": "thalmod_4_claim_2a",
+          "op": "modify_claim",
+          "claim_id": "claim_2a",
+          "new_text": "In ALM-related motor preparation, maintaining delay-period preparatory activity requires persistent recurrent thalamocortical interactions.",
+          "new_qualifier": "established",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "thalamus_necessary_for_alm_preparation_activity",
+            "cortical_circuits_alone_insufficient",
+            "persistent_activity_requires_reciprocal_excitation",
+            "persistent_activity_requires_thalamic_excitation_and_vice_versa"
+          ],
+          "confidence": 0.5,
+          "iteration": 4,
+          "created_at": "2026-12-15T18:02:35.990298"
         }
       ],
       "relationship_ids": [
-        "rel_8",
-        "rel_9"
+        "rel_8"
       ],
       "supporting_nodes": [
         "thalamus_necessary_for_alm_preparation_activity",
         "cortical_circuits_alone_insufficient",
-        "thalamus_required_for_motor_preparation",
-        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
         "persistent_activity_requires_reciprocal_excitation",
-        "direct_cortex_thalamus_loop",
-        "motor_planning_as_short_term_memory",
-        "stm_persistent_spike_rate_changes",
-        "distributed_network_supports_motor_planning",
-        "motor_thalamus_receives_motor_cortex_feedback"
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa"
       ],
       "merged_from": [],
-      "confidence": 7,
-      "confidence_reason": "Well supported when explicitly hedged to strongest direct mouse evidence and a narrow motor-planning STM framing; broader movement-planning and recurrence details are more inferential."
+      "confidence": 8,
+      "confidence_reason": "This is the strongest directly supported claim in the corpus, with direct causal perturbation evidence in the scoped ALM task."
+    },
+    {
+      "claim_id": "claim_2b",
+      "text": "This ALM result may be interpreted as a mechanistic instance of motor-planning-related short-term memory and delay bridging, but those broader extensions are conceptual and model-supported here rather than directly tested.",
+      "qualifier": "contested",
+      "provenance": [],
+      "history": [
+        {
+          "edit_id": "thalmod_2_claim_2b",
+          "op": "merge_claims",
+          "claim_id": "claim_2b",
+          "new_text": "This ALM result may be interpreted as a mechanistic instance of motor-planning-related short-term memory and delay bridging, but those broader extensions are conceptual and model-supported here rather than directly tested.",
+          "new_qualifier": "contested",
+          "merge_with": "claim_2",
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "motor_planning_as_short_term_memory",
+            "motor_preparation_particular_short_term_memory",
+            "stm_persistent_spike_rate_changes",
+            "preparatory_loops_mediate_transitions",
+            "preparatory_thalamocortical_network_supports_transitions",
+            "cortical_circuits_alone_insufficient"
+          ],
+          "confidence": 0.5,
+          "iteration": 2,
+          "created_at": "2026-12-15T17:46:26.152021"
+        },
+        {
+          "edit_id": "thalmod_3_claim_2b",
+          "op": "modify_claim",
+          "claim_id": "claim_2b",
+          "new_text": "This ALM result may be interpreted as a mechanistic instance of motor-planning-related short-term memory and delay bridging, but those broader extensions are conceptual and model-supported here rather than directly tested.",
+          "new_qualifier": "contested",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "motor_planning_as_short_term_memory",
+            "motor_preparation_particular_short_term_memory",
+            "stm_persistent_spike_rate_changes",
+            "preparatory_loops_mediate_transitions",
+            "preparatory_thalamocortical_network_supports_transitions",
+            "cortical_circuits_alone_insufficient"
+          ],
+          "confidence": 0.5,
+          "iteration": 3,
+          "created_at": "2026-12-15T17:54:41.897961"
+        },
+        {
+          "edit_id": "thalmod_4_claim_2b",
+          "op": "modify_claim",
+          "claim_id": "claim_2b",
+          "new_text": "This ALM result may be interpreted as a mechanistic instance of motor-planning-related short-term memory and delay bridging, but those broader extensions are conceptual and model-supported here rather than directly tested.",
+          "new_qualifier": "contested",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "motor_planning_as_short_term_memory",
+            "motor_preparation_particular_short_term_memory",
+            "stm_persistent_spike_rate_changes",
+            "preparatory_loops_mediate_transitions",
+            "preparatory_thalamocortical_network_supports_transitions",
+            "cortical_circuits_alone_insufficient"
+          ],
+          "confidence": 0.5,
+          "iteration": 4,
+          "created_at": "2026-12-15T18:02:35.990429"
+        }
+      ],
+      "relationship_ids": [
+        "rel_9",
+        "rel_10"
+      ],
+      "supporting_nodes": [
+        "motor_planning_as_short_term_memory",
+        "motor_preparation_particular_short_term_memory",
+        "stm_persistent_spike_rate_changes",
+        "preparatory_loops_mediate_transitions",
+        "preparatory_thalamocortical_network_supports_transitions",
+        "cortical_circuits_alone_insufficient"
+      ],
+      "merged_from": [],
+      "confidence": 5,
+      "confidence_reason": "Appropriately hedged interpretive claim combining direct ALM evidence with broader review/model extensions."
+    },
+    {
+      "claim_id": "claim_3",
+      "text": "In the ALM task, thalamic support of preparatory cortical activity is most consistent with a short-latency influence produced by direct loss of thalamic excitation under the tested perturbations, is inconsistent with a simple uniform additive-drive model, and is not primarily explained by an early indirect SNr-mediated pathway on the measured short-latency timescale; under the tested conditions, the examined M1 and contralateral ALM perturbations had smaller observed effects on ALM, but these comparator results are based on small samples and sparse or absent formal statistics and should not be used to rank all possible ALM inputs.",
+      "qualifier": "proposed",
+      "provenance": [],
+      "history": [
+        {
+          "edit_id": "thalmod_1_claim_3",
+          "op": "add_claim",
+          "claim_id": "claim_3",
+          "new_text": "In the ALM task, thalamic support of preparatory cortical activity is predominantly direct and excitatory on the measured timescale, stronger than the tested effects of M1 or contralateral ALM perturbation, inconsistent with a simple uniform additive-drive model, and not primarily explained by an indirect SNr-mediated pathway.",
+          "new_qualifier": "contested",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "thal_alm_major_driver_of_alm_neurons",
+            "thal_alm_powerful_driving_influence",
+            "thal_alm_drives_alm_directly_and_more_strongly",
+            "hyperpolarization_due_to_reduced_excitation",
+            "not_uniform_additive_drive",
+            "m1_photoinhibition_negligible_effect_on_alm",
+            "contralateral_alm_photoinhibition_little_effect",
+            "alm_to_snr_not_early_phase_vm_val_inhibition",
+            "thalamus_to_alm_delay"
+          ],
+          "confidence": 0.5,
+          "iteration": 1,
+          "created_at": "2026-12-15T17:36:03.677731"
+        },
+        {
+          "edit_id": "thalmod_2_claim_3",
+          "op": "modify_claim",
+          "claim_id": "claim_3",
+          "new_text": "In the ALM task, thalamic support of preparatory cortical activity is consistent with a predominantly direct excitatory influence on the measured short-latency timescale, with larger tested effects on ALM than the examined M1 or contralateral ALM perturbations under these conditions, inconsistent with a simple uniform additive-drive model, and not primarily explained by an early indirect SNr-mediated pathway.",
+          "new_qualifier": "proposed",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "thal_alm_major_driver_of_alm_neurons",
+            "thal_alm_powerful_driving_influence",
+            "thal_alm_drives_alm_directly_and_more_strongly",
+            "hyperpolarization_due_to_reduced_excitation",
+            "not_uniform_additive_drive",
+            "m1_photoinhibition_negligible_effect_on_alm",
+            "contralateral_alm_photoinhibition_little_effect",
+            "alm_to_snr_not_early_phase_vm_val_inhibition",
+            "thalamus_to_alm_delay"
+          ],
+          "confidence": 0.5,
+          "iteration": 2,
+          "created_at": "2026-12-15T17:46:26.152153"
+        },
+        {
+          "edit_id": "thalmod_3_claim_3",
+          "op": "modify_claim",
+          "claim_id": "claim_3",
+          "new_text": "In the ALM task, thalamic support of preparatory cortical activity is consistent with a predominantly direct excitatory influence on the measured short-latency timescale, is inconsistent with a simple uniform additive-drive model, and is not primarily explained by an early indirect SNr-mediated pathway; under the tested conditions, the examined M1 and contralateral ALM perturbations produced smaller observed effects on ALM, but those comparator results are limited by small samples and sparse statistics and do not rank all possible ALM inputs.",
+          "new_qualifier": "proposed",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "thal_alm_major_driver_of_alm_neurons",
+            "thal_alm_powerful_driving_influence",
+            "hyperpolarization_due_to_reduced_excitation",
+            "not_uniform_additive_drive",
+            "m1_photoinhibition_negligible_effect_on_alm",
+            "contralateral_alm_photoinhibition_little_effect",
+            "alm_to_snr_not_early_phase_vm_val_inhibition",
+            "thalamus_to_alm_delay"
+          ],
+          "confidence": 0.5,
+          "iteration": 3,
+          "created_at": "2026-12-15T17:54:41.898086"
+        },
+        {
+          "edit_id": "thalmod_4_claim_3",
+          "op": "modify_claim",
+          "claim_id": "claim_3",
+          "new_text": "In the ALM task, thalamic support of preparatory cortical activity is most consistent with a short-latency influence produced by direct loss of thalamic excitation under the tested perturbations, is inconsistent with a simple uniform additive-drive model, and is not primarily explained by an early indirect SNr-mediated pathway on the measured short-latency timescale; under the tested conditions, the examined M1 and contralateral ALM perturbations had smaller observed effects on ALM, but these comparator results are based on small samples and sparse or absent formal statistics and should not be used to rank all possible ALM inputs.",
+          "new_qualifier": "proposed",
+          "merge_with": null,
+          "proposing_agent": "ThalMod",
+          "rationale": "ThalMod synthesis",
+          "provenance": [],
+          "supporting_nodes": [
+            "thal_alm_major_driver_of_alm_neurons",
+            "thal_alm_powerful_driving_influence",
+            "hyperpolarization_due_to_reduced_excitation",
+            "not_uniform_additive_drive",
+            "alm_to_snr_not_early_phase_vm_val_inhibition",
+            "thalamus_to_alm_delay",
+            "m1_photoinhibition_effect_on_alm",
+            "contralateral_alm_photoinhibition_little_effect"
+          ],
+          "confidence": 0.5,
+          "iteration": 4,
+          "created_at": "2026-12-15T18:02:35.990559"
+        }
+      ],
+      "relationship_ids": [],
+      "supporting_nodes": [
+        "thal_alm_major_driver_of_alm_neurons",
+        "thal_alm_powerful_driving_influence",
+        "hyperpolarization_due_to_reduced_excitation",
+        "not_uniform_additive_drive",
+        "alm_to_snr_not_early_phase_vm_val_inhibition",
+        "thalamus_to_alm_delay",
+        "m1_photoinhibition_effect_on_alm",
+        "contralateral_alm_photoinhibition_little_effect"
+      ],
+      "merged_from": [],
+      "confidence": 6,
+      "confidence_reason": "Mechanistic core is supported by whole-cell and latency evidence, but directness and comparator strength remain partly inferential and weakly quantified."
     }
   ],
   "domain": "systems neuroscience / thalamocortical interactions",
@@ -335,220 +601,231 @@
     "max_tier_depth": 2,
     "max_papers_per_tier": 2
   },
-  "version": 3,
+  "version": 4,
   "created_at": "2026-12-13T21:51:27.166102",
   "entities": [
     {
       "entity_id": "ent_motor_thalamus",
-      "name": "ALM-linked motor thalamus",
-      "description": "The ALM-linked motor-thalamic circuit, especially the VM/VAL-related preparation circuit studied in mouse delay-period motor preparation, rather than motor thalamus as a unitary structure across all nuclei, behaviors, or species.",
+      "name": "motor thalamus",
+      "description": "ALM-linked motor thalamic circuitry in the mouse delayed-response preparation, grounded as an active participant in reciprocal thalamocortical maintenance of preparatory activity in this task rather than motor thalamus generally across behaviors or species.",
       "evidence_nodes": [
-        "thalamic_selective_persistent_delay_activity",
         "thalamus_necessary_for_alm_preparation_activity",
-        "cortical_circuits_alone_insufficient",
+        "thalamic_selective_persistent_delay_activity",
+        "thalamus_photoinhibition_collapse_alm_activity",
         "alm_major_source_to_higher_order_thalamus",
-        "thalamus_required_for_motor_preparation",
-        "thalamus_is_key_circuit_node_in_motor_preparation",
-        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
-        "motor_thalamus_receives_motor_cortex_feedback"
+        "motor_thalamus_receives_motor_cortex_feedback",
+        "motor_thalamus_considered_relay"
       ],
-      "olog_label": "an ALM-linked motor thalamus"
+      "olog_label": "an ALM-linked motor thalamic circuit"
     },
     {
       "entity_id": "ent_cortical_state",
-      "name": "ALM cortical preparatory state",
-      "description": "The ALM-related cortical preparatory state measured during delay-period movement preparation, including membrane potential, firing, and selectivity changes, rather than cortical state broadly across cortex.",
+      "name": "cortical state",
+      "description": "ALM preparatory cortical state in the mouse delayed-response task, not cortical state broadly across cortex.",
       "evidence_nodes": [
-        "thal_alm_powerful_driving_influence",
-        "thal_alm_major_driver_of_alm_neurons",
         "thalamus_photoinhibition_collapse_alm_activity",
-        "remaining_neurons_lost_selectivity",
-        "thal_alm_photoinhibition_hyperpolarizes_alm"
+        "thal_alm_photoinhibition_hyperpolarizes_alm",
+        "thal_alm_major_driver_of_alm_neurons",
+        "thal_alm_powerful_driving_influence"
       ],
-      "olog_label": "an ALM cortical preparatory state"
+      "olog_label": "an ALM preparatory cortical state"
     },
     {
       "entity_id": "ent_persistent_recurrent_interactions",
-      "name": "reciprocal thalamocortical interactions",
-      "description": "A circuit-level reciprocal thalamocortical interaction construct for the tested ALM preparatory task, inferred from one-sided perturbation plus reciprocal anatomy, background, and cross-paper architecture rather than resolved at synaptic or nonlinear implementation level; residual local cortical contribution remains unresolved.",
+      "name": "persistent recurrent interactions",
+      "description": "Reciprocal thalamocortical interactions required for ALM preparatory maintenance in the studied mouse task; exact synaptic architecture, cell types, sufficiency, and nonlinear implementation remain unresolved.",
       "evidence_nodes": [
-        "cortical_circuits_alone_insufficient",
         "persistent_activity_requires_reciprocal_excitation",
         "persistent_activity_requires_thalamic_excitation_and_vice_versa",
         "motor_thalamus_receives_motor_cortex_feedback",
         "direct_cortex_thalamus_loop",
-        "focus_on_recurrent_system"
+        "cortical_circuits_alone_insufficient"
       ],
       "olog_label": "a reciprocal thalamocortical interaction"
     },
     {
       "entity_id": "ent_preparatory_activity",
-      "name": "delay-period preparatory activity",
-      "description": "Delay-period movement-selective preparatory activity in ALM/VM-VAL-related tasks, as directly grounded in the mouse delayed-response paradigm.",
+      "name": "preparatory activity",
+      "description": "Delay-period ALM-related preparatory activity in the mouse delayed-response task.",
       "evidence_nodes": [
-        "alm_persistent_preparatory_activity",
-        "alm_direction_selective_preparatory_activity",
-        "movement_selectivity_emerges_and_increases",
+        "thalamus_necessary_for_alm_preparation_activity",
+        "thalamus_photoinhibition_collapse_alm_activity",
         "thalamic_selective_persistent_delay_activity",
-        "preparatory_activity_criteria",
-        "error_trials_reflect_future_movement",
-        "preparatory_activity_signature"
+        "delay_epoch_memory_and_planning"
       ],
-      "olog_label": "a delay-period preparatory activity"
+      "olog_label": "a delay-period ALM preparatory activity"
+    },
+    {
+      "entity_id": "ent_passive_relay_station",
+      "name": "passive relay station",
+      "description": "A cited conventional background view of motor thalamic function, not a supported description of the studied ALM preparation.",
+      "evidence_nodes": [
+        "motor_thalamus_considered_relay",
+        "thalamic_selective_persistent_delay_activity",
+        "cortical_circuits_alone_insufficient"
+      ],
+      "olog_label": "a passive relay station"
     },
     {
       "entity_id": "ent_cortex",
-      "name": "ALM or related motor cortex",
-      "description": "The cortical partner in the reciprocal loop, grounded most directly as ALM in mouse, with broader background support for related motor cortex.",
+      "name": "cortex",
+      "description": "The cortical partner in the supported reciprocal loop, centered on ALM rather than cortex broadly.",
       "evidence_nodes": [
-        "cortical_circuits_alone_insufficient",
         "motor_thalamus_receives_motor_cortex_feedback",
         "alm_major_source_to_higher_order_thalamus",
-        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
         "direct_cortex_thalamus_loop",
-        "focus_on_recurrent_system"
+        "cortical_circuits_alone_insufficient"
       ],
-      "olog_label": "an ALM or related motor cortex"
+      "olog_label": "an ALM-centered cortex"
     },
     {
       "entity_id": "ent_motor_preparation",
-      "name": "delayed-response motor preparation",
-      "description": "Motor preparation in delayed-response movement-planning contexts, especially mouse ALM-related preparation.",
+      "name": "motor preparation",
+      "description": "Motor preparation in the studied mouse ALM delayed-response task.",
       "evidence_nodes": [
         "thalamus_required_for_motor_preparation",
         "thalamus_necessary_for_alm_preparation_activity",
         "alm_and_thal_alm_contribute_to_motor_preparation",
-        "thalamus_is_key_circuit_node_in_motor_preparation",
-        "distributed_network_supports_motor_planning",
-        "motor_planning_studies_probe_persistent_states"
+        "thalamus_is_key_circuit_node_in_motor_preparation"
       ],
-      "olog_label": "a delayed-response motor preparation"
+      "olog_label": "a motor preparation in the mouse ALM delayed-response task"
     },
     {
-      "entity_id": "ent_passive_relay_station",
-      "name": "passive relay view",
-      "description": "A contrasted background view in the literature that motor thalamus merely relays signals, included as a background characterization rather than a supported truth claim about the tested ALM circuit.",
+      "entity_id": "ent_short_term_memory",
+      "name": "short-term memory",
+      "description": "Motor-planning-related prospective short-term memory in the ALM task, not short-term memory broadly across domains.",
       "evidence_nodes": [
+        "motor_planning_as_short_term_memory",
+        "motor_preparation_particular_short_term_memory",
+        "short_term_memory_internal_spike_rates",
+        "stm_persistent_spike_rate_changes",
+        "cortical_circuits_alone_insufficient"
+      ],
+      "olog_label": "a motor-planning-related short-term memory"
+    },
+    {
+      "entity_id": "ent_temporal_bridging",
+      "name": "temporal bridging",
+      "description": "Bridging of the delay period in ALM preparatory activity, with extension to sequence-transition temporal bridging remaining model-based.",
+      "evidence_nodes": [
+        "cortical_circuits_alone_insufficient",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "thalamic_selective_persistent_delay_activity",
+        "preparatory_loops_mediate_transitions",
+        "preparatory_thalamocortical_network_supports_transitions",
+        "alm_recurrent_circuits_maintain_activity",
         "motor_thalamus_considered_relay"
       ],
-      "olog_label": "a passive relay view"
-    },
-    {
-      "entity_id": "ent_central_thalamus",
-      "name": "clinical central thalamic target region",
-      "description": "The clinical target region spanning central lateral and adjacent paralaminar and centromedian-parafascicular regions, rather than a sharply isolated nucleus.",
-      "evidence_nodes": [
-        "central_thalamic_dbs_behavioral_responsiveness",
-        "bilateral_central_thalamus_dbs_implantation",
-        "dbs_implantation_targeting_thalamic_regions",
-        "electrode_contacts_positioned_central_thalamic_regions",
-        "midline_thalamic_nuclei",
-        "surrounding_thalamic_neuron_contributions_cannot_be_excluded"
-      ],
-      "olog_label": "a clinical central thalamic target region"
+      "olog_label": "a temporal bridging of a delay period"
     },
     {
       "entity_id": "ent_targeted_deep_brain_stimulation",
-      "name": "targeted central thalamic DBS",
-      "description": "The bilateral central thalamic deep brain stimulation intervention implemented in a defined clinical protocol in one patient.",
+      "name": "targeted deep-brain stimulation",
+      "description": "Bilateral central thalamic DBS delivered in one selected chronic minimally conscious patient.",
       "evidence_nodes": [
-        "central_thalamus_dbs_study",
-        "dbs_implantation_central_thalamus_patient",
-        "dbs_implantation_targeting_thalamic_regions",
         "bilateral_central_thalamus_dbs_implantation",
-        "deep_brain_electrical_stimulation_administered",
-        "double_blinded_crossover_phase"
+        "dbs_implantation_central_thalamus_patient",
+        "dbs_implantation_targeting_thalamic_regions"
       ],
-      "olog_label": "a targeted central thalamic DBS"
+      "olog_label": "a bilateral central thalamic DBS intervention"
     },
     {
       "entity_id": "ent_goal_directed_behavior",
-      "name": "improved behavioral responsiveness and some purposeful behaviors",
-      "description": "Improved behavioral responsiveness and some purposeful or cognitively mediated behaviors in one patient, rather than broad restoration of goal-directed behavior; acute arousal changes, lack of object-naming improvement, and absence of fully executed movement sequences require keeping the construct modest.",
+      "name": "goal-directed behavior",
+      "description": "Improved responsiveness and some functional behaviors in one DBS-treated patient during DBS-on periods, without evidence of fully executed movement sequences.",
       "evidence_nodes": [
         "dbs_modulates_behavioural_responsiveness",
         "behaviours_increased_when_dbs_on",
         "dbs_improved_functional_limb_sequences",
         "dbs_improved_chewing_swallowing",
-        "recovered_consistent_meaningful_interaction",
-        "restoration_of_communication_active_role",
-        "stimulation_produced_acute_arousal_changes",
-        "no_fully_executed_movement_sequences",
-        "no_difference_object_naming"
+        "logistic_regression_links_improvement_to_stimulation",
+        "dbs_evaluation_not_blinded",
+        "generalizability_unknown",
+        "no_fully_executed_movement_sequences"
       ],
-      "olog_label": "an improved behavioral responsiveness and some purposeful behavior"
+      "olog_label": "a DBS-associated improvement in responsiveness and functional behavior"
     },
     {
-      "entity_id": "ent_short_term_memory",
-      "name": "motor-planning short-term memory",
-      "description": "Short-term-memory-like maintenance specifically in motor planning or preparation, not short-term memory broadly across domains.",
+      "entity_id": "ent_cortical_dynamics",
+      "name": "cortical dynamics",
+      "description": "A construct grounded mainly by simulation/model work and only indirectly suggested in the clinical DBS case, where direct cortical-dynamics reorganization was not measured.",
       "evidence_nodes": [
-        "motor_preparation_particular_short_term_memory",
-        "motor_planning_as_short_term_memory",
-        "short_term_memory_internal_spike_rates",
-        "stm_persistent_spike_rate_changes",
-        "cortical_circuits_alone_insufficient",
-        "cortical_thalamic_network_persistent_activity"
+        "disinhibited_thalamic_neurons_control_cortical_dynamics",
+        "preparatory_thalamocortical_network_supports_transitions",
+        "frontocentral_cortical_activations_support_localization",
+        "electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions",
+        "surrounding_thalamic_neuron_contributions_cannot_be_excluded"
       ],
-      "olog_label": "a motor-planning short-term memory"
+      "olog_label": "a cortical dynamics pattern"
     },
     {
       "entity_id": "ent_patients_with_severe_disorders_of_consciousness",
-      "name": "one chronic upper-end minimally conscious state patient",
-      "description": "The grounded clinical population: one chronic upper-end minimally conscious state patient with preserved structure and intermittent command following, not severe disorders of consciousness broadly.",
+      "name": "patients with severe disorders of consciousness",
+      "description": "A broader population label retained mainly as a non-generalization boundary; the corpus directly concerns one chronic minimally conscious patient, not this population broadly.",
       "evidence_nodes": [
-        "mcs_patient_enrolled_central_thalamic_dbs_trial",
-        "central_thalamus_dbs_study",
-        "patient_selection_chronic_mcs_with_preserved_structure",
-        "study_focus_plateaued_upper_mcs_patients",
-        "patient_remained_mcs_after_tbi",
-        "patient_mcs_status",
+        "central_thalamic_dbs_behavioral_responsiveness",
         "generalizability_unknown",
-        "characteristics_not_shared_by_all_mcs"
+        "dbs_implantation_central_thalamus_patient",
+        "dbs_modulates_behavioural_responsiveness"
       ],
-      "olog_label": "a chronic upper-end minimally conscious state patient"
+      "olog_label": "a patient with a severe disorder of consciousness"
+    },
+    {
+      "entity_id": "ent_sequence_initiation",
+      "name": "sequence initiation",
+      "description": "Initiation of behavioral or neural sequences, grounded mainly by thalamocortical sequence models rather than direct in vivo tests in the core ALM preparation.",
+      "evidence_nodes": [
+        "preparatory_loops_mediate_transitions",
+        "preparatory_thalamocortical_network_supports_transitions",
+        "segregated_thalamic_units_enable_flexible_sequences",
+        "developed_thalamocortical_loop_model"
+      ],
+      "olog_label": "a sequence initiation"
+    },
+    {
+      "entity_id": "ent_goal_directed_sequences",
+      "name": "goal-directed sequences",
+      "description": "A model-supported construct rather than an empirically established in vivo phenomenon in this corpus; the human DBS paper does not show fully executed movement sequences.",
+      "evidence_nodes": [
+        "preparatory_loops_mediate_transitions",
+        "preparatory_thalamocortical_network_supports_transitions",
+        "segregated_thalamic_units_enable_flexible_sequences",
+        "developed_thalamocortical_loop_model",
+        "no_fully_executed_movement_sequences"
+      ],
+      "olog_label": "a goal-directed sequence"
     }
   ],
   "relationships": [
     {
       "relationship_id": "rel_1",
       "subject": "ent_motor_thalamus",
-      "predicate": "acts as a major active driver of",
+      "predicate": "functions as an active driver of",
       "object": "ent_cortical_state",
-      "mechanism": "In mouse ALM delayed-response preparation, ALM-linked motor thalamus exerts a strong, rapid, and necessary influence on ALM preparatory state. Whole-cell and silencing evidence support strong excitatory drive, while latency and comparator evidence support a direct thalamus-to-ALM influence for the observed short-latency effect that does not require an M1 relay. The claim remains task- and circuit-scoped, and 'major active driver' is an inference rather than projection-specific proof of dominance.",
+      "mechanism": "In the mouse ALM delayed-response task, thalamic silencing rapidly removes excitatory support to ALM, hyperpolarizes ALM neurons, and collapses ALM preparatory state, supporting active driving of this specific cortical state rather than cortical state broadly.",
       "qualifier": "contested",
       "supporting_nodes": [
-        "thalamus_necessary_for_alm_preparation_activity",
-        "thal_alm_powerful_driving_influence",
         "thalamus_photoinhibition_collapse_alm_activity",
-        "remaining_neurons_lost_selectivity",
-        "thal_alm_major_driver_of_alm_neurons",
-        "thalamus_to_alm_delay",
-        "latency_components_explain_measured_latency",
         "thal_alm_photoinhibition_hyperpolarizes_alm",
-        "photoinhibition_indirectly_reduced_alm_neuron_activity",
         "hyperpolarization_due_to_reduced_excitation",
-        "thal_alm_drives_alm_directly",
-        "m1_photoinhibition_effect_on_alm",
-        "thalamus_m1_alm_latency_claim",
-        "thalm1alm_pathway_cannot_explain_alm_vm_changes"
+        "thal_alm_major_driver_of_alm_neurons",
+        "thalamic_selective_persistent_delay_activity"
       ],
       "contradicting_nodes": [
         "motor_thalamus_considered_relay"
       ],
-      "rationale": "Accepted in narrowed form as a strong task-scoped driver inference grounded by whole-cell, silencing, selectivity, and latency evidence, with the direct-pathway component limited to the measured early effect rather than all thalamocortical influence.",
+      "rationale": "Direct perturbation and whole-cell evidence support an active-driver role for ALM preparatory cortical state in the studied mouse task, but not cortical state broadly across cortex or tasks.",
       "confidence": 7,
-      "confidence_reason": "Strong convergent evidence supports a rapid and necessary thalamic influence on ALM preparatory state, but 'major active driver' and the direct-pathway component remain inferential rather than projection-specific proof.",
+      "confidence_reason": "Strong but scope-limited support from short-latency collapse, hyperpolarization, and reduced-excitation evidence in ALM; broader cortical-state generalization is not tested.",
       "mechanism_steps": [
         {
           "subject": "ent_motor_thalamus",
-          "predicate": "reciprocally interacts with",
+          "predicate": "supports",
           "object": "ent_cortex",
           "evidence_nodes": [
             "motor_thalamus_receives_motor_cortex_feedback",
-            "direct_cortex_thalamus_loop",
-            "persistent_activity_requires_thalamic_excitation_and_vice_versa",
-            "alm_drives_thalamus"
+            "alm_major_source_to_higher_order_thalamus",
+            "direct_cortex_thalamus_loop"
           ]
         },
         {
@@ -557,9 +834,8 @@
           "object": "ent_cortical_state",
           "evidence_nodes": [
             "thalamus_photoinhibition_collapse_alm_activity",
-            "thal_alm_major_driver_of_alm_neurons",
-            "remaining_neurons_lost_selectivity",
-            "thalamus_to_alm_delay"
+            "thal_alm_photoinhibition_hyperpolarizes_alm",
+            "thal_alm_major_driver_of_alm_neurons"
           ]
         }
       ],
@@ -569,49 +845,48 @@
     {
       "relationship_id": "rel_3",
       "subject": "ent_motor_thalamus",
-      "predicate": "is required through reciprocal interactions to maintain",
+      "predicate": "provides necessary persistent recurrent interactions for maintaining",
       "object": "ent_preparatory_activity",
-      "mechanism": "ALM-linked motor thalamus is required to maintain preparatory activity in mouse ALM delayed-response preparation, and reciprocal thalamocortical interactions are supported as the circuit-level architecture through which maintenance occurs. The direct evidence strongly shows thalamic necessity, whereas the reciprocal component is inferred from one-sided perturbation, corticothalamic feedback, and cross-paper loop architecture rather than symmetric in vivo causal dissection of both directions. Synaptic or nonlinear implementation and residual local cortical contribution remain unresolved.",
+      "mechanism": "Within the mouse ALM delayed-response preparation, maintaining preparatory activity requires reciprocal ALM-thalamic excitation; thalamic silencing rapidly reduces excitatory drive to ALM, hyperpolarizes ALM neurons, prevents spiking, and collapses delay-period spiking and selectivity. Exact synaptic implementation, cell types, sufficiency, and nonlinear architecture remain unresolved.",
       "qualifier": "contested",
       "supporting_nodes": [
-        "cortical_circuits_alone_insufficient",
         "thalamus_necessary_for_alm_preparation_activity",
-        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
-        "persistent_activity_requires_reciprocal_excitation",
-        "motor_thalamus_receives_motor_cortex_feedback",
-        "direct_cortex_thalamus_loop",
         "thalamus_photoinhibition_collapse_alm_activity",
-        "photoinhibition_abolished_thal_alm_activity",
         "photoinhibition_indirectly_reduced_alm_neuron_activity",
-        "focus_on_recurrent_system"
+        "thal_alm_photoinhibition_hyperpolarizes_alm",
+        "hyperpolarization_due_to_reduced_excitation",
+        "persistent_activity_requires_reciprocal_excitation",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "motor_thalamus_receives_motor_cortex_feedback",
+        "alm_major_source_to_higher_order_thalamus",
+        "alm_to_snr_not_early_phase_vm_val_inhibition"
       ],
       "contradicting_nodes": [
         "motor_thalamus_considered_relay"
       ],
-      "rationale": "Accepted with narrower mechanistic wording that separates strong direct evidence for thalamic necessity from more inferential support for reciprocal loop architecture as the maintenance mechanism.",
-      "confidence": 7,
-      "confidence_reason": "Thalamic necessity for maintaining ALM preparatory activity is directly and strongly supported, but the reciprocal-interaction mechanism is supported mainly at circuit level from architecture and cross-paper links rather than bidirectional causal isolation.",
+      "rationale": "This is the strongest supported relationship in the graph when explicitly narrowed to necessity of reciprocal thalamocortical maintenance in the mouse ALM delayed-response task. The evidence does not establish sufficiency or resolve exact circuit implementation.",
+      "confidence": 8,
+      "confidence_reason": "Convergent direct perturbation, whole-cell, and reciprocal-dependence evidence strongly support task-specific necessity, though implementation details remain unresolved.",
       "mechanism_steps": [
         {
           "subject": "ent_motor_thalamus",
-          "predicate": "interacts with",
-          "object": "ent_persistent_recurrent_interactions",
+          "predicate": "supports",
+          "object": "ent_cortex",
           "evidence_nodes": [
-            "cortical_circuits_alone_insufficient",
-            "persistent_activity_requires_reciprocal_excitation",
             "motor_thalamus_receives_motor_cortex_feedback",
+            "alm_major_source_to_higher_order_thalamus",
             "direct_cortex_thalamus_loop"
           ]
         },
         {
-          "subject": "ent_persistent_recurrent_interactions",
-          "predicate": "maintain",
+          "subject": "ent_cortex",
+          "predicate": "maintains",
           "object": "ent_preparatory_activity",
           "evidence_nodes": [
             "thalamus_photoinhibition_collapse_alm_activity",
-            "photoinhibition_abolished_thal_alm_activity",
             "photoinhibition_indirectly_reduced_alm_neuron_activity",
-            "cortical_circuits_alone_insufficient"
+            "thal_alm_photoinhibition_hyperpolarizes_alm",
+            "hyperpolarization_due_to_reduced_excitation"
           ]
         }
       ],
@@ -623,40 +898,38 @@
       "subject": "ent_motor_thalamus",
       "predicate": "is not merely",
       "object": "ent_passive_relay_station",
-      "mechanism": "Within the tested ALM-related preparation circuit, selective persistent thalamic delay activity, reciprocal dependence with cortex, and behavioral relevance contradict a purely passive relay characterization. This conclusion is scoped to the tested circuit and does not generalize across all motor thalamic nuclei, tasks, or species.",
-      "qualifier": "established",
+      "mechanism": "In the ALM-linked motor-preparation context, selective persistent thalamic delay activity, causal necessity, reciprocal dependence, and non-uniform effects weigh against a purely passive relay interpretation.",
+      "qualifier": "proposed",
       "supporting_nodes": [
         "thalamic_selective_persistent_delay_activity",
-        "cortical_circuits_alone_insufficient",
-        "thalamus_required_for_motor_preparation",
         "thalamus_necessary_for_alm_preparation_activity",
+        "thalamus_photoinhibition_collapse_alm_activity",
         "persistent_activity_requires_thalamic_excitation_and_vice_versa",
-        "alm_drives_thalamus",
-        "alm_major_source_to_higher_order_thalamus",
-        "motor_thalamus_receives_motor_cortex_feedback"
+        "motor_thalamus_receives_motor_cortex_feedback",
+        "direct_cortex_thalamus_loop",
+        "not_uniform_additive_drive"
       ],
       "contradicting_nodes": [
         "motor_thalamus_considered_relay"
       ],
-      "rationale": "Direct mouse-circuit evidence outweighs the relay-only background characterization for this scoped preparation circuit.",
-      "confidence": 8,
-      "confidence_reason": "Persistent thalamic selectivity, reciprocal dependence, and behavioral relevance provide strong circuit-specific evidence against a merely passive relay role; the contrary node is only background from another context.",
+      "rationale": "The passive-relay characterization is supported only as a background conventional view, whereas direct ALM-task evidence supports rejecting a purely relay-only role in this specific preparation.",
+      "confidence": 7,
+      "confidence_reason": "Strong context-specific support from delay activity, necessity, and reciprocal dependence, but the claim must remain limited to the ALM-linked preparation.",
       "mechanism_steps": [],
       "functional": false,
       "resolution": {
-        "round": 3,
+        "round": 4,
         "contradicting_nodes": [
           "motor_thalamus_considered_relay"
         ],
         "path": [
           "ent_motor_thalamus>ent_passive_relay_station"
         ],
-        "resolution": "Within the ALM-related preparation circuit, the background relay-only characterization does not prevail; direct evidence for selective persistent thalamic activity, reciprocal dependence, and behavioral relevance supports a scoped non-relay conclusion.",
+        "resolution": "The passive-relay characterization is retained only as a background contrast and is overridden, within the ALM-linked motor-preparation context, by direct evidence for selective delay activity, reciprocal dependence, and causal thalamic influence on ALM.",
         "evidence": [
           "thalamic_selective_persistent_delay_activity",
-          "cortical_circuits_alone_insufficient",
-          "thalamus_required_for_motor_preparation",
           "thalamus_necessary_for_alm_preparation_activity",
+          "persistent_activity_requires_thalamic_excitation_and_vice_versa",
           "motor_thalamus_considered_relay"
         ]
       }
@@ -666,40 +939,35 @@
       "subject": "ent_persistent_recurrent_interactions",
       "predicate": "are required for",
       "object": "ent_motor_preparation",
-      "mechanism": "Recurrent thalamocortical interactions are required for motor preparation most directly in mouse ALM delayed-response preparation. This requirement is strongest as evidence for thalamic participation necessity plus reciprocal-loop architecture, not as a fully specified sole mechanism. Broader mammalian delayed-response movement-planning relevance is suggested by review and cross-paper framing rather than directly established.",
-      "qualifier": "proposed",
+      "mechanism": "In the mouse ALM delayed-response task, reciprocal cortex-thalamus excitation is required to sustain preparatory activity that underlies task-specific motor preparation.",
+      "qualifier": "established",
       "supporting_nodes": [
         "thalamus_necessary_for_alm_preparation_activity",
-        "cortical_circuits_alone_insufficient",
         "thalamus_required_for_motor_preparation",
-        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "cortical_circuits_alone_insufficient",
         "persistent_activity_requires_reciprocal_excitation",
-        "direct_cortex_thalamus_loop",
-        "thalamus_is_key_circuit_node_in_motor_preparation",
-        "distributed_network_supports_motor_planning"
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa"
       ],
       "contradicting_nodes": [],
-      "rationale": "Accepted with scope and mechanism qualification to keep the strongest direct support in the mouse ALM delayed-response task while retaining only review-framed broader relevance.",
-      "confidence": 6,
-      "confidence_reason": "Direct support is strongest in the base mouse task; the recurrent-architecture wording and broader mammalian movement-planning scope are more inferential.",
+      "rationale": "Direct perturbation evidence strongly supports this narrowed relationship for ALM-related motor preparation in the mouse delayed-response task only.",
+      "confidence": 8,
+      "confidence_reason": "This is among the strongest directly supported task-specific relationships in the corpus.",
       "mechanism_steps": [
         {
           "subject": "ent_persistent_recurrent_interactions",
-          "predicate": "maintain",
-          "object": "ent_preparatory_activity",
+          "predicate": "depend on",
+          "object": "ent_motor_thalamus",
           "evidence_nodes": [
-            "cortical_circuits_alone_insufficient",
-            "persistent_activity_requires_reciprocal_excitation",
-            "thalamus_photoinhibition_collapse_alm_activity"
+            "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+            "thalamus_is_key_circuit_node_in_motor_preparation"
           ]
         },
         {
-          "subject": "ent_preparatory_activity",
+          "subject": "ent_motor_thalamus",
           "predicate": "supports",
           "object": "ent_motor_preparation",
           "evidence_nodes": [
             "thalamus_required_for_motor_preparation",
-            "thalamus_necessary_for_alm_preparation_activity",
             "alm_and_thal_alm_contribute_to_motor_preparation"
           ]
         }
@@ -712,7 +980,7 @@
       "subject": "ent_persistent_recurrent_interactions",
       "predicate": "are required for",
       "object": "ent_short_term_memory",
-      "mechanism": "This is supported only in the narrowed sense that recurrent thalamocortical interactions are required for short-term-memory-like maintenance within motor planning or preparation framing. The direct data are on preparatory maintenance in a motor task; the short-term-memory extension is conceptual and review-linked rather than a direct cross-domain causal demonstration.",
+      "mechanism": "This relation is supported only as an interpretive extension: ALM motor preparation is treated as a prospective short-term-memory instance whose delay-period maintenance depends on reciprocal thalamocortical interactions.",
       "qualifier": "speculative",
       "supporting_nodes": [
         "motor_planning_as_short_term_memory",
@@ -721,32 +989,77 @@
         "stm_persistent_spike_rate_changes",
         "cortical_circuits_alone_insufficient",
         "persistent_activity_requires_reciprocal_excitation",
-        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
-        "direct_cortex_thalamus_loop"
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa"
       ],
       "contradicting_nodes": [],
-      "rationale": "Accepted only with explicit narrowing to motor-planning short-term-memory-like maintenance.",
+      "rationale": "The corpus supports this only as a task-specific interpretive mapping from ALM motor preparation to prospective short-term memory, not as a broad short-term-memory claim.",
       "confidence": 4,
-      "confidence_reason": "The evidence is mostly conceptual and cross-paper outside the direct motor-preparation data, so support remains weak and tightly scoped.",
+      "confidence_reason": "Evidence supports the interpretation, but no direct non-motor short-term-memory test is present.",
       "mechanism_steps": [
         {
           "subject": "ent_persistent_recurrent_interactions",
-          "predicate": "support",
-          "object": "ent_motor_preparation",
+          "predicate": "depend on",
+          "object": "ent_motor_thalamus",
           "evidence_nodes": [
-            "cortical_circuits_alone_insufficient",
-            "persistent_activity_requires_reciprocal_excitation",
+            "persistent_activity_requires_thalamic_excitation_and_vice_versa",
             "direct_cortex_thalamus_loop"
           ]
         },
         {
-          "subject": "ent_motor_preparation",
-          "predicate": "is framed as",
+          "subject": "ent_motor_thalamus",
+          "predicate": "supports",
           "object": "ent_short_term_memory",
           "evidence_nodes": [
-            "motor_planning_as_short_term_memory",
             "motor_preparation_particular_short_term_memory",
-            "stm_persistent_spike_rate_changes"
+            "motor_planning_as_short_term_memory",
+            "cortical_circuits_alone_insufficient"
+          ]
+        }
+      ],
+      "functional": false,
+      "resolution": null
+    },
+    {
+      "relationship_id": "rel_10",
+      "subject": "ent_persistent_recurrent_interactions",
+      "predicate": "are required for",
+      "object": "ent_temporal_bridging",
+      "mechanism": "Direct support is for bridging the delay period in ALM motor preparation by sustained reciprocal thalamocortical activity; extension to sequence-transition temporal bridging is model-based here.",
+      "qualifier": "contested",
+      "supporting_nodes": [
+        "cortical_circuits_alone_insufficient",
+        "persistent_activity_requires_reciprocal_excitation",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "thalamic_selective_persistent_delay_activity",
+        "preparatory_loops_mediate_transitions",
+        "preparatory_thalamocortical_network_supports_transitions"
+      ],
+      "contradicting_nodes": [
+        "alm_recurrent_circuits_maintain_activity",
+        "motor_thalamus_considered_relay"
+      ],
+      "rationale": "The relation is supported for delay bridging in ALM preparation and only qualified, model-based for sequence-transition bridging.",
+      "confidence": 4,
+      "confidence_reason": "Mixed basis: direct support for delay bridging, broader sequence-transition extension only from simulations and interpretation.",
+      "mechanism_steps": [
+        {
+          "subject": "ent_persistent_recurrent_interactions",
+          "predicate": "maintain",
+          "object": "ent_preparatory_activity",
+          "evidence_nodes": [
+            "persistent_activity_requires_reciprocal_excitation",
+            "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+            "thalamic_selective_persistent_delay_activity"
+          ]
+        },
+        {
+          "subject": "ent_preparatory_activity",
+          "predicate": "bridges",
+          "object": "ent_temporal_bridging",
+          "evidence_nodes": [
+            "cortical_circuits_alone_insufficient",
+            "preparatory_loops_mediate_transitions",
+            "preparatory_thalamocortical_network_supports_transitions"
           ]
         }
       ],
@@ -758,78 +1071,179 @@
       "subject": "ent_targeted_deep_brain_stimulation",
       "predicate": "was associated with improved",
       "object": "ent_goal_directed_behavior",
-      "mechanism": "In one chronic upper-end minimally conscious state patient, targeted central thalamic DBS was associated with improved behavioral responsiveness and some purposeful behaviors. The evidence supports within-patient modulation and association, not restoration, broad goal-directed recovery, or demonstrated causal recovery. Single-case design, incomplete blinding for all evaluations, arousal confounding, and mixed behavioral outcomes limit stronger interpretation.",
-      "qualifier": "contested",
+      "mechanism": "In one chronic minimally conscious patient, bilateral central thalamic DBS was associated with increased behavioral responsiveness and some functional behaviors during DBS-on periods; stronger causal, restorative, or generalizable claims are not warranted.",
+      "qualifier": "speculative",
       "supporting_nodes": [
         "dbs_modulates_behavioural_responsiveness",
         "behaviours_increased_when_dbs_on",
-        "logistic_regression_links_improvement_to_stimulation",
         "dbs_improved_functional_limb_sequences",
         "dbs_improved_chewing_swallowing",
-        "dbs_on_increased_max_arousal_scores",
-        "central_thalamic_dbs_behavioral_responsiveness"
+        "logistic_regression_links_improvement_to_stimulation",
+        "c_term_improves_model_fit"
       ],
       "contradicting_nodes": [
-        "generalizability_unknown",
-        "characteristics_not_shared_by_all_mcs",
-        "stimulation_produced_acute_arousal_changes",
-        "no_fully_executed_movement_sequences",
-        "dbs_evaluation_not_blinded"
+        "dbs_evaluation_not_blinded",
+        "generalizability_unknown"
       ],
-      "rationale": "Accepted only as a within-patient association/modulation claim and explicitly not as demonstrated causal behavioral recovery.",
-      "confidence": 6,
-      "confidence_reason": "Within-patient DBS-behavior association is reasonably supported by crossover-style observations and statistical linkage, but single-case design, incomplete blinding, arousal confounding, and mixed outcomes keep confidence moderate.",
+      "rationale": "The evidence supports only a narrow single-case association during DBS-on periods, with incomplete blinding, n=1, ongoing rehabilitation, and uncertain target specificity limiting stronger claims.",
+      "confidence": 4,
+      "confidence_reason": "Within-subject association exists, but single-case design and methodological limitations cap strength.",
       "mechanism_steps": [],
       "functional": false,
-      "resolution": null
+      "resolution": {
+        "round": 4,
+        "contradicting_nodes": [
+          "dbs_evaluation_not_blinded",
+          "generalizability_unknown"
+        ],
+        "path": [
+          "ent_targeted_deep_brain_stimulation>ent_goal_directed_behavior"
+        ],
+        "resolution": "Broader causal-recovery and therapeutic readings of DBS are rejected in favor of a narrow single-case association with improved responsiveness and some functional behaviors during DBS-on periods.",
+        "evidence": [
+          "dbs_modulates_behavioural_responsiveness",
+          "behaviours_increased_when_dbs_on",
+          "dbs_evaluation_not_blinded",
+          "generalizability_unknown"
+        ]
+      }
     },
     {
       "relationship_id": "rel_11",
-      "subject": "ent_targeted_deep_brain_stimulation",
-      "predicate": "was applied to",
-      "object": "ent_central_thalamus",
-      "mechanism": "DBS was applied to a defined central thalamic target region, with explicit caveat that surrounding-thalamus contributions cannot be excluded. The evidence grounds regional targeting rather than nucleus-level precision.",
-      "qualifier": "proposed",
+      "subject": "ent_goal_directed_behavior",
+      "predicate": "was observed in",
+      "object": "ent_patients_with_severe_disorders_of_consciousness",
+      "mechanism": "Observed improved responsiveness and some functional behaviors are grounded only in one chronic minimally conscious patient; this relationship is retained chiefly to express the non-generalization boundary around the broader population label.",
+      "qualifier": "contested",
       "supporting_nodes": [
-        "central_thalamus_dbs_study",
-        "dbs_implantation_targeting_thalamic_regions",
-        "bilateral_central_thalamus_dbs_implantation",
-        "electrode_contacts_positioned_central_thalamic_regions"
+        "dbs_modulates_behavioural_responsiveness",
+        "central_thalamic_dbs_behavioral_responsiveness",
+        "dbs_implantation_central_thalamus_patient"
       ],
       "contradicting_nodes": [
-        "surrounding_thalamic_neuron_contributions_cannot_be_excluded"
+        "generalizability_unknown"
       ],
-      "rationale": "Implantation and contact-position evidence support regional targeting despite explicit uncertainty about precise spread.",
-      "confidence": 7,
-      "confidence_reason": "Direct anatomical targeting evidence is solid for a defined region, but surrounding-thalamus contributions prevent nucleus-level precision.",
+      "rationale": "As a population-level statement this overgeneralizes from one case; it is retained only in weakened form to mark that the broader population label is a boundary, not an established generalization.",
+      "confidence": 3,
+      "confidence_reason": "The corpus directly concerns one patient, so any broader-population reading is weak and mainly serves as a non-generalization limit.",
       "mechanism_steps": [],
       "functional": false,
       "resolution": null
     },
     {
       "relationship_id": "rel_12",
-      "subject": "ent_goal_directed_behavior",
-      "predicate": "was observed in",
-      "object": "ent_patients_with_severe_disorders_of_consciousness",
-      "mechanism": "The observed behavioral gains are supported only as within-patient observations in the single studied chronic upper-end minimally conscious state patient; contradiction nodes limit generalization beyond that patient rather than the fact of observation in that patient.",
-      "qualifier": "contested",
+      "subject": "ent_cortex",
+      "predicate": "includes indirect evidence for",
+      "object": "ent_cortical_dynamics",
+      "mechanism": "Cortex is linked here by indirect evidence consistent with cortical engagement in the DBS case and by model-based links to cortical dynamics; direct cortical-dynamics reorganization was not measured in the patient.",
+      "qualifier": "speculative",
       "supporting_nodes": [
-        "dbs_modulates_behavioural_responsiveness",
-        "behaviours_increased_when_dbs_on",
-        "central_thalamus_dbs_study",
-        "mcs_patient_enrolled_central_thalamic_dbs_trial",
-        "study_focus_plateaued_upper_mcs_patients",
-        "patient_mcs_status",
-        "patient_selection_chronic_mcs_with_preserved_structure"
+        "frontocentral_cortical_activations_support_localization",
+        "electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions",
+        "disinhibited_thalamic_neurons_control_cortical_dynamics",
+        "preparatory_thalamocortical_network_supports_transitions"
       ],
       "contradicting_nodes": [
-        "generalizability_unknown",
-        "characteristics_not_shared_by_all_mcs"
+        "surrounding_thalamic_neuron_contributions_cannot_be_excluded"
       ],
-      "rationale": "Supported as a within-patient observation only.",
-      "confidence": 6,
-      "confidence_reason": "Direct documentation supports observation in the single patient, while the cited contradictions limit external generalization rather than the observation itself.",
+      "rationale": "This relation is acceptable only in weakened, indirect form: the DBS case suggests cortical engagement indirectly, while cortical-dynamics support otherwise comes mainly from models.",
+      "confidence": 4,
+      "confidence_reason": "Support is indirect and inference-limited, with no direct human cortical-dynamics measurement.",
       "mechanism_steps": [],
+      "functional": false,
+      "resolution": {
+        "round": 4,
+        "contradicting_nodes": [
+          "surrounding_thalamic_neuron_contributions_cannot_be_excluded"
+        ],
+        "path": [
+          "ent_cortex>ent_cortical_dynamics"
+        ],
+        "resolution": "The cortical-engagement component is retained only as indirect evidence consistent with cortical engagement, not as direct evidence of region-specific frontal activation or cortical-dynamics reorganization.",
+        "evidence": [
+          "frontocentral_cortical_activations_support_localization",
+          "recorded_cortical_potentials_evoked_by_dbs",
+          "surrounding_thalamic_neuron_contributions_cannot_be_excluded",
+          "electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions"
+        ]
+      }
+    },
+    {
+      "relationship_id": "rel_2",
+      "subject": "ent_motor_thalamus",
+      "predicate": "functions as an active driver of",
+      "object": "ent_sequence_initiation",
+      "mechanism": "",
+      "qualifier": "contested",
+      "supporting_nodes": [
+        "thalamus_is_key_circuit_node_in_motor_preparation",
+        "thalamus_required_for_motor_preparation",
+        "thalamus_necessary_for_alm_preparation_activity",
+        "thalamic_selective_persistent_delay_activity",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "cortical_circuits_alone_insufficient",
+        "alm_drives_thalamus",
+        "preparatory_thalamocortical_network_supports_transitions",
+        "preparatory_loops_mediate_transitions",
+        "developed_thalamocortical_loop_model",
+        "recurrent_system_role_skilled_motor_sequences",
+        "direct_cortex_thalamus_loop"
+      ],
+      "contradicting_nodes": [
+        "motor_thalamus_considered_relay"
+      ],
+      "rationale": "claim_0",
+      "confidence": 1,
+      "confidence_reason": "No evidence cited against it and none found that tests it. Kept because lack of evidence is not evidence against it.",
+      "mechanism_steps": [],
+      "functional": false,
+      "resolution": null
+    },
+    {
+      "relationship_id": "rel_4",
+      "subject": "ent_motor_thalamus",
+      "predicate": "provides necessary persistent recurrent interactions for maintaining",
+      "object": "ent_goal_directed_sequences",
+      "mechanism": "through persistent recurrent interactions",
+      "qualifier": "contested",
+      "supporting_nodes": [
+        "cortical_circuits_alone_insufficient",
+        "thalamus_necessary_for_alm_preparation_activity",
+        "thalamic_selective_persistent_delay_activity",
+        "thalamus_required_for_motor_preparation",
+        "thalamus_is_key_circuit_node_in_motor_preparation",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "alm_major_source_to_higher_order_thalamus",
+        "direct_cortex_thalamus_loop",
+        "motor_thalamus_receives_motor_cortex_feedback",
+        "focus_on_recurrent_system",
+        "recurrent_system_role_skilled_motor_sequences",
+        "developed_thalamocortical_loop_model",
+        "preparatory_loops_mediate_transitions",
+        "segregated_thalamic_units_enable_flexible_sequences",
+        "motif_dynamics_from_cortex_thalamus_synapses"
+      ],
+      "contradicting_nodes": [
+        "motor_thalamus_considered_relay",
+        "no_fully_executed_movement_sequences"
+      ],
+      "rationale": "claim_0",
+      "confidence": 1,
+      "confidence_reason": "No evidence cited against it and none found that tests it. Kept because lack of evidence is not evidence against it.",
+      "mechanism_steps": [
+        {
+          "subject": "ent_motor_thalamus",
+          "predicate": "provides",
+          "object": "ent_persistent_recurrent_interactions",
+          "evidence_nodes": []
+        },
+        {
+          "subject": "ent_persistent_recurrent_interactions",
+          "predicate": "maintain",
+          "object": "ent_goal_directed_sequences",
+          "evidence_nodes": []
+        }
+      ],
       "functional": false,
       "resolution": null
     }
@@ -837,69 +1251,50 @@
   "constraints": [
     {
       "constraint_id": "con_1",
-      "text": "in one chronic upper-end minimally conscious state patient with preserved structure and intermittent command following",
+      "text": "in one chronic minimally conscious state patient, not generalized to patients with severe disorders of consciousness broadly",
       "applies_to": [
         "rel_6",
-        "rel_12",
-        "ent_patients_with_severe_disorders_of_consciousness"
+        "rel_11",
+        "rel_12"
       ],
       "evidence_nodes": [
-        "mcs_patient_enrolled_central_thalamic_dbs_trial",
-        "patient_selection_chronic_mcs_with_preserved_structure",
-        "study_focus_plateaued_upper_mcs_patients",
-        "patient_mcs_status",
+        "dbs_implantation_central_thalamus_patient",
         "generalizability_unknown",
-        "characteristics_not_shared_by_all_mcs"
+        "dbs_modulates_behavioural_responsiveness"
       ]
     },
     {
       "constraint_id": "con_2",
-      "text": "in mammalian delayed-response movement-planning contexts, with strongest direct evidence from mouse ALM-related preparation",
-      "applies_to": [
-        "rel_8",
-        "rel_9"
-      ],
-      "evidence_nodes": [
-        "thalamus_required_for_motor_preparation",
-        "thalamus_necessary_for_alm_preparation_activity",
-        "distributed_network_supports_motor_planning",
-        "motor_planning_as_short_term_memory",
-        "stm_persistent_spike_rate_changes"
-      ]
-    },
-    {
-      "constraint_id": "con_3",
-      "text": "in mouse ALM delayed-response preparation",
+      "text": "in the mouse ALM-related delayed-response motor-preparation task",
       "applies_to": [
         "rel_1",
         "rel_3",
         "rel_5",
-        "ent_motor_thalamus",
-        "ent_cortical_state",
-        "ent_preparatory_activity"
+        "rel_8",
+        "rel_9",
+        "rel_10"
       ],
       "evidence_nodes": [
-        "thalamus_necessary_for_alm_preparation_activity",
         "thalamus_photoinhibition_collapse_alm_activity",
-        "thal_alm_photoinhibition_hyperpolarizes_alm",
+        "thalamus_required_for_motor_preparation",
         "thalamic_selective_persistent_delay_activity",
-        "thalamus_required_for_motor_preparation"
+        "delay_epoch_memory_and_planning"
       ]
     }
   ],
-  "synthesis_rationale": "The new version integrates all accepted decisions by preserving the mouse ALM core while tightening its mechanistic wording to match the evidence hierarchy. It keeps ALM-linked motor thalamus as a major active driver of ALM preparatory state using perturbation, whole-cell, selectivity, and latency evidence (thalamus_photoinhibition_collapse_alm_activity, thal_alm_photoinhibition_hyperpolarizes_alm, thal_alm_major_driver_of_alm_neurons, thalamus_to_alm_delay, thalm1alm_pathway_cannot_explain_alm_vm_changes), but restricts the direct-pathway claim to the observed short-latency effect. It also narrows reciprocal maintenance from a stronger direct bidirectional mechanism to a circuit-level architecture supported by cortical_circuits_alone_insufficient, persistent_activity_requires_reciprocal_excitation, motor_thalamus_receives_motor_cortex_feedback, and direct_cortex_thalamus_loop. The non-relay conclusion is retained as a scoped resolution against the background relay view using thalamic_selective_persistent_delay_activity and thalamus_necessary_for_alm_preparation_activity. On the clinical side, the synthesis preserves only the supported one-patient DBS association, grounds regional targeting with dbs_implantation_targeting_thalamic_regions and electrode_contacts_positioned_central_thalamic_regions, and further weakens cortical language to indirect compatibility based on frontocentral_cortical_activations_support_localization and central_thalamic_regions_innervate_premotor_and_supplementary_motor_cortices while excluding stronger frontal-activation inference. It also keeps the short-term-memory extension only within motor-planning framing using motor_planning_as_short_term_memory and stm_persistent_spike_rate_changes, and preserves sequence-transition ideas as model-based rather than in vivo established through preparatory_loops_mediate_transitions and preparatory_thalamocortical_network_supports_transitions.",
+  "synthesis_rationale": "This version sharpens the scientist's hypothesis around the strongest direct evidence by keeping the core focused on ALM-linked motor thalamus, ALM preparatory cortical state, and reciprocal thalamocortical maintenance in the mouse delayed-response task (thalamus_photoinhibition_collapse_alm_activity, thal_alm_photoinhibition_hyperpolarizes_alm, persistent_activity_requires_thalamic_excitation_and_vice_versa, thalamic_selective_persistent_delay_activity). It improves mechanism by specifying that thalamic silencing rapidly removes excitatory support to ALM and by calibrating the additive-drive and pathway-exclusion language to the exact tested contrasts and short-latency window (hyperpolarization_due_to_reduced_excitation, not_uniform_additive_drive, increased_spike_rate_fraction, alm_to_snr_not_early_phase_vm_val_inhibition, thalamus_to_alm_delay). It also preserves the broader short-term-memory and temporal-bridging interpretations as explicitly interpretive rather than direct tests (motor_planning_as_short_term_memory, stm_persistent_spike_rate_changes, preparatory_loops_mediate_transitions, preparatory_thalamocortical_network_supports_transitions). Finally, it keeps the human DBS result as a separate single-case association with only indirect cortical-engagement wording and explicit rejection of stronger causal, frontal-localization, and generalization claims (dbs_modulates_behavioural_responsiveness, frontocentral_cortical_activations_support_localization, surrounding_thalamic_neuron_contributions_cannot_be_excluded, dbs_evaluation_not_blinded, generalizability_unknown).",
   "open_questions": [
-    "Whether modeled thalamocortical sequence-transition mechanisms correspond to real in vivo maintenance of goal-directed multi-step sequences remains open.",
-    "Whether recurrent cortex-motor thalamus interactions are necessary for temporal bridging in vivo remains open.",
-    "Whether central thalamic DBS recruits thalamocortical loops functionally analogous to those supporting ALM preparatory activity remains a candidate link.",
-    "Sequence initiation is retained only as a modeled thalamocortical function, not as an established in vivo causal role."
+    "Whether motor thalamus actively drives sequence initiation in vivo rather than only sustaining ALM preparatory cortical states.",
+    "Whether motor thalamus provides necessary persistent recurrent interactions for maintaining real goal-directed sequences in vivo rather than only in model-supported extensions.",
+    "Whether the model-supported sequence constructs in this corpus correspond to real in vivo goal-directed sequences.",
+    "Whether thalamocortical maintenance of preparatory cortical states is mechanistically analogous to DBS-associated behavioral improvement in one minimally conscious patient."
   ],
   "statements": [
     {
       "statement_id": "st_core",
       "kind": "core",
-      "headline": "In mouse ALM delayed-response preparation, ALM-linked motor thalamus acts as a major active driver of ALM preparatory state and is not merely a passive relay, while reciprocal thalamocortical interactions are supported as the circuit-level architecture required to maintain preparatory activity.",
-      "detail": "This hypothesis is narrowed to the ALM-linked motor-thalamic preparation circuit most directly studied in mouse delayed-response tasks. Within that scope, direct perturbation, whole-cell, selectivity, and latency evidence support an active, non-relay role for motor thalamus in maintaining preparatory cortical activity. The reciprocal maintenance mechanism is supported at circuit level, but its exact bidirectional, synaptic, or nonlinear implementation and the degree of residual local cortical contribution remain unresolved.",
+      "headline": "In the mouse ALM delayed-response task, motor thalamus is not merely a passive relay but an active driver of ALM preparatory cortical state that, through reciprocal thalamocortical interactions, is necessary to maintain preparatory activity.",
+      "detail": "The strongest evidence in this corpus supports a narrowed version of the original hypothesis: in the studied mouse ALM-related delayed-response preparation, motor thalamus actively drives ALM preparatory cortical state and contributes necessary reciprocal thalamocortical interactions for maintaining preparatory activity, rather than acting merely as a passive relay. This support is specific to ALM-linked motor preparation and should not be generalized here to all cortical states, thalamic nuclei, behaviors, or species. The original extension to sequence initiation and maintenance of goal-directed sequences is retained only as an open, model-suggested possibility because it is not directly established in vivo in this corpus.",
       "parent": null,
       "relationship_ids": [
         "rel_1",
@@ -907,17 +1302,13 @@
         "rel_5"
       ],
       "constraint_ids": [
-        "con_3"
+        "con_2"
       ],
       "evidence_nodes": [
-        "thalamus_necessary_for_alm_preparation_activity",
         "thalamus_photoinhibition_collapse_alm_activity",
         "thal_alm_photoinhibition_hyperpolarizes_alm",
-        "remaining_neurons_lost_selectivity",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
         "thalamic_selective_persistent_delay_activity",
-        "cortical_circuits_alone_insufficient",
-        "motor_thalamus_receives_motor_cortex_feedback",
-        "direct_cortex_thalamus_loop",
         "motor_thalamus_considered_relay"
       ],
       "confidence": 7,
@@ -926,26 +1317,76 @@
     {
       "statement_id": "st_mech_1",
       "kind": "mechanism",
-      "headline": "Reciprocal cortex-thalamus interactions provide a supported circuit-level maintenance architecture for preparatory activity in the tested ALM circuit.",
-      "detail": "The supported mechanism is a reciprocal thalamocortical loop between ALM or related motor cortex and ALM-linked motor thalamus. Perturbation evidence shows that thalamic silencing collapses ALM preparatory activity, while whole-cell and latency evidence support a strong thalamus-to-ALM influence, including a short-latency effect that does not require an M1 relay. Anatomical and cross-paper evidence supports reciprocal loop architecture. The exact bidirectional implementation, synaptic or nonlinear mechanism, and the degree of additional local cortical contribution remain unresolved.",
+      "headline": "A supported mechanism is that thalamic silencing rapidly removes excitatory drive to ALM and collapses delay-period preparatory activity within a reciprocal loop.",
+      "detail": "In the ALM task, thalamic support of preparatory cortical activity is mechanistically sharpened beyond the original wording. Thal ALM photoinhibition rapidly reduces excitatory input to ALM, hyperpolarizes ALM neurons, prevents spiking, and collapses delay-period activity and selectivity, consistent with reciprocal thalamocortical excitation being required for maintenance. This support is not consistent with a simple uniform additive-drive account of thalamic input to ALM neurons under low photoinhibition conditions and is not primarily explained on the measured short-latency timescale by an early indirect SNr-mediated pathway. Under the tested conditions, examined M1 and contralateral ALM perturbations had smaller observed effects on ALM, but those comparisons are based on small samples and sparse or absent formal statistics and do not rank all possible ALM inputs. Exact synaptic architecture, cell types, sufficiency, and nonlinear implementation of the recurrent loop remain unresolved.",
       "parent": "st_core",
       "relationship_ids": [
-        "rel_3",
-        "rel_8",
-        "rel_9"
+        "rel_1",
+        "rel_3"
       ],
-      "constraint_ids": [],
+      "constraint_ids": [
+        "con_2"
+      ],
       "evidence_nodes": [
         "thalamus_photoinhibition_collapse_alm_activity",
-        "photoinhibition_abolished_thal_alm_activity",
-        "photoinhibition_indirectly_reduced_alm_neuron_activity",
         "thal_alm_photoinhibition_hyperpolarizes_alm",
+        "hyperpolarization_due_to_reduced_excitation",
+        "thal_alm_major_driver_of_alm_neurons",
+        "not_uniform_additive_drive",
+        "increased_spike_rate_fraction",
+        "low_photoinhibition_changed_spike_rate",
+        "alm_to_snr_not_early_phase_vm_val_inhibition",
+        "m1_photoinhibition_negligible_effect_on_alm",
+        "contralateral_alm_photoinhibition_little_effect",
         "thalamus_to_alm_delay",
-        "m1_photoinhibition_effect_on_alm",
-        "thalm1alm_pathway_cannot_explain_alm_vm_changes",
-        "motor_thalamus_receives_motor_cortex_feedback",
-        "direct_cortex_thalamus_loop",
-        "cortical_circuits_alone_insufficient"
+        "persistent_activity_requires_reciprocal_excitation",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa"
+      ],
+      "confidence": 7,
+      "qualifier": "contested"
+    },
+    {
+      "statement_id": "st_con_2",
+      "kind": "condition",
+      "headline": "in the mouse ALM-related delayed-response motor-preparation task",
+      "detail": "The strongest support for the core and recurrent-loop claims comes from the ALM-linked delayed-response preparation in mice. This scope limit matters: the evidence does not justify treating these claims as established across all cortical areas, species, motor behaviors, or thalamic nuclei.",
+      "parent": "st_core",
+      "relationship_ids": [],
+      "constraint_ids": [
+        "con_2"
+      ],
+      "evidence_nodes": [
+        "thalamus_photoinhibition_collapse_alm_activity",
+        "thalamus_required_for_motor_preparation",
+        "thalamic_selective_persistent_delay_activity"
+      ],
+      "confidence": 8,
+      "qualifier": null
+    },
+    {
+      "statement_id": "st_claim_2",
+      "kind": "claim",
+      "headline": "Persistent recurrent thalamocortical interactions are required for ALM-related motor preparation, and broader short-term-memory and delay-bridging readings remain interpretive.",
+      "detail": "The direct requirement is strongest for ALM-related motor preparation in the mouse delayed-response task. This ALM result may be interpreted as a mechanistic instance of motor-planning-related short-term memory and delay bridging, but those broader extensions are conceptual and model-supported here rather than directly tested across tasks, regions, species, or sequence contexts.",
+      "parent": "st_core",
+      "relationship_ids": [
+        "rel_8",
+        "rel_9",
+        "rel_10"
+      ],
+      "constraint_ids": [
+        "con_2"
+      ],
+      "evidence_nodes": [
+        "thalamus_necessary_for_alm_preparation_activity",
+        "cortical_circuits_alone_insufficient",
+        "persistent_activity_requires_reciprocal_excitation",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "motor_planning_as_short_term_memory",
+        "motor_preparation_particular_short_term_memory",
+        "stm_persistent_spike_rate_changes",
+        "preparatory_loops_mediate_transitions",
+        "preparatory_thalamocortical_network_supports_transitions"
       ],
       "confidence": 4,
       "qualifier": "contested"
@@ -953,8 +1394,8 @@
     {
       "statement_id": "st_claim_1",
       "kind": "claim",
-      "headline": "Targeted central thalamic DBS was associated with improved behavioral responsiveness and some purposeful behaviors in one chronic minimally conscious state patient, with only indirect anatomically non-specific evidence compatible with cortical engagement.",
-      "detail": "The clinical DBS component is retained only in narrowed form. The evidence supports DBS-linked behavioral modulation in one chronic upper-end minimally conscious state patient and documents application of stimulation to a defined central thalamic target region. Evidence for cortical involvement remains indirect and anatomically non-specific, based on evoked-potential localization and anatomical plausibility rather than direct measurement of frontal or motor-cortical dynamics during improvement. It does not demonstrate full restoration of goal-directed behavior, broad causal recovery, or generalization across disorders of consciousness.",
+      "headline": "In one chronic minimally conscious patient, bilateral central thalamic DBS was associated with improved behavioral responsiveness and some functional/goal-directed behaviors.",
+      "detail": "The clinical DBS finding is retained as a separate, narrowed claim rather than folded into the motor-thalamus core. In one selected chronic minimally conscious patient, bilateral central thalamic DBS was associated with improved behavioral responsiveness and some functional/goal-directed behaviors during DBS-on periods, with indirect physiological findings consistent with, but not demonstrating, cortical engagement from evoked-potential/localization data. However, direct cortical-dynamics reorganization was not shown, region-specific frontal activation and precise target specificity remain uncertain, and the result should not be generalized beyond this patient.",
       "parent": "st_core",
       "relationship_ids": [
         "rel_6",
@@ -967,114 +1408,72 @@
       "evidence_nodes": [
         "dbs_modulates_behavioural_responsiveness",
         "behaviours_increased_when_dbs_on",
+        "dbs_improved_functional_limb_sequences",
+        "dbs_improved_chewing_swallowing",
         "logistic_regression_links_improvement_to_stimulation",
-        "dbs_implantation_targeting_thalamic_regions",
-        "electrode_contacts_positioned_central_thalamic_regions",
         "frontocentral_cortical_activations_support_localization",
-        "central_thalamic_stimulation_may_use_monosynaptic_pathways_to_motor_cortices",
-        "central_thalamic_regions_innervate_premotor_and_supplementary_motor_cortices",
+        "recorded_cortical_potentials_evoked_by_dbs",
         "surrounding_thalamic_neuron_contributions_cannot_be_excluded",
         "dbs_evaluation_not_blinded",
-        "stimulation_produced_acute_arousal_changes",
-        "no_fully_executed_movement_sequences"
+        "generalizability_unknown"
       ],
-      "confidence": 6,
+      "confidence": 3,
       "qualifier": "contested"
-    },
-    {
-      "statement_id": "st_claim_2",
-      "kind": "claim",
-      "headline": "Strongest direct evidence from mouse ALM-related preparation indicates that recurrent cortex-motor thalamus interactions are required for motor preparation, with only a narrower extension to motor-planning short-term-memory-like maintenance.",
-      "detail": "Direct experimental support is strongest for maintaining ALM preparatory activity and associated behavior in mouse ALM-related delayed-response behavior. Broader relevance to mammalian delayed-response movement-planning contexts is suggested by review and cross-paper framing rather than established by matched causal tests. The recurrent-interaction wording is strongest as thalamic participation necessity plus reciprocal-loop architecture, not as a fully specified bidirectional implementation. The extension to short-term-memory-like maintenance is accepted only within motor-planning framing; the corpus does not establish a broad short-term-memory requirement across domains.",
-      "parent": "st_core",
-      "relationship_ids": [
-        "rel_8",
-        "rel_9"
-      ],
-      "constraint_ids": [
-        "con_2"
-      ],
-      "evidence_nodes": [
-        "thalamus_necessary_for_alm_preparation_activity",
-        "cortical_circuits_alone_insufficient",
-        "thalamus_required_for_motor_preparation",
-        "direct_cortex_thalamus_loop",
-        "distributed_network_supports_motor_planning",
-        "motor_planning_as_short_term_memory",
-        "stm_persistent_spike_rate_changes",
-        "motor_thalamus_receives_motor_cortex_feedback"
-      ],
-      "confidence": 4,
-      "qualifier": "speculative"
     },
     {
       "statement_id": "st_con_1",
       "kind": "condition",
-      "headline": "in one chronic upper-end minimally conscious state patient with preserved structure and intermittent command following",
-      "detail": "This clinical scope is limited to the single patient actually studied, rather than patients with severe disorders of consciousness broadly.",
+      "headline": "in one chronic minimally conscious state patient, not generalized to patients with severe disorders of consciousness broadly",
+      "detail": "This clinical claim is limited to one selected chronic minimally conscious patient studied with bilateral central thalamic DBS. The evidence does not establish the same effect across severe disorders of consciousness broadly.",
       "parent": "st_claim_1",
       "relationship_ids": [],
       "constraint_ids": [
         "con_1"
       ],
       "evidence_nodes": [
-        "patient_selection_chronic_mcs_with_preserved_structure",
-        "study_focus_plateaued_upper_mcs_patients",
-        "patient_mcs_status",
+        "dbs_implantation_central_thalamus_patient",
         "generalizability_unknown",
-        "characteristics_not_shared_by_all_mcs"
+        "dbs_modulates_behavioural_responsiveness"
       ],
-      "confidence": 0,
+      "confidence": 4,
       "qualifier": null
     },
     {
-      "statement_id": "st_con_2",
-      "kind": "condition",
-      "headline": "in mammalian delayed-response movement-planning contexts, with strongest direct evidence from mouse ALM-related preparation",
-      "detail": "This scope keeps the recurrent-interaction claim tied to the movement-planning contexts directly grounded in the corpus while making clear that the strongest direct causal evidence comes from the mouse ALM delayed-response preparation task.",
-      "parent": "st_claim_2",
+      "statement_id": "st_claim_3",
+      "kind": "claim",
+      "headline": "In the ALM task, thalamic support of preparatory cortical activity is most consistent with a short-latency influence produced by direct loss of thalamic excitation under the tested perturbations.",
+      "detail": "In the ALM task, thalamic support of preparatory cortical activity is most consistent with a short-latency influence produced by direct loss of thalamic excitation under the tested perturbations, is inconsistent with a simple uniform additive-drive model, and is not primarily explained by an early indirect SNr-mediated pathway on the measured short-latency timescale. Under the tested conditions, the examined M1 and contralateral ALM perturbations had smaller observed effects on ALM, but these comparator results are based on small samples and sparse or absent formal statistics and should not be used to rank all possible ALM inputs.",
+      "parent": "st_core",
       "relationship_ids": [],
       "constraint_ids": [
         "con_2"
       ],
       "evidence_nodes": [
-        "thalamus_required_for_motor_preparation",
-        "thalamus_necessary_for_alm_preparation_activity",
-        "distributed_network_supports_motor_planning"
+        "thal_alm_major_driver_of_alm_neurons",
+        "hyperpolarization_due_to_reduced_excitation",
+        "not_uniform_additive_drive",
+        "alm_to_snr_not_early_phase_vm_val_inhibition",
+        "thalamus_to_alm_delay",
+        "m1_photoinhibition_effect_on_alm",
+        "contralateral_alm_photoinhibition_little_effect"
       ],
-      "confidence": 0,
-      "qualifier": null
-    },
-    {
-      "statement_id": "st_con_3",
-      "kind": "condition",
-      "headline": "in mouse ALM delayed-response preparation",
-      "detail": "The central mechanistic and non-relay claims are limited to the ALM-linked thalamocortical preparation circuit and should not be generalized across all motor thalamic nuclei, species, or behaviors.",
-      "parent": "st_core",
-      "relationship_ids": [],
-      "constraint_ids": [
-        "con_3"
-      ],
-      "evidence_nodes": [
-        "thalamus_necessary_for_alm_preparation_activity",
-        "thalamus_photoinhibition_collapse_alm_activity",
-        "thalamic_selective_persistent_delay_activity"
-      ],
-      "confidence": 0,
-      "qualifier": null
+      "confidence": 6,
+      "qualifier": "proposed"
     },
     {
       "statement_id": "st_open_1",
       "kind": "open_question",
-      "headline": "Whether modeled thalamocortical sequence-transition mechanisms correspond to real in vivo maintenance of goal-directed multi-step sequences remains open.",
-      "detail": "The corpus supports sequence-related roles mainly through simulated motif transitions and broader background framing, while the clinical DBS paper explicitly reports no fully executed movement sequences. Real in vivo maintenance of goal-directed multi-step sequences by these loops is therefore not established here.",
+      "headline": "Whether motor thalamus actively drives sequence initiation in vivo remains open.",
+      "detail": "Current evidence does not directly test whether motor thalamus actively drives sequence initiation in vivo. Support comes mainly from simulations of motif transitions and flexible sequence generation, while the direct in vivo mouse evidence concerns maintenance of preparatory activity before a single upcoming action rather than initiation of real behavioral sequences. A critical test would causally perturb identified motor-thalamic circuits at actual sequence onset in behaving animals while measuring both neural and behavioral sequence initiation.",
       "parent": "st_core",
       "relationship_ids": [],
       "constraint_ids": [],
       "evidence_nodes": [
         "preparatory_loops_mediate_transitions",
         "preparatory_thalamocortical_network_supports_transitions",
-        "no_fully_executed_movement_sequences"
+        "segregated_thalamic_units_enable_flexible_sequences",
+        "developed_thalamocortical_loop_model",
+        "thalamus_necessary_for_alm_preparation_activity"
       ],
       "confidence": 0,
       "qualifier": null
@@ -1082,15 +1481,17 @@
     {
       "statement_id": "st_open_2",
       "kind": "open_question",
-      "headline": "Whether recurrent cortex-motor thalamus interactions are necessary for temporal bridging in vivo remains open.",
-      "detail": "Temporal bridging is supported here only indirectly through delay-period persistence and modeled transitions. The corpus does not directly establish in vivo necessity of recurrent cortex-motor thalamus interactions for temporal bridging, especially in sequence generation.",
+      "headline": "Whether motor thalamus provides necessary persistent recurrent interactions for maintaining real goal-directed sequences in vivo remains open.",
+      "detail": "The corpus does not directly establish that motor thalamus provides necessary persistent recurrent interactions for maintaining real goal-directed sequences in vivo. Positive support here is model based, while the human DBS paper does not show fully executed movement sequences; that limits support but does not directly falsify the original component. A decisive test would disrupt motor-thalamocortical recurrence during execution of real multi-step goal-directed sequences with selective loss of sequence maintenance.",
       "parent": "st_core",
       "relationship_ids": [],
       "constraint_ids": [],
       "evidence_nodes": [
-        "persistent_activity_connects_past_future_events",
         "preparatory_loops_mediate_transitions",
-        "preparatory_thalamocortical_network_supports_transitions"
+        "preparatory_thalamocortical_network_supports_transitions",
+        "segregated_thalamic_units_enable_flexible_sequences",
+        "developed_thalamocortical_loop_model",
+        "no_fully_executed_movement_sequences"
       ],
       "confidence": 0,
       "qualifier": null
@@ -1098,16 +1499,16 @@
     {
       "statement_id": "st_open_3",
       "kind": "open_question",
-      "headline": "Whether central thalamic DBS recruits thalamocortical loops functionally analogous to those supporting ALM preparatory activity remains a candidate link.",
-      "detail": "The graph contains anatomical links from central thalamic regions to premotor or supplementary motor cortex and cross-paper links from thalamocortical-loop necessity to DBS-linked behavioral responsiveness, but no direct patient experiment tests whether analogous recurrent-loop engagement operated in the DBS patient.",
+      "headline": "Whether the model-supported sequence constructs in this corpus correspond to real in vivo goal-directed sequences remains open.",
+      "detail": "The corpus supports sequence-related constructs mainly through simulations of motif transitions and flexible sequence generation, not through direct in vivo demonstration of maintained real goal-directed sequences. The human DBS case explicitly did not show fully executed movement sequences. A strong test would combine identified motor-thalamocortical perturbations with behavioral assays of real multi-step sequence execution and maintenance.",
       "parent": "st_core",
       "relationship_ids": [],
       "constraint_ids": [],
       "evidence_nodes": [
-        "central_thalamic_regions_innervate_premotor_and_supplementary_motor_cortices",
-        "central_thalamic_stimulation_may_use_monosynaptic_pathways_to_motor_cortices",
-        "cortical_circuits_alone_insufficient",
-        "dbs_modulates_behavioural_responsiveness"
+        "preparatory_loops_mediate_transitions",
+        "preparatory_thalamocortical_network_supports_transitions",
+        "segregated_thalamic_units_enable_flexible_sequences",
+        "no_fully_executed_movement_sequences"
       ],
       "confidence": 0,
       "qualifier": null
@@ -1115,24 +1516,83 @@
     {
       "statement_id": "st_open_4",
       "kind": "open_question",
-      "headline": "Sequence initiation is retained only as a modeled thalamocortical function, not as an established in vivo causal role.",
-      "detail": "The corpus supports sequence initiation mainly through simulated preparatory-loop and motif-transition models. It does not directly establish that motor thalamus causally initiates behavioral sequences in vivo in the same way it supports preparatory maintenance.",
+      "headline": "Whether thalamocortical maintenance of preparatory cortical states is mechanistically analogous to DBS-associated behavioral improvement in one minimally conscious patient remains open.",
+      "detail": "A candidate conjectured link worth checking is that thalamocortical dependence of maintained cortical preparatory states could be a mechanistic analogue for why central thalamic DBS was associated with improved responsiveness and some goal-directed behavior in one chronic minimally conscious patient. The graph identifies a plausible route via cortical-state dependence and DBS-associated behavioral modulation, but no direct human evidence here shows DBS restored recurrent cortical-state organization or that the same motor-thalamocortical mechanism operated in the patient. This would be tested by recording cortical population dynamics before and during central thalamic DBS and showing stimulation-linked restoration of organized thalamocortical state structure that covaries with improved behavior.",
       "parent": "st_core",
       "relationship_ids": [],
       "constraint_ids": [],
       "evidence_nodes": [
-        "preparatory_loops_mediate_transitions",
+        "cortical_circuits_alone_insufficient",
+        "dbs_modulates_behavioural_responsiveness",
         "preparatory_thalamocortical_network_supports_transitions",
-        "developed_thalamocortical_loop_model"
+        "frontocentral_cortical_activations_support_localization",
+        "disinhibited_thalamic_neurons_control_cortical_dynamics"
       ],
       "confidence": 0,
       "qualifier": null
     },
     {
+      "statement_id": "st_rel_2",
+      "kind": "claim",
+      "headline": "motor thalamus functions as an active driver of sequence initiation.",
+      "detail": "",
+      "parent": "st_core",
+      "relationship_ids": [
+        "rel_2"
+      ],
+      "constraint_ids": [],
+      "evidence_nodes": [
+        "thalamus_is_key_circuit_node_in_motor_preparation",
+        "thalamus_required_for_motor_preparation",
+        "thalamus_necessary_for_alm_preparation_activity",
+        "thalamic_selective_persistent_delay_activity",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "cortical_circuits_alone_insufficient",
+        "alm_drives_thalamus",
+        "preparatory_thalamocortical_network_supports_transitions",
+        "preparatory_loops_mediate_transitions",
+        "developed_thalamocortical_loop_model",
+        "recurrent_system_role_skilled_motor_sequences",
+        "direct_cortex_thalamus_loop"
+      ],
+      "confidence": 1,
+      "qualifier": "contested"
+    },
+    {
+      "statement_id": "st_rel_4",
+      "kind": "claim",
+      "headline": "motor thalamus provides necessary persistent recurrent interactions for maintaining goal-directed sequences.",
+      "detail": "through persistent recurrent interactions",
+      "parent": "st_core",
+      "relationship_ids": [
+        "rel_4"
+      ],
+      "constraint_ids": [],
+      "evidence_nodes": [
+        "cortical_circuits_alone_insufficient",
+        "thalamus_necessary_for_alm_preparation_activity",
+        "thalamic_selective_persistent_delay_activity",
+        "thalamus_required_for_motor_preparation",
+        "thalamus_is_key_circuit_node_in_motor_preparation",
+        "persistent_activity_requires_thalamic_excitation_and_vice_versa",
+        "alm_major_source_to_higher_order_thalamus",
+        "direct_cortex_thalamus_loop",
+        "motor_thalamus_receives_motor_cortex_feedback",
+        "focus_on_recurrent_system",
+        "recurrent_system_role_skilled_motor_sequences",
+        "developed_thalamocortical_loop_model",
+        "preparatory_loops_mediate_transitions",
+        "segregated_thalamic_units_enable_flexible_sequences",
+        "motif_dynamics_from_cortex_thalamus_synapses"
+      ],
+      "confidence": 1,
+      "qualifier": "contested"
+    },
+    {
       "statement_id": "st_gap_2",
       "kind": "gap",
-      "headline": "clinical central thalamic target region, targeted central thalamic DBS, improved behavioral responsiveness and purposeful behavior and 1 more is not connected to the core (ALM-linked motor thalamus, ALM cortical preparatory state, reciprocal thalamocortical interactions and 6 more) by any grounded link in this corpus (a conjectured link is recorded for the scientist to check).",
-      "detail": "Decision (round 2): Candidate link: central thalamic DBS may improve responsiveness by recruiting thalamocortical loops functionally analogous, but not proven identical, to the ALM-related recurrent loops required for preparatory maintenance. This is worth checking because the graph contains anatomical links from central thalamic regions to premotor/supplementary motor cortex and cross-paper links from thalamocortical-loop necessity to DBS-linked behavioral responsiveness, but no direct patient experiment measures such recurrent-loop engagement. The Searchlight found 3 graph path(s) of at most 4 edges between the sides, e.g. central_thalamic_dbs_for_arousal_regulation; no auditor has filed one as a connection. Conjectured link (Methodology, round 2; not evidence): Central thalamic DBS may improve responsiveness by recruiting thalamocortical loops functionally analogous, but not proven identical, to the ALM-related recurrent loops required for preparatory maintenance. Would be established by: Simultaneous cortical and thalamic recordings or imaging during central thalamic DBS showing DBS-dependent recruitment of recurrent thalamocortical dynamics tied to behavioral improvement, and disruption of those dynamics abolishing the benefit, would support it; absence of such loop recruitment despite behavioral effects would weigh against it. Conjectured link (Theoretical, round 2; not evidence): Central thalamic DBS may improve responsiveness by recruiting thalamocortical networks that overlap functionally, but not necessarily anatomically, with the recurrent thalamocortical mechanisms shown in mouse ALM preparation. Would be established by: Simultaneous cortical recordings/imaging during central thalamic DBS showing stimulation-dependent recruitment of recurrent thalamocortical dynamics analogous to those implicated in preparatory maintenance, and disruption of those dynamics abolishing the behavioral benefit; absence of such loop recruitment would weigh against the link. Conjectured link (Empirical, round 2; not evidence): Central thalamic DBS may recruit frontal/motor thalamocortical loops that are analogous in architecture, but not demonstrated identical in mechanism, to the ALM-related preparatory loop. Would be established by: Simultaneous cortical and thalamic recordings or imaging during central thalamic DBS showing recurrent thalamocortical activity changes with behavioral improvement, and showing dependence on loop integrity analogous to the mouse ALM circuit, would support it; absence of such loop engagement during behavioral changes would weigh against it.",
+      "headline": "targeted deep-brain stimulation, goal-directed behavior, patients with severe disorders of consciousness is not connected to the core (motor thalamus, cortical state, persistent recurrent interactions and 9 more) by any grounded link in this corpus (a conjectured link is recorded for the scientist to check).",
+      "detail": "Decision (round 3): A candidate conjectured link worth checking is the one proposed in P28/P56/P105: thalamocortical dependence of maintained cortical preparatory states could be a mechanistic analogue for why central thalamic DBS was associated with improved responsiveness and some goal-directed behavior in one chronic minimally conscious patient. This is worth retaining as a labeled conjecture because the graph and auditors identify a plausible route via cortical-state dependence and DBS-associated behavioral modulation, but no direct human evidence here shows DBS restored recurrent cortical-state organization or that the same motor-thalamocortical mechanism operated in the patient. The referred-style graph route was effectively checked via the auditors' conjectures and still remains ungrounded as a connection, so candidate is more appropriate than refer. 7 node(s) refer to both sides and 33 edge(s) join the sides; the most specific are kept. Conjectured link (Methodology, round 3; not evidence): A conjectured link is that thalamocortical dependence of maintained cortical preparatory states could help explain why central thalamic DBS was associated with improved responsiveness in one chronic minimally conscious patient. Would be established by: Record cortical population dynamics before and during central thalamic DBS in comparable patients and show that DBS selectively restores organized thalamocortical state structure that covaries with improved behavior; refute it by finding behavioral improvement without corresponding cortical-state stabilization or by showing effects arise from non-thalamocortical confounds. Conjectured link (Theoretical, round 3; not evidence): Motor-thalamic recurrent control of cortical state could be a mechanistic analogue, not direct evidence, for why central thalamic DBS is associated with improved goal-directed behavior in a minimally conscious patient. Would be established by: Direct recording or imaging showing DBS-dependent reorganization of identified thalamocortical network dynamics that covaries with and predicts restored goal-directed behavior, and loss of that behavior when those dynamics are disrupted, would establish it; failure to detect such network changes despite behavioral modulation would weaken it. Conjectured link (Empirical, round 3; not evidence): Motor-thalamic recurrent control of cortical state in preparation tasks could be mechanistically related to DBS-associated gains in responsiveness and goal-directed behavior through thalamic modulation of connected cortical networks. Would be established by: Direct cortical recordings in DBS-on versus DBS-off states showing stimulation-linked reorganization of frontal/motor cortical dynamics that covaries with improved goal-directed behavior, or absence of such changes despite behavioral effects.",
       "parent": "st_core",
       "relationship_ids": [],
       "constraint_ids": [],
@@ -1575,51 +2035,178 @@
       "status": "bridged",
       "opened_round": 0,
       "decided_round": 1,
-      "decided_by": "B39",
-      "reason": "Candidate conjectured link: central thalamic DBS may recruit thalamocortical loops analogous to those shown to sustain ALM preparatory activity. This is worth checking because the graph contains anatomical linkage from central thalamic regions to premotor/supplementary motor cortex and cross-paper causal/support edges from cortical_circuits_alone_insufficient to DBS-linked behavioral responsiveness, but no direct experiment tests whether the same recurrent mechanism operates in the DBS patient. The map now joins the sides through grounded relationships (rel_11, rel_12).",
+      "decided_by": null,
+      "reason": "The map now joins the sides through grounded relationships (rel_11).",
       "search": {
         "round": 0,
         "max_hops": 4,
-        "paths": [
-          [
-            "central_thalamic_neurons_regulate_effort_metabolism"
-          ],
-          [
-            "central_thalamic_regions_innervate_premotor_and_supplementary_motor_cortices"
-          ],
-          [
-            "central_thalamic_stimulation_may_use_monosynaptic_pathways_to_motor_cortices"
-          ]
+        "shared": [
+          {
+            "node": "cortical_circuits_alone_insufficient",
+            "side_a": [
+              "rel_8",
+              "rel_10",
+              "rel_3",
+              "rel_9",
+              "rel_1",
+              "rel_5",
+              "ent_passive_relay_station",
+              "rel_2",
+              "ent_sequence_initiation",
+              "ent_short_term_memory",
+              "ent_temporal_bridging",
+              "rel_4",
+              "ent_cortical_state",
+              "ent_persistent_recurrent_interactions",
+              "ent_motor_preparation",
+              "ent_preparatory_activity",
+              "ent_cortex",
+              "ent_motor_thalamus"
+            ],
+            "side_b": [
+              "rel_7",
+              "ent_cortical_dynamics",
+              "rel_6",
+              "ent_central_thalamus"
+            ],
+            "specificity": 0.665
+          },
+          {
+            "node": "preparatory_loops_mediate_transitions",
+            "side_a": [
+              "rel_10",
+              "rel_1",
+              "rel_2",
+              "ent_sequence_initiation",
+              "ent_temporal_bridging",
+              "rel_4",
+              "ent_persistent_recurrent_interactions",
+              "ent_preparatory_activity",
+              "ent_motor_thalamus"
+            ],
+            "side_b": [
+              "rel_7",
+              "ent_cortical_dynamics",
+              "ent_central_thalamus"
+            ],
+            "specificity": 0.635
+          },
+          {
+            "node": "preparatory_thalamocortical_network_supports_transitions",
+            "side_a": [
+              "rel_10",
+              "rel_1",
+              "ent_goal_directed_sequences",
+              "rel_2",
+              "ent_sequence_initiation",
+              "ent_temporal_bridging",
+              "ent_cortical_state",
+              "ent_motor_preparation",
+              "ent_preparatory_activity"
+            ],
+            "side_b": [
+              "rel_7",
+              "ent_cortical_dynamics",
+              "ent_central_thalamus"
+            ],
+            "specificity": 0.635
+          }
         ],
+        "links": [
+          {
+            "source": "cortical_circuits_alone_insufficient",
+            "target": "direct_cortex_thalamus_loop",
+            "edge_type": "supports",
+            "a": "direct_cortex_thalamus_loop",
+            "b": "cortical_circuits_alone_insufficient",
+            "side_a": [
+              "rel_8",
+              "rel_10",
+              "rel_3",
+              "rel_9",
+              "rel_5",
+              "rel_2",
+              "ent_short_term_memory",
+              "rel_4",
+              "ent_persistent_recurrent_interactions",
+              "ent_cortex",
+              "ent_motor_thalamus"
+            ],
+            "side_b": [
+              "rel_7",
+              "ent_cortical_dynamics",
+              "rel_6",
+              "ent_central_thalamus"
+            ],
+            "specificity": 0.665
+          },
+          {
+            "source": "persistent_activity_requires_reciprocal_excitation",
+            "target": "preparatory_loops_mediate_transitions",
+            "edge_type": "supports",
+            "a": "persistent_activity_requires_reciprocal_excitation",
+            "b": "preparatory_loops_mediate_transitions",
+            "side_a": [
+              "rel_8",
+              "rel_10",
+              "rel_9",
+              "ent_persistent_recurrent_interactions",
+              "ent_preparatory_activity",
+              "ent_cortex",
+              "ent_motor_thalamus"
+            ],
+            "side_b": [
+              "rel_7",
+              "ent_cortical_dynamics",
+              "ent_central_thalamus"
+            ],
+            "specificity": 0.665
+          },
+          {
+            "source": "persistent_activity_requires_reciprocal_excitation",
+            "target": "preparatory_thalamocortical_network_supports_transitions",
+            "edge_type": "supports",
+            "a": "persistent_activity_requires_reciprocal_excitation",
+            "b": "preparatory_thalamocortical_network_supports_transitions",
+            "side_a": [
+              "rel_8",
+              "rel_10",
+              "rel_9",
+              "ent_persistent_recurrent_interactions",
+              "ent_preparatory_activity",
+              "ent_cortex",
+              "ent_motor_thalamus"
+            ],
+            "side_b": [
+              "rel_7",
+              "ent_cortical_dynamics",
+              "ent_central_thalamus"
+            ],
+            "specificity": 0.665
+          }
+        ],
+        "n_shared": 17,
+        "n_links": 75,
+        "paths": [],
         "nearest": [],
-        "note": "A node refers to both sides."
+        "note": "17 node(s) refer to both sides and 75 edge(s) join the sides; the most specific are kept."
       },
-      "possible_links": [
-        {
-          "link_id": "gap_1_L1",
-          "gap_id": "gap_1",
-          "agent_name": "Methodology",
-          "round": 1,
-          "description": "Central thalamic DBS may improve behavioral responsiveness by recruiting thalamocortical loops analogous to those shown to sustain ALM preparatory activity.",
-          "reasoning": "The graph links central thalamic regions to premotor/supplementary motor cortex and contains cross-paper causal/support edges from cortical_circuits_alone_insufficient to dbs_modulates_behavioural_responsiveness, but no direct experiment measures whether the same recurrent mechanism is engaged in the DBS patient.",
-          "from_nodes": [
-            "cortical_circuits_alone_insufficient",
-            "persistent_activity_requires_thalamic_excitation_and_vice_versa"
-          ],
-          "to_nodes": [
-            "dbs_modulates_behavioural_responsiveness",
-            "central_thalamic_regions_innervate_premotor_and_supplementary_motor_cortices"
-          ],
-          "would_establish": "Simultaneous cortical recordings or imaging in central-thalamus DBS patients or animal models showing stimulation-dependent restoration of sustained preparatory or recurrent cortical activity, and disruption of connected cortex abolishing behavioral benefit.",
-          "plausibility": 6,
-          "proposal_id": "P44",
-          "decision": "recorded",
-          "scientist_verdict": null
-        }
-      ],
+      "possible_links": [],
       "bridged_by": [
-        "rel_11",
-        "rel_12"
+        "rel_11"
+      ],
+      "referrals": [
+        {
+          "round": 1,
+          "bundle_id": "B26",
+          "reason": "The graph does link the sides, but no auditor filed the link itself as a grounded connection. Relevant node ids joining both sides include cortical_circuits_alone_insufficient and electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions, with graph support also through preparatory_thalamocortical_network_supports_transitions and dbs_modulates_behavioural_responsiveness. These show a candidate cross-paper route from thalamocortical dependence of cortical activity on side A to DBS-associated frontal cortical engagement and behavioral modulation on side B, but this route has not yet been decided as a connection bundle.",
+          "nodes": [
+            "cortical_circuits_alone_insufficient",
+            "electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions",
+            "preparatory_thalamocortical_network_supports_transitions",
+            "dbs_modulates_behavioural_responsiveness"
+          ]
+        }
       ]
     },
     {
@@ -1630,35 +2217,45 @@
           "ent_cortex",
           "ent_cortical_dynamics",
           "ent_cortical_state",
+          "ent_goal_directed_sequences",
           "ent_motor_preparation",
           "ent_motor_thalamus",
           "ent_passive_relay_station",
           "ent_persistent_recurrent_interactions",
           "ent_preparatory_activity",
-          "ent_short_term_memory"
+          "ent_sequence_initiation",
+          "ent_short_term_memory",
+          "ent_temporal_bridging"
         ],
         "relationship_ids": [
           "rel_1",
-          "rel_13",
+          "rel_10",
+          "rel_12",
+          "rel_2",
           "rel_3",
+          "rel_4",
           "rel_5",
           "rel_8",
           "rel_9"
         ],
         "claim_ids": [
           "claim_0",
-          "claim_2"
+          "claim_2a",
+          "claim_2b"
         ],
         "labels": [
-          "ALM-linked motor thalamus",
-          "ALM cortical preparatory state",
-          "reciprocal thalamocortical interactions",
-          "delay-period preparatory activity",
-          "ALM or related motor cortex",
-          "delayed-response motor preparation",
-          "passive relay view",
-          "motor-planning short-term memory",
-          "indirectly inferred cortical recruitment"
+          "motor thalamus",
+          "cortical state",
+          "persistent recurrent interactions",
+          "preparatory activity",
+          "passive relay station",
+          "cortex",
+          "motor preparation",
+          "short-term memory",
+          "temporal bridging",
+          "cortical dynamics",
+          "goal-directed sequences",
+          "sequence initiation"
         ],
         "nodes": [
           "additional_brain_areas_required",
@@ -1756,12 +2353,12 @@
           "hyperpolarization_due_to_reduced_excitation",
           "hyperpolarization_mainly_caused_by_loss_of_excitation",
           "importance_of_second_loop_characterized",
+          "improvements_in_response_initiation_and_persistence_might_restore_abilities",
           "improvements_might_reflect_activation_of_frontal_and_basal_ganglia_systems",
           "increased_spike_rate_fraction",
           "internally_generated_behaviors",
           "jrclust_used_for_low_thalamus_inactivation",
           "laminar_field_potential_dipole_superficial_cortex",
-          "latency_components_explain_measured_latency",
           "latency_difference_between_thal_alm_and_alm_reduction",
           "latency_difference_explained_by_conduction_and_time_constant",
           "latency_difference_method",
@@ -1788,10 +2385,12 @@
           "motor_planning_signatures",
           "motor_planning_studies_probe_persistent_states",
           "motor_preparation_particular_short_term_memory",
+          "motor_sequence_mechanisms_unclear",
           "motor_thalamus_considered_relay",
           "motor_thalamus_receives_motor_cortex_feedback",
           "movement_selectivity_emerges_and_increases",
           "network_models_selective_persistent_activity",
+          "no_fully_executed_movement_sequences",
           "no_somatostatin_positive_zona_incerta_neurons",
           "non_selective_thalamic_photoinhibition_test",
           "nonlinear_models_not_excluded",
@@ -1837,6 +2436,7 @@
           "retrograde_injection_left_alm",
           "review_focus_preparatory_activity",
           "roles_of_complex_loops_unknown",
+          "segregated_thalamic_units_enable_flexible_sequences",
           "selective_neuron_counts_alm_vmval_snr",
           "selective_peri_movement_activity_subset",
           "selective_preparatory_activity_subset",
@@ -1915,22 +2515,19 @@
       },
       "side_b": {
         "entity_ids": [
-          "ent_central_thalamus",
           "ent_goal_directed_behavior",
           "ent_patients_with_severe_disorders_of_consciousness",
           "ent_targeted_deep_brain_stimulation"
         ],
         "relationship_ids": [
           "rel_11",
-          "rel_12",
           "rel_6"
         ],
         "claim_ids": [],
         "labels": [
-          "clinical central thalamic target region",
-          "targeted central thalamic DBS",
-          "improved behavioral responsiveness and purposeful behavior",
-          "one chronic upper-end minimally conscious state patient"
+          "targeted deep-brain stimulation",
+          "goal-directed behavior",
+          "patients with severe disorders of consciousness"
         ],
         "nodes": [
           "abrupt_changes_after_titration_onset",
@@ -1950,14 +2547,10 @@
           "c_term_tracks_stimulation_course",
           "central_thalamic_dbs_behavioral_responsiveness",
           "central_thalamic_dbs_for_arousal_regulation",
-          "central_thalamic_neurons_regulate_effort_metabolism",
-          "central_thalamic_regions_innervate_premotor_and_supplementary_motor_cortices",
           "central_thalamic_stimulation_may_use_monosynaptic_pathways_to_motor_cortices",
           "central_thalamus_dbs_study",
-          "central_thalamus_stimulation_50_100_hz_behavioural_facilitation",
           "changes_after_continuous_bilateral_stimulation_day_145",
           "characteristics_not_shared_by_all_mcs",
-          "chosen_targets_have_specific_properties_unshared_by_controls",
           "crossover_monthly_dbs_alternation",
           "crs_r_and_secondary_measures_compared_on_vs_off",
           "crs_r_selected_to_assess_dbs_effects",
@@ -1988,7 +2581,6 @@
           "earlier_recovery_statistically_likely_incidental_to_dbs",
           "early_centromedian_thalamus_dbs_studies",
           "electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions",
-          "electrode_contacts_positioned_central_thalamic_regions",
           "electrode_implantation_and_stimulation",
           "first_functional_object_use_and_intelligible_verbalization_day_143",
           "formal_neurobehavioural_assessments_are_essential",
@@ -1996,18 +2588,15 @@
           "generalizability_unknown",
           "improvements_attributable_to_dbs",
           "improvements_in_response_initiation_and_persistence_might_restore_abilities",
-          "improvements_might_reflect_activation_of_frontal_and_basal_ganglia_systems",
           "increased_arousal_scores_with_eye_opening_and_command_responsiveness",
           "limb_movements_higher_with_dbs_on",
           "logistic_regression_distinguish_dbs_effects",
           "logistic_regression_links_improvement_to_stimulation",
           "loss_of_connectivity_underlies_failure",
           "mcs_patient_enrolled_central_thalamic_dbs_trial",
-          "midline_thalamic_nuclei",
           "model_applied_to_improved_behavioural_measures",
           "motor_planning_studies_probe_persistent_states",
           "neurostimulation_programming",
-          "no_fully_executed_movement_sequences",
           "no_further_dbs_for_next_2_months",
           "no_previous_intelligible_verbalization_in_33_evaluations",
           "parameter_selection_for_crossover",
@@ -2032,12 +2621,9 @@
           "significant_differences_for_arousal_limb_movement_oral_feeding",
           "single_subject_multiple_baseline_design",
           "stimulation_frequency_and_intensity_range",
-          "stimulation_produced_acute_arousal_changes",
           "stimulation_protocol_design_and_evaluation",
           "study_focus_plateaued_upper_mcs_patients",
-          "surrounding_thalamic_neuron_contributions_cannot_be_excluded",
           "systematic_changes_linked_to_dbs",
-          "thalamic_neurons_common_final_pathway",
           "titration_phase_assessments",
           "weekly_protocols_tested_stimulation_range",
           "yes_no_responses_not_reliable"
@@ -2049,48 +2635,146 @@
         "best_tier": 0
       },
       "status": "candidate",
-      "opened_round": 1,
-      "decided_round": 2,
-      "decided_by": "B35",
-      "reason": "Candidate link: central thalamic DBS may improve responsiveness by recruiting thalamocortical loops functionally analogous, but not proven identical, to the ALM-related recurrent loops required for preparatory maintenance. This is worth checking because the graph contains anatomical links from central thalamic regions to premotor/supplementary motor cortex and cross-paper links from thalamocortical-loop necessity to DBS-linked behavioral responsiveness, but no direct patient experiment measures such recurrent-loop engagement.",
+      "opened_round": 2,
+      "decided_round": 3,
+      "decided_by": "B42",
+      "reason": "A candidate conjectured link worth checking is the one proposed in P28/P56/P105: thalamocortical dependence of maintained cortical preparatory states could be a mechanistic analogue for why central thalamic DBS was associated with improved responsiveness and some goal-directed behavior in one chronic minimally conscious patient. This is worth retaining as a labeled conjecture because the graph and auditors identify a plausible route via cortical-state dependence and DBS-associated behavioral modulation, but no direct human evidence here shows DBS restored recurrent cortical-state organization or that the same motor-thalamocortical mechanism operated in the patient. The referred-style graph route was effectively checked via the auditors' conjectures and still remains ungrounded as a connection, so candidate is more appropriate than refer.",
       "search": {
-        "round": 1,
+        "round": 2,
         "max_hops": 4,
-        "paths": [
-          [
-            "central_thalamic_dbs_for_arousal_regulation"
-          ],
-          [
-            "central_thalamic_neurons_regulate_effort_metabolism"
-          ],
-          [
-            "central_thalamic_regions_innervate_premotor_and_supplementary_motor_cortices"
-          ]
+        "shared": [
+          {
+            "node": "improvements_in_response_initiation_and_persistence_might_restore_abilities",
+            "side_a": [
+              "ent_sequence_initiation"
+            ],
+            "side_b": [
+              "ent_goal_directed_behavior",
+              "ent_patients_with_severe_disorders_of_consciousness"
+            ],
+            "specificity": 0.492
+          },
+          {
+            "node": "motor_planning_studies_probe_persistent_states",
+            "side_a": [
+              "ent_persistent_recurrent_interactions",
+              "ent_motor_preparation"
+            ],
+            "side_b": [
+              "ent_goal_directed_behavior"
+            ],
+            "specificity": 0.492
+          },
+          {
+            "node": "central_thalamic_dbs_for_arousal_regulation",
+            "side_a": [
+              "ent_cortical_dynamics"
+            ],
+            "side_b": [
+              "ent_patients_with_severe_disorders_of_consciousness",
+              "ent_targeted_deep_brain_stimulation"
+            ],
+            "specificity": 0.477
+          }
         ],
+        "links": [
+          {
+            "source": "cortical_circuits_alone_insufficient",
+            "target": "dbs_modulates_behavioural_responsiveness",
+            "edge_type": "causal",
+            "a": "cortical_circuits_alone_insufficient",
+            "b": "dbs_modulates_behavioural_responsiveness",
+            "side_a": [
+              "ent_passive_relay_station",
+              "rel_8",
+              "rel_10",
+              "ent_temporal_bridging",
+              "rel_9",
+              "ent_short_term_memory",
+              "rel_2",
+              "rel_4",
+              "ent_persistent_recurrent_interactions",
+              "ent_preparatory_activity",
+              "ent_cortex",
+              "ent_motor_thalamus"
+            ],
+            "side_b": [
+              "rel_11",
+              "rel_6",
+              "ent_goal_directed_behavior",
+              "ent_patients_with_severe_disorders_of_consciousness",
+              "ent_targeted_deep_brain_stimulation"
+            ],
+            "specificity": 0.755
+          },
+          {
+            "source": "dbs_modulates_behavioural_responsiveness",
+            "target": "disinhibited_thalamic_neurons_control_cortical_dynamics",
+            "edge_type": "qualifies",
+            "a": "disinhibited_thalamic_neurons_control_cortical_dynamics",
+            "b": "dbs_modulates_behavioural_responsiveness",
+            "side_a": [
+              "rel_12",
+              "ent_cortical_dynamics",
+              "ent_cortical_state"
+            ],
+            "side_b": [
+              "rel_11",
+              "rel_6",
+              "ent_goal_directed_behavior",
+              "ent_patients_with_severe_disorders_of_consciousness",
+              "ent_targeted_deep_brain_stimulation"
+            ],
+            "specificity": 0.755
+          },
+          {
+            "source": "dbs_modulates_behavioural_responsiveness",
+            "target": "motor_thalamus_considered_relay",
+            "edge_type": "qualifies",
+            "a": "motor_thalamus_considered_relay",
+            "b": "dbs_modulates_behavioural_responsiveness",
+            "side_a": [
+              "ent_passive_relay_station",
+              "ent_temporal_bridging",
+              "ent_sequence_initiation",
+              "ent_cortex",
+              "ent_motor_thalamus"
+            ],
+            "side_b": [
+              "rel_11",
+              "rel_6",
+              "ent_goal_directed_behavior",
+              "ent_patients_with_severe_disorders_of_consciousness",
+              "ent_targeted_deep_brain_stimulation"
+            ],
+            "specificity": 0.755
+          }
+        ],
+        "n_shared": 7,
+        "n_links": 33,
+        "paths": [],
         "nearest": [],
-        "note": "A node refers to both sides."
+        "note": "7 node(s) refer to both sides and 33 edge(s) join the sides; the most specific are kept."
       },
       "possible_links": [
         {
           "link_id": "gap_2_L1",
           "gap_id": "gap_2",
           "agent_name": "Methodology",
-          "round": 2,
-          "description": "Central thalamic DBS may improve responsiveness by recruiting thalamocortical loops functionally analogous, but not proven identical, to the ALM-related recurrent loops required for preparatory maintenance.",
-          "reasoning": "The reasoning starts from mouse evidence that thalamocortical interaction is necessary for maintaining preparatory cortical activity and from human anatomical/background evidence that the stimulated central thalamic region innervates premotor/supplementary motor cortices and was linked to behavioral modulation. The graph joins these by cross-paper support/causal edges, but no direct patient experiment measures recurrent loop engagement.",
+          "round": 3,
+          "description": "A conjectured link is that thalamocortical dependence of maintained cortical preparatory states could help explain why central thalamic DBS was associated with improved responsiveness in one chronic minimally conscious patient.",
+          "reasoning": "Starting from the ALM finding that cortical preparatory activity depends on recurrent thalamocortical interactions and from the single-patient DBS association, one could hypothesize that stimulating central thalamic circuitry may restore or stabilize distributed cortical states needed for goal-directed behavior. However, the corpus does not directly measure such state restoration in the patient, and the human target is not the same motor-thalamic preparation tested in mouse.",
           "from_nodes": [
             "cortical_circuits_alone_insufficient",
-            "persistent_activity_requires_thalamic_excitation_and_vice_versa",
-            "motor_thalamus_receives_motor_cortex_feedback"
+            "persistent_activity_requires_thalamic_excitation_and_vice_versa"
           ],
           "to_nodes": [
-            "central_thalamic_regions_innervate_premotor_and_supplementary_motor_cortices",
             "dbs_modulates_behavioural_responsiveness",
-            "frontocentral_cortical_activations_support_localization"
+            "behaviours_increased_when_dbs_on"
           ],
-          "would_establish": "Simultaneous cortical and thalamic recordings or imaging during central thalamic DBS showing DBS-dependent recruitment of recurrent thalamocortical dynamics tied to behavioral improvement, and disruption of those dynamics abolishing the benefit, would support it; absence of such loop recruitment despite behavioral effects would weigh against it.",
-          "plausibility": 6,
-          "proposal_id": "P41",
+          "would_establish": "Record cortical population dynamics before and during central thalamic DBS in comparable patients and show that DBS selectively restores organized thalamocortical state structure that covaries with improved behavior; refute it by finding behavioral improvement without corresponding cortical-state stabilization or by showing effects arise from non-thalamocortical confounds.",
+          "plausibility": 4,
+          "proposal_id": "P28",
           "decision": "recorded",
           "scientist_verdict": null
         },
@@ -2098,20 +2782,20 @@
           "link_id": "gap_2_L2",
           "gap_id": "gap_2",
           "agent_name": "Theoretical",
-          "round": 2,
-          "description": "Central thalamic DBS may improve responsiveness by recruiting thalamocortical networks that overlap functionally, but not necessarily anatomically, with the recurrent thalamocortical mechanisms shown in mouse ALM preparation.",
-          "reasoning": "The graph provides a mechanistic bridge from central thalamic projections to premotor/supplementary motor cortex and frontal activation compatibility on the clinical side, and recurrent thalamocortical necessity on the mouse ALM side. Relevant starting nodes are central_thalamic_regions_innervate_premotor_and_supplementary_motor_cortices, central_thalamic_stimulation_may_use_monosynaptic_pathways_to_motor_cortices, cortical_circuits_alone_insufficient, and motor_thalamus_receives_motor_cortex_feedback. But no node reports direct measurement of the same loop mechanism in the patient.",
+          "round": 3,
+          "description": "Motor-thalamic recurrent control of cortical state could be a mechanistic analogue, not direct evidence, for why central thalamic DBS is associated with improved goal-directed behavior in a minimally conscious patient.",
+          "reasoning": "The reasoning starts from ALM evidence that thalamocortical recurrence is necessary for maintaining preparatory cortical activity and from the DBS finding that central thalamic stimulation was associated with improved responsiveness. The graph also contains model/framework nodes linking thalamic influence to cortical dynamics. But no grounded path directly shows that the patient’s behavioral gains were mediated by the same kind of recurrent motor-thalamocortical mechanism.",
           "from_nodes": [
             "cortical_circuits_alone_insufficient",
-            "motor_thalamus_receives_motor_cortex_feedback"
+            "persistent_activity_requires_thalamic_excitation_and_vice_versa"
           ],
           "to_nodes": [
-            "central_thalamic_regions_innervate_premotor_and_supplementary_motor_cortices",
-            "dbs_modulates_behavioural_responsiveness"
+            "dbs_modulates_behavioural_responsiveness",
+            "behaviours_increased_when_dbs_on"
           ],
-          "would_establish": "Simultaneous cortical recordings/imaging during central thalamic DBS showing stimulation-dependent recruitment of recurrent thalamocortical dynamics analogous to those implicated in preparatory maintenance, and disruption of those dynamics abolishing the behavioral benefit; absence of such loop recruitment would weigh against the link.",
-          "plausibility": 5,
-          "proposal_id": "P67",
+          "would_establish": "Direct recording or imaging showing DBS-dependent reorganization of identified thalamocortical network dynamics that covaries with and predicts restored goal-directed behavior, and loss of that behavior when those dynamics are disrupted, would establish it; failure to detect such network changes despite behavioral modulation would weaken it.",
+          "plausibility": 4,
+          "proposal_id": "P56",
           "decision": "recorded",
           "scientist_verdict": null
         },
@@ -2119,27 +2803,130 @@
           "link_id": "gap_2_L3",
           "gap_id": "gap_2",
           "agent_name": "Empirical",
-          "round": 2,
-          "description": "Central thalamic DBS may recruit frontal/motor thalamocortical loops that are analogous in architecture, but not demonstrated identical in mechanism, to the ALM-related preparatory loop.",
-          "reasoning": "The graph joins the clinical side to motor-cortex/thalamus circuitry by anatomical projections from central thalamic regions to premotor/supplementary motor cortices and by cross-paper edges from thalamocortical-loop necessity to DBS responsiveness, but no direct experiment measures ALM-like loop dynamics in the DBS patient.",
+          "round": 3,
+          "description": "Motor-thalamic recurrent control of cortical state in preparation tasks could be mechanistically related to DBS-associated gains in responsiveness and goal-directed behavior through thalamic modulation of connected cortical networks.",
+          "reasoning": "The starting side-A nodes show that thalamocortical recurrence is necessary for maintaining ALM preparatory cortical state in mice (cortical_circuits_alone_insufficient). The side-B nodes show that central thalamic DBS in one chronic MCS patient was associated with improved responsiveness and behavior (dbs_modulates_behavioural_responsiveness). The graph also includes an indirect cortex-facing bridge in the patient paper (central_thalamic_dbs_for_arousal_regulation) and model statements about thalamic control of cortical dynamics, but no direct human measurement links the behavioral changes to recurrent cortical-state reorganization.",
           "from_nodes": [
             "cortical_circuits_alone_insufficient",
-            "motor_thalamus_receives_motor_cortex_feedback",
-            "direct_cortex_thalamus_loop"
+            "disinhibited_thalamic_neurons_control_cortical_dynamics"
           ],
           "to_nodes": [
-            "central_thalamic_regions_innervate_premotor_and_supplementary_motor_cortices",
             "dbs_modulates_behavioural_responsiveness",
-            "frontocentral_cortical_activations_support_localization"
+            "central_thalamic_dbs_for_arousal_regulation"
           ],
-          "would_establish": "Simultaneous cortical and thalamic recordings or imaging during central thalamic DBS showing recurrent thalamocortical activity changes with behavioral improvement, and showing dependence on loop integrity analogous to the mouse ALM circuit, would support it; absence of such loop engagement during behavioral changes would weigh against it.",
-          "plausibility": 5,
-          "proposal_id": "P109",
+          "would_establish": "Direct cortical recordings in DBS-on versus DBS-off states showing stimulation-linked reorganization of frontal/motor cortical dynamics that covaries with improved goal-directed behavior, or absence of such changes despite behavioral effects.",
+          "plausibility": 4,
+          "proposal_id": "P105",
           "decision": "recorded",
           "scientist_verdict": null
         }
       ],
-      "bridged_by": []
+      "bridged_by": [],
+      "referrals": []
     }
-  ]
+  ],
+  "original": {
+    "text": "The motor thalamus functions as an active driver of cortical state and sequence initiation rather than a passive relay station, providing necessary persistent recurrent interactions to maintain preparatory activity and goal-directed sequences.",
+    "relationship_ids": [
+      "rel_1",
+      "rel_2",
+      "rel_3",
+      "rel_4",
+      "rel_5"
+    ],
+    "ends": {
+      "rel_1": [
+        "motor thalamus",
+        "cortical state"
+      ],
+      "rel_2": [
+        "motor thalamus",
+        "sequence initiation"
+      ],
+      "rel_3": [
+        "motor thalamus",
+        "preparatory activity"
+      ],
+      "rel_4": [
+        "motor thalamus",
+        "goal-directed sequences"
+      ],
+      "rel_5": [
+        "motor thalamus",
+        "passive relay station"
+      ]
+    },
+    "entity_ids": [
+      "ent_motor_thalamus",
+      "ent_cortical_state",
+      "ent_sequence_initiation",
+      "ent_persistent_recurrent_interactions",
+      "ent_preparatory_activity",
+      "ent_goal_directed_sequences",
+      "ent_motor_preparation",
+      "ent_passive_relay_station"
+    ],
+    "parts": [
+      {
+        "quote": "The motor thalamus functions as an active driver of cortical state",
+        "standing": "partly_supported",
+        "refined": "narrowed",
+        "statement_ids": [
+          "st_core",
+          "st_mech_1"
+        ],
+        "reason": "Direct perturbation and whole-cell evidence support active driving of ALM preparatory cortical state in the mouse delayed-response task, especially short-latency ALM collapse and hyperpolarization after thalamic silencing, but do not establish motor-thalamic control of cortical state broadly across cortex or tasks.",
+        "test": "Test generalization by perturbing identified motor-thalamic populations while recording state dynamics in additional cortical areas, tasks, and species.",
+        "set_by": "thalmod"
+      },
+      {
+        "quote": "and sequence initiation",
+        "standing": "untested",
+        "refined": "narrowed",
+        "statement_ids": [
+          "st_open_1"
+        ],
+        "reason": "Support comes mainly from simulations of motif transitions and flexible sequence generation; the direct in vivo evidence in this corpus concerns maintenance of preparatory activity, not actual sequence initiation.",
+        "test": "Causally perturb identified motor-thalamic circuits during the onset of real behavioral or neural sequences in behaving animals and measure effects on sequence initiation.",
+        "set_by": "thalmod"
+      },
+      {
+        "quote": "rather than a passive relay station",
+        "standing": "supported",
+        "refined": "narrowed",
+        "statement_ids": [
+          "st_core"
+        ],
+        "reason": "Selective persistent delay activity, reciprocal corticothalamic dependence, and strong thalamic influence on ALM support rejecting a purely passive relay role in the ALM-linked motor-preparation context, but not across all thalamic nuclei and behaviors.",
+        "test": "",
+        "set_by": "thalmod"
+      },
+      {
+        "quote": "providing necessary persistent recurrent interactions to maintain preparatory activity",
+        "standing": "supported",
+        "refined": "narrowed",
+        "statement_ids": [
+          "st_core",
+          "st_mech_1",
+          "st_claim_2"
+        ],
+        "reason": "Direct perturbation evidence shows reciprocal ALM-thalamic interactions are necessary to maintain preparatory activity in the studied mouse task, though exact synaptic architecture, cell types, sufficiency, and nonlinear implementation remain unresolved.",
+        "test": "",
+        "set_by": "thalmod"
+      },
+      {
+        "quote": "and goal-directed sequences",
+        "standing": "untested",
+        "refined": "narrowed",
+        "statement_ids": [
+          "st_open_2",
+          "st_open_3"
+        ],
+        "reason": "The corpus does not directly show necessity of motor-thalamic recurrent interactions for maintaining real goal-directed sequences in vivo; support is mainly model-based, and the human DBS case does not demonstrate fully executed movement sequences.",
+        "test": "Disrupt motor-thalamocortical recurrence during execution of real multi-step goal-directed sequences and test for selective loss of sequence maintenance.",
+        "set_by": "thalmod"
+      }
+    ]
+  },
+  "evolution": "The hypothesis was narrowed to the mouse ALM delayed-response task, where the evidence directly supports an active, non-relay motor-thalamic role in maintaining preparatory cortical state and activity. Its mechanism was sharpened from a general recurrent account to a more specific one in which thalamic silencing rapidly removes excitatory support to ALM, with pathway exclusions limited to the measured short-latency window and with weaker wording for comparator inputs. Broader readings about short-term memory and temporal bridging were kept, but only as interpretive extensions rather than direct findings. The original sequence-initiation and goal-directed-sequence components were retained as open questions because this corpus does not test them directly in vivo. The human DBS finding was preserved as a separate, narrow single-case association rather than merged into the motor-thalamus core, and stronger causal or region-specific mechanistic interpretations were set aside."
 }
