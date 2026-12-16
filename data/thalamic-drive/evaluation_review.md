@@ -1,0 +1,646 @@
+# What the judge said: 20261215T172600Z_gpt-5.4_pilot1i
+
+Judge: openai gpt-5.4, effort high, prompts v3. The judge was checked with planted errors only, not against a scientist. The judge is the model that wrote this hypothesis, so it may be lenient with its own writing.
+
+Each passage is quoted in its own words and marked with what the judge says it does: *states* the assertion, states the *reverse*, or is *weaker*.
+
+## Version 0
+
+- CAI-support: 0.53 (16 of 30): 11 supported, 5 combined, 0 opposite, 14 partly, 0 not found
+- ICR: 0.80 (8 of 10)
+- Novelty: 0.40 (4 of 10)
+
+### Combined: no single passage states it, several together do: 5
+
+- **claim_0** (claim), `combined`: The motor thalamus functions as an active driver of sequence initiation.
+  - *Why together:* P13 shows active thalamic control of cortical dynamics, and P17 places that preparatory thalamocortical control at rapid transitions between learned motifs, implying an active role in initiating sequence elements. (joins disinhibited_thalamic_neurons_control_cortical_dynamics, preparatory_thalamocortical_network_supports_transitions)
+  - weaker: "a small number of disinhibited thalamic neurons can control cortical dynamics to generate specific motor output" (logiaco-cellreport-2021.pdf, `disinhibited_thalamic_neurons_control_cortical_dynamics`)
+  - weaker: "special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs" (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+- **claim_2** (claim), `combined`: Temporal bridging requires persistent recurrent interactions between the cortex and the motor thalamus.
+  - *Why together:* P3 identifies motor preparation as the process that links past events to future movements, and P7 says maintaining persistent activity in ALM requires reciprocal excitation with the thalamus, so together they support that this temporal bridging depends on recurrent cortex-thalamus interactions. (joins motor_preparation_particular_short_term_memory, thalamus_is_key_circuit_node_in_motor_preparation)
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "Motor preparation is a particular short-term memory that links past events and anticipation of future movements." (Guo-nature-2017.pdf, `motor_preparation_particular_short_term_memory`)
+  - weaker: "suggest that persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - weaker: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "thalamic units that are themselves bidirectionally connected to a recurrent cortical network." (logiaco-cellreport-2021.pdf, `model_thalamocortical_motif_control`)
+  - weaker: "the motor thalamus also receives feedback from motor cortex" (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+  - weaker: "special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs." (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+  - weaker: "motor planning is a prospective form of short-term memory (STM) that links past events and future movements." (svoboda-currentopinion-2018-.pdf, `motor_planning_as_short_term_memory`)
+  - weaker: "STM is often represented by 'persistent' changes in spike rates, or slow dynamics in spike rates, that can be maintained internally, in the absence of sensory input" (svoboda-currentopinion-2018-.pdf, `stm_persistent_spike_rate_changes`)
+- **rel_5** (relationship), `combined`: motor thalamus is not merely passive relay station
+  - *Why together:* P9 contrasts the conventional relay view with a direct cortex-thalamus loop, and P5 says the thalamus and ALM directly excite each other and that the thalamus is a key circuit node, together supporting that motor thalamus is more than a passive relay. (joins thalamus_is_key_circuit_node_in_motor_preparation, direct_cortex_thalamus_loop)
+  - weaker: "The ALM drives the thalamus." (Guo-nature-2017.pdf, `alm_drives_thalamus`)
+  - weaker: "a major source of driving excitation to the higher-order thalamus (thal ALM )" (Guo-nature-2017.pdf, `alm_major_source_to_higher_order_thalamus`)
+  - weaker: "require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "thalamic neurons exhibited selective persistent delay activity that predicted movement direction." (Guo-nature-2017.pdf, `thalamic_selective_persistent_delay_activity`)
+  - weaker: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "the thalamus is a circuit hub in motor preparation" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "The thalamus is required for motor preparation" (Guo-nature-2017.pdf, `thalamus_required_for_motor_preparation`)
+  - weaker: "in addition to the conventional loop from cortex through the basal ganglia and thalamus and back to cortex, there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "However, the motor thalamus also receives feedback from motor cortex" (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+- **rel_9** (relationship), `combined`: persistent recurrent interactions are required for short-term memory
+  - *Why together:* P1 and P4 say sustaining the relevant persistent/preparatory activity requires reciprocal thalamocortical excitation, and P2 identifies motor preparation as a form of short-term memory. (joins cortical_circuits_alone_insufficient, motor_preparation_particular_short_term_memory, persistent_activity_requires_thalamic_excitation_and_vice_versa)
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "Motor preparation is a particular short-term memory that links past events and anticipation of future movements." (Guo-nature-2017.pdf, `motor_preparation_particular_short_term_memory`)
+  - weaker: "persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - weaker: "maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "Short-term memory is represented by changes in spike rates that are maintained internally, in the absence of sustained sensory input." (Guo-nature-2017.pdf, `short_term_memory_internal_spike_rates`)
+  - weaker: "motor planning is a prospective form of short-term memory (STM) that links past events and future movements." (svoboda-currentopinion-2018-.pdf, `motor_planning_as_short_term_memory`)
+  - weaker: "STM is often represented by 'persistent' changes in spike rates, or slow dynamics in spike rates, that can be maintained internally, in the absence of sensory input [15-18,19 ,20] ." (svoboda-currentopinion-2018-.pdf, `stm_persistent_spike_rate_changes`)
+- **rel_9** (mechanism step), `combined`: persistent recurrent interactions support short-term memory
+  - *Why together:* P1 and P4 link reciprocal thalamocortical excitation to maintaining the relevant motor-preparatory activity, and P2 says motor preparation is a short-term memory. (joins cortical_circuits_alone_insufficient, motor_preparation_particular_short_term_memory, persistent_activity_requires_thalamic_excitation_and_vice_versa)
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "Motor preparation is a particular short-term memory that links past events and anticipation of future movements." (Guo-nature-2017.pdf, `motor_preparation_particular_short_term_memory`)
+  - weaker: "persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - weaker: "maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "Short-term memory is represented by changes in spike rates that are maintained internally, in the absence of sustained sensory input." (Guo-nature-2017.pdf, `short_term_memory_internal_spike_rates`)
+  - weaker: "motor planning is a prospective form of short-term memory (STM) that links past events and future movements." (svoboda-currentopinion-2018-.pdf, `motor_planning_as_short_term_memory`)
+  - weaker: "STM is often represented by 'persistent' changes in spike rates, or slow dynamics in spike rates, that can be maintained internally, in the absence of sensory input [15-18,19 ,20] ." (svoboda-currentopinion-2018-.pdf, `stm_persistent_spike_rate_changes`)
+
+### Partly: the passages are weaker, narrower or only related: 14
+
+- **claim_0** (claim), `partly`: The motor thalamus provides necessary persistent recurrent interactions to maintain preparatory activity.
+  - weaker: "The ALM drives the thalamus." (Guo-nature-2017.pdf, `alm_drives_thalamus`)
+  - weaker: "a major source of driving excitation to the higher-order thalamus (thal ALM )" (Guo-nature-2017.pdf, `alm_major_source_to_higher_order_thalamus`)
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "powerful driving influence of the thal ALM on the ALM" (Guo-nature-2017.pdf, `thal_alm_powerful_driving_influence`)
+  - weaker: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "there is a second loop directly between cortex and thalamus" (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "the motor thalamus also receives feedback from motor cortex" (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+  - weaker: "special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs" (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+- **claim_0** (claim), `partly`: The motor thalamus provides necessary persistent recurrent interactions to maintain goal-directed sequences.
+  - weaker: "thalamocortical loops controlled by basal ganglia outputs that can flexibly and extensibly generate sequences" (logiaco-cellreport-2021.pdf, `developed_thalamocortical_loop_model`)
+  - weaker: "there is a second loop directly between cortex and thalamus" (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "the motor thalamus also receives feedback from motor cortex" (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+  - weaker: "special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs" (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+  - weaker: "the recurrent system comprising motor cortex, the basal ganglia, and thalamus ... a role in the learning and execution of skilled motor sequences" (logiaco-cellreport-2021.pdf, `recurrent_system_role_skilled_motor_sequences`)
+  - weaker: "If the thalamic units associated with each sequence component are segregated, many motor outputs can be learned without interference and then combined in arbitrary orders for the flexible production of long and complex motor sequences" (logiaco-cellreport-2021.pdf, `segregated_thalamic_units_enable_flexible_sequences`)
+- **claim_1** (claim), `partly`: Targeted deep-brain stimulation of the central thalamus can restore goal-directed behavior in patients with severe disorders of consciousness.
+  - weaker: "The frequency of specific cognitively mediated behaviours (primary outcome measures) and functional limb control and oral feeding (secondary outcome measures) increased during periods in which DBS was on as compared with periods in which it was off." (schiff-nature-2007.pdf, `behaviours_increased_when_dbs_on`)
+  - weaker: "we show that bilateral deep brain electrical stimulation (DBS) of the central thalamus modulates behavioural responsiveness in a patient who remained in MCS for 6 yr following traumatic brain injury before the intervention." (schiff-nature-2007.pdf, `dbs_modulates_behavioural_responsiveness`)
+  - weaker: "DBS can promote significant late functional recovery from severe traumatic brain injury." (schiff-nature-2007.pdf, `dbs_promotes_late_functional_recovery`)
+  - weaker: "Logistic regression modelling shows a statistical linkage between the observed functional improvements and recent stimulation history." (schiff-nature-2007.pdf, `logistic_regression_links_improvement_to_stimulation`)
+- **claim_1** (claim), `partly`: Targeted deep-brain stimulation of the central thalamus can reorganize cortical dynamics in patients with severe disorders of consciousness.
+  - weaker: "the central lateral nucleus and surrounding paralaminar regions widely innervate the premotor and supplementary motor cortices, providing several monosynaptic pathways that might have been stimulated in our study 20 ." (schiff-nature-2007.pdf, `central_thalamic_stimulation_may_use_monosynaptic_pathways_to_motor_cortices`)
+  - weaker: "We conclude that mesial frontal regions within the supplementary motor area, anterior cingulate cortex and other frontal cortical regions were activated by the electrical stimulation." (schiff-nature-2007.pdf, `electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions`)
+  - weaker: "The frontocentral predominance of cortical activations that were associated with activation of the left DBS lead contacts support this localization" (schiff-nature-2007.pdf, `frontocentral_cortical_activations_support_localization`)
+  - weaker: "We show that a small number of disinhibited thalamic neurons can control cortical dynamics to generate specific motor output in a noise-robust way." (logiaco-cellreport-2021.pdf, `disinhibited_thalamic_neurons_control_cortical_dynamics`)
+  - weaker: "''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs." (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+- **claim_2** (claim), `partly`: Short-term memory requires persistent recurrent interactions between the cortex and the motor thalamus.
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "Motor preparation is a particular short-term memory that links past events and anticipation of future movements." (Guo-nature-2017.pdf, `motor_preparation_particular_short_term_memory`)
+  - weaker: "suggest that persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - weaker: "Short-term memory is represented by changes in spike rates that are maintained internally, in the absence of sustained sensory input." (Guo-nature-2017.pdf, `short_term_memory_internal_spike_rates`)
+  - weaker: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "thalamic units that are themselves bidirectionally connected to a recurrent cortical network." (logiaco-cellreport-2021.pdf, `model_thalamocortical_motif_control`)
+  - weaker: "the motor thalamus also receives feedback from motor cortex" (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+  - weaker: "special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs." (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+  - weaker: "motor planning is a prospective form of short-term memory (STM) that links past events and future movements." (svoboda-currentopinion-2018-.pdf, `motor_planning_as_short_term_memory`)
+  - weaker: "STM is often represented by 'persistent' changes in spike rates, or slow dynamics in spike rates, that can be maintained internally, in the absence of sensory input" (svoboda-currentopinion-2018-.pdf, `stm_persistent_spike_rate_changes`)
+- **rel_1** (relationship), `partly`: motor thalamus functions as an active driver of cortical state
+  - weaker: "Our results show that persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "powerful driving influence of the thal ALM on the ALM, compared to the influence of cortical areas" (Guo-nature-2017.pdf, `thal_alm_powerful_driving_influence`)
+  - weaker: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "Our results show that the thalamus is a circuit hub in motor preparation" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "a small number of disinhibited thalamic neurons can control cortical dynamics to generate specific motor output in a noise-robust way." (logiaco-cellreport-2021.pdf, `disinhibited_thalamic_neurons_control_cortical_dynamics`)
+  - weaker: "special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "a single ''preparatory'' thalamocortical network can produce fast cortical dynamics" (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+- **rel_6** (relationship), `partly`: targeted deep-brain stimulation restores goal-directed behavior
+  - weaker: "The frequency of specific cognitively mediated behaviours (primary outcome measures) and functional limb control and oral feeding (secondary outcome measures) increased during periods in which DBS was on as compared with periods in which it was off." (schiff-nature-2007.pdf, `behaviours_increased_when_dbs_on`)
+  - weaker: "DBS in the central thalamus could promote behavioural responsiveness in a patient in a chronic MCS" (schiff-nature-2007.pdf, `central_thalamic_dbs_behavioral_responsiveness`)
+  - weaker: "we show that bilateral deep brain electrical stimulation (DBS) of the central thalamus modulates behavioural responsiveness in a patient who remained in MCS for 6 yr following traumatic brain injury before the intervention." (schiff-nature-2007.pdf, `dbs_modulates_behavioural_responsiveness`)
+  - weaker: "These findings provide evidence that DBS can promote significant late functional recovery from severe traumatic brain injury." (schiff-nature-2007.pdf, `dbs_promotes_late_functional_recovery`)
+  - weaker: "Logistic regression modelling shows a statistical linkage between the observed functional improvements and recent stimulation history." (schiff-nature-2007.pdf, `logistic_regression_links_improvement_to_stimulation`)
+- **rel_6** (mechanism step), `partly`: targeted deep-brain stimulation restores goal-directed behavior
+  - weaker: "The frequency of specific cognitively mediated behaviours (primary outcome measures) and functional limb control and oral feeding (secondary outcome measures) increased during periods in which DBS was on as compared with periods in which it was off." (schiff-nature-2007.pdf, `behaviours_increased_when_dbs_on`)
+  - weaker: "DBS in the central thalamus could promote behavioural responsiveness in a patient in a chronic MCS" (schiff-nature-2007.pdf, `central_thalamic_dbs_behavioral_responsiveness`)
+  - weaker: "we show that bilateral deep brain electrical stimulation (DBS) of the central thalamus modulates behavioural responsiveness in a patient who remained in MCS for 6 yr following traumatic brain injury before the intervention." (schiff-nature-2007.pdf, `dbs_modulates_behavioural_responsiveness`)
+  - weaker: "These findings provide evidence that DBS can promote significant late functional recovery from severe traumatic brain injury." (schiff-nature-2007.pdf, `dbs_promotes_late_functional_recovery`)
+  - weaker: "Logistic regression modelling shows a statistical linkage between the observed functional improvements and recent stimulation history." (schiff-nature-2007.pdf, `logistic_regression_links_improvement_to_stimulation`)
+- **rel_7** (relationship), `partly`: targeted deep-brain stimulation reorganizes cortical dynamics
+  - weaker: "the central lateral nucleus and surrounding paralaminar regions widely innervate the premotor and supplementary motor cortices, providing several monosynaptic pathways that might have been stimulated in our study 20 ." (schiff-nature-2007.pdf, `central_thalamic_stimulation_may_use_monosynaptic_pathways_to_motor_cortices`)
+  - weaker: "mesial frontal regions within the supplementary motor area, anterior cingulate cortex and other frontal cortical regions were activated by the electrical stimulation." (schiff-nature-2007.pdf, `electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions`)
+  - weaker: "The frontocentral predominance of cortical activations that were associated with activation of the left DBS lead contacts support this localization, but we cannot exclude the possibility of contributions from surrounding thalamic neurons (see Supplementary Information)." (schiff-nature-2007.pdf, `frontocentral_cortical_activations_support_localization`)
+- **rel_7** (mechanism step), `partly`: targeted deep-brain stimulation targets central thalamus
+  - weaker: "the central lateral nucleus and surrounding paralaminar regions widely innervate the premotor and supplementary motor cortices, providing several monosynaptic pathways that might have been stimulated in our study 20 ." (schiff-nature-2007.pdf, `central_thalamic_stimulation_may_use_monosynaptic_pathways_to_motor_cortices`)
+- **rel_7** (mechanism step), `partly`: targeted deep-brain stimulation reorganizes cortical dynamics
+  - weaker: "the central lateral nucleus and surrounding paralaminar regions widely innervate the premotor and supplementary motor cortices, providing several monosynaptic pathways that might have been stimulated in our study 20 ." (schiff-nature-2007.pdf, `central_thalamic_stimulation_may_use_monosynaptic_pathways_to_motor_cortices`)
+  - weaker: "mesial frontal regions within the supplementary motor area, anterior cingulate cortex and other frontal cortical regions were activated by the electrical stimulation." (schiff-nature-2007.pdf, `electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions`)
+  - weaker: "The frontocentral predominance of cortical activations that were associated with activation of the left DBS lead contacts support this localization, but we cannot exclude the possibility of contributions from surrounding thalamic neurons (see Supplementary Information)." (schiff-nature-2007.pdf, `frontocentral_cortical_activations_support_localization`)
+- **rel_8** (relationship), `partly`: persistent recurrent interactions are required for motor preparation
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "suggest that persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - weaker: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "The thalamus is required for motor preparation" (Guo-nature-2017.pdf, `thalamus_required_for_motor_preparation`)
+- **rel_10** (relationship), `partly`: persistent recurrent interactions are required for temporal bridging
+  - weaker: "persistent preparatory activity cannot be sustained ... require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "suggest that persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - weaker: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs." (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+- **rel_10** (mechanism step), `partly`: persistent recurrent interactions support temporal bridging
+  - weaker: "persistent preparatory activity cannot be sustained ... require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "suggest that persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - weaker: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "a model incorporating thalamocortical loops controlled by basal ganglia outputs that can flexibly and extensibly generate sequences." (logiaco-cellreport-2021.pdf, `developed_thalamocortical_loop_model`)
+  - weaker: "''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs." (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+
+### Supported: a passage states it: 11
+
+- **claim_0** (claim), `supported`: The motor thalamus functions as an active driver of cortical state.
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "powerful driving influence of the thal ALM on the ALM" (Guo-nature-2017.pdf, `thal_alm_powerful_driving_influence`)
+  - weaker: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - states: "a small number of disinhibited thalamic neurons can control cortical dynamics to generate specific motor output" (logiaco-cellreport-2021.pdf, `disinhibited_thalamic_neurons_control_cortical_dynamics`)
+  - weaker: "the dynamics needed to execute a specific motif in a noise-robust manner can be generated solely by adjusting the synapses between cortex and motif-specific thalamic units" (logiaco-cellreport-2021.pdf, `motif_dynamics_from_cortex_thalamus_synapses`)
+  - weaker: "a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs" (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+- **claim_0** (claim), `supported`: The motor thalamus is not a passive relay station.
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "powerful driving influence of the thal ALM on the ALM" (Guo-nature-2017.pdf, `thal_alm_powerful_driving_influence`)
+  - weaker: "thalamic neurons exhibited selective persistent delay activity that predicted movement direction." (Guo-nature-2017.pdf, `thalamic_selective_persistent_delay_activity`)
+  - weaker: "revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "the thalamus is a circuit hub in motor preparation" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "there is a second loop directly between cortex and thalamus" (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - states: "a small number of disinhibited thalamic neurons can control cortical dynamics to generate specific motor output" (logiaco-cellreport-2021.pdf, `disinhibited_thalamic_neurons_control_cortical_dynamics`)
+  - weaker: "the dynamics needed to execute a specific motif in a noise-robust manner can be generated solely by adjusting the synapses between cortex and motif-specific thalamic units" (logiaco-cellreport-2021.pdf, `motif_dynamics_from_cortex_thalamus_synapses`)
+  - weaker: "the motor thalamus also receives feedback from motor cortex" (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+  - weaker: "special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs" (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+- **claim_2** (claim), `supported`: Motor preparation requires persistent recurrent interactions between the cortex and the motor thalamus.
+  - weaker: "the ALM and thal ALM contribute to motor preparation." (Guo-nature-2017.pdf, `alm_and_thal_alm_contribute_to_motor_preparation`)
+  - states: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "suggest that persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - states: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "the thalamus is a circuit hub in motor preparation" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "The thalamus is required for motor preparation" (Guo-nature-2017.pdf, `thalamus_required_for_motor_preparation`)
+  - weaker: "there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "thalamic units that are themselves bidirectionally connected to a recurrent cortical network." (logiaco-cellreport-2021.pdf, `model_thalamocortical_motif_control`)
+  - weaker: "the motor thalamus also receives feedback from motor cortex" (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+  - weaker: "special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs." (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+  - weaker: "motor planning is a prospective form of short-term memory (STM) that links past events and future movements." (svoboda-currentopinion-2018-.pdf, `motor_planning_as_short_term_memory`)
+  - weaker: "STM is often represented by 'persistent' changes in spike rates, or slow dynamics in spike rates, that can be maintained internally, in the absence of sensory input" (svoboda-currentopinion-2018-.pdf, `stm_persistent_spike_rate_changes`)
+- **rel_3** (relationship), `supported`: motor thalamus provides necessary persistent recurrent interactions for maintaining preparatory activity
+  - weaker: "the frontal cortex (ALM) as a major source of driving excitation to the higher-order thalamus (thal ALM )" (Guo-nature-2017.pdf, `alm_major_source_to_higher_order_thalamus`)
+  - states: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone ... but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - states: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "the motor thalamus also receives feedback from motor cortex" (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+- **rel_3** (mechanism step), `supported`: motor thalamus provides persistent recurrent interactions
+  - weaker: "the frontal cortex (ALM) as a major source of driving excitation to the higher-order thalamus (thal ALM )" (Guo-nature-2017.pdf, `alm_major_source_to_higher_order_thalamus`)
+  - weaker: "require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - states: "requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "the motor thalamus also receives feedback from motor cortex" (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+- **rel_3** (mechanism step), `supported`: persistent recurrent interactions maintain preparatory activity
+  - states: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone ... but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - states: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+- **rel_6** (mechanism step), `supported`: targeted deep-brain stimulation targets central thalamus
+  - weaker: "DBS in the central thalamus" (schiff-nature-2007.pdf, `central_thalamic_dbs_behavioral_responsiveness`)
+  - states: "we implanted DBS electrodes bilaterally within the central thalamus" (schiff-nature-2007.pdf, `dbs_implantation_central_thalamus_patient`)
+  - weaker: "targeting the anterior intralaminar thalamic nuclei and adjacent paralaminar regions of thalamic association nuclei bilaterally" (schiff-nature-2007.pdf, `dbs_implantation_targeting_thalamic_regions`)
+  - states: "bilateral deep brain electrical stimulation (DBS) of the central thalamus" (schiff-nature-2007.pdf, `dbs_modulates_behavioural_responsiveness`)
+  - weaker: "The frontocentral predominance of cortical activations that were associated with activation of the left DBS lead contacts support this localization, but we cannot exclude the possibility of contributions from surrounding thalamic neurons (see Supplementary Information)." (schiff-nature-2007.pdf, `frontocentral_cortical_activations_support_localization`)
+- **rel_8** (mechanism step), `supported`: cortex engages in persistent recurrent interactions with motor thalamus
+  - states: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "suggest that persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - states: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+- **rel_8** (mechanism step), `supported`: persistent recurrent interactions support motor preparation
+  - weaker: "the ALM and thal ALM contribute to motor preparation." (Guo-nature-2017.pdf, `alm_and_thal_alm_contribute_to_motor_preparation`)
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "suggest that persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - states: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "The thalamus is required for motor preparation" (Guo-nature-2017.pdf, `thalamus_required_for_motor_preparation`)
+- **rel_9** (mechanism step), `supported`: cortex engages in persistent recurrent interactions with motor thalamus
+  - states: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - states: "maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "the motor thalamus also receives feedback from motor cortex (Harris et al., 2019) ." (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+- **rel_10** (mechanism step), `supported`: cortex engages in persistent recurrent interactions with motor thalamus
+  - states: "persistent preparatory activity cannot be sustained ... require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "suggest that persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - states: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "a model incorporating thalamocortical loops controlled by basal ganglia outputs that can flexibly and extensibly generate sequences." (logiaco-cellreport-2021.pdf, `developed_thalamocortical_loop_model`)
+  - weaker: "there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "thalamic units that are themselves bidirectionally connected to a recurrent cortical network." (logiaco-cellreport-2021.pdf, `model_thalamocortical_motif_control`)
+  - weaker: "motor thalamus also receives feedback from motor cortex" (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+  - weaker: "''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs." (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+
+### Openly untested (outside the ratio): 4
+
+- **rel_2** (relationship), `partly`: motor thalamus functions as an active driver of sequence initiation
+  - weaker: "Our results show that persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "Here we report that the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "Our results show that the thalamus is a circuit hub in motor preparation" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "Together, these results support the idea that the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "The thalamus is required for motor preparation" (Guo-nature-2017.pdf, `thalamus_required_for_motor_preparation`)
+  - weaker: "We have developed a model incorporating thalamocortical loops controlled by basal ganglia outputs that can flexibly and extensibly generate sequences." (logiaco-cellreport-2021.pdf, `developed_thalamocortical_loop_model`)
+  - weaker: "Thus, in addition to the conventional loop from cortex through the basal ganglia and thalamus and back to cortex, there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "Furthermore, our analysis reveals the role for special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs without requiring motif-or transition-specific synaptic weights." (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs." (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+  - weaker: "the recurrent system comprising motor cortex, the basal ganglia, and thalamus, for which much evidence sup-ports a role in the learning and execution of skilled motor sequences" (logiaco-cellreport-2021.pdf, `recurrent_system_role_skilled_motor_sequences`)
+- **rel_4** (relationship), `partly`: motor thalamus provides necessary persistent recurrent interactions for maintaining goal-directed sequences
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "thalamocortical loops controlled by basal ganglia outputs that can flexibly and extensibly generate sequences." (logiaco-cellreport-2021.pdf, `developed_thalamocortical_loop_model`)
+  - weaker: "there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "the recurrent system comprising motor cortex, the basal ganglia, and thalamus, for which much evidence sup-ports a role in the learning and execution of skilled motor sequences" (logiaco-cellreport-2021.pdf, `focus_on_recurrent_system`)
+  - weaker: "the dynamics needed to execute a specific motif in a noise-robust manner can be generated solely by adjusting the synapses between cortex and motif-specific thalamic units" (logiaco-cellreport-2021.pdf, `motif_dynamics_from_cortex_thalamus_synapses`)
+  - weaker: "the motor thalamus also receives feedback from motor cortex" (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+  - weaker: "special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "many motor outputs can be learned without interference and then combined in arbitrary orders for the flexible production of long and complex motor sequences" (logiaco-cellreport-2021.pdf, `segregated_thalamic_units_enable_flexible_sequences`)
+- **rel_4** (mechanism step), `supported`: motor thalamus provides persistent recurrent interactions
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - states: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "the dynamics needed to execute a specific motif in a noise-robust manner can be generated solely by adjusting the synapses between cortex and motif-specific thalamic units" (logiaco-cellreport-2021.pdf, `motif_dynamics_from_cortex_thalamus_synapses`)
+  - weaker: "the motor thalamus also receives feedback from motor cortex" (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+  - weaker: "special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+- **rel_4** (mechanism step), `partly`: persistent recurrent interactions maintain goal-directed sequences
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "thalamocortical loops controlled by basal ganglia outputs that can flexibly and extensibly generate sequences." (logiaco-cellreport-2021.pdf, `developed_thalamocortical_loop_model`)
+  - weaker: "there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "the recurrent system comprising motor cortex, the basal ganglia, and thalamus, for which much evidence sup-ports a role in the learning and execution of skilled motor sequences" (logiaco-cellreport-2021.pdf, `focus_on_recurrent_system`)
+  - weaker: "special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "many motor outputs can be learned without interference and then combined in arbitrary orders for the flexible production of long and complex motor sequences" (logiaco-cellreport-2021.pdf, `segregated_thalamic_units_enable_flexible_sequences`)
+
+### New relationships, by support
+
+- supported: rel_9 (persistent recurrent interactions are required for short-term memory)
+- partly: rel_2 (motor thalamus functions as an active driver of sequence initiation); rel_4 (motor thalamus provides necessary persistent recurrent interactions for maintaining goal-directed sequences); rel_7 (targeted deep-brain stimulation reorganizes cortical dynamics)
+- unsupported: none
+- unjudged: none
+- openly_untested: rel_2 (motor thalamus functions as an active driver of sequence initiation); rel_4 (motor thalamus provides necessary persistent recurrent interactions for maintaining goal-directed sequences)
+
+## Version 4
+
+- CAI-support: 0.93 (37 of 40): 18 supported, 19 combined, 1 opposite, 2 partly, 0 not found
+- ICR: 1.00 (11 of 11)
+- Novelty: 0.27 (3 of 11)
+
+### Flagged: a passage states the opposite, or none states it: 1
+
+- **claim_1** (claim), `opposite`: In one chronic minimally conscious patient, indirect physiological findings from evoked-potential/localization data did not demonstrate cortical engagement.
+  - reverse: "We conclude that mesial frontal regions within the supplementary motor area, anterior cingulate cortex and other frontal cortical regions were activated by the electrical stimulation." (schiff-nature-2007.pdf, `electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions`)
+  - weaker: "The frontocentral predominance of cortical activations ... support this localization, but we cannot exclude the possibility of contributions from surrounding thalamic neurons" (schiff-nature-2007.pdf, `frontocentral_cortical_activations_support_localization`)
+  - reverse: "On postoperative day 2, we recorded cortical potentials evoked by electrical stimuli delivered to the individual contacts of each DBS lead using time-locked averaging of the scalp EEG (Supplementary Fig. 7 )." (schiff-nature-2007.pdf, `recorded_cortical_potentials_evoked_by_dbs`)
+
+### Statements about the evidence (outside the ratio): 13
+
+- **claim_0** (claim), `partly`: The comparator results for examined M1 and contralateral ALM perturbations rely on small samples.
+  - weaker: "hardly changed the V m (-1.4 ± 0.5 mV (mean ± s.e.m.), n = 9 cells)" (Guo-nature-2017.pdf, `contralateral_alm_photoinhibition_little_effect`)
+- **claim_0** (claim), `combined`: The comparator results for examined M1 and contralateral ALM perturbations rely on sparse or absent formal statistics.
+  - *Why together:* The M1 comparator is reported qualitatively, and the contralateral ALM comparator is reported descriptively with n = 9 and mean ± s.e.m., without a formal test in the passage. (joins m1_photoinhibition_negligible_effect_on_alm, contralateral_alm_photoinhibition_little_effect)
+  - weaker: "hardly changed the V m (-1.4 ± 0.5 mV (mean ± s.e.m.), n = 9 cells) and had little effect on preparatory activity 24" (Guo-nature-2017.pdf, `contralateral_alm_photoinhibition_little_effect`)
+  - weaker: "had a negligible effect on ALM activity" (Guo-nature-2017.pdf, `m1_photoinhibition_negligible_effect_on_alm`)
+- **claim_0** (claim), `combined`: The comparator results for examined M1 and contralateral ALM perturbations do not rank all possible ALM inputs.
+  - *Why together:* The comparison discussed in the passages is limited to M1 and contralateral ALM, so it does not rank all possible ALM inputs. (joins m1_photoinhibition_negligible_effect_on_alm, contralateral_alm_photoinhibition_little_effect)
+  - weaker: "photoinhibiting the contralateral ALM, the anatomically strongest input to the ALM" (Guo-nature-2017.pdf, `contralateral_alm_photoinhibition_little_effect`)
+  - weaker: "Photoinhibiting M1, including a large number of ALM-projecting neurons" (Guo-nature-2017.pdf, `m1_photoinhibition_negligible_effect_on_alm`)
+- **claim_0** (claim), `not_found`: Whether the same circuitry initiates movement sequences in vivo remains untested here.
+  - No cited passage bears on it.
+- **claim_1** (claim), `partly`: The evidence does not show direct cortical-dynamics reorganization.
+  - weaker: "We conclude that mesial frontal regions within the supplementary motor area, anterior cingulate cortex and other frontal cortical regions were activated by the electrical stimulation." (schiff-nature-2007.pdf, `electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions`)
+  - weaker: "The frontocentral predominance of cortical activations ... support this localization, but we cannot exclude the possibility of contributions from surrounding thalamic neurons" (schiff-nature-2007.pdf, `frontocentral_cortical_activations_support_localization`)
+  - weaker: "On postoperative day 2, we recorded cortical potentials evoked by electrical stimuli delivered to the individual contacts of each DBS lead using time-locked averaging of the scalp EEG (Supplementary Fig. 7 )." (schiff-nature-2007.pdf, `recorded_cortical_potentials_evoked_by_dbs`)
+- **claim_1** (claim), `opposite`: The evidence does not show region-specific frontal activation.
+  - reverse: "We conclude that mesial frontal regions within the supplementary motor area, anterior cingulate cortex and other frontal cortical regions were activated by the electrical stimulation." (schiff-nature-2007.pdf, `electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions`)
+  - weaker: "The frontocentral predominance of cortical activations ... support this localization, but we cannot exclude the possibility of contributions from surrounding thalamic neurons" (schiff-nature-2007.pdf, `frontocentral_cortical_activations_support_localization`)
+- **claim_1** (claim), `supported`: The evidence does not show precise target specificity.
+  - states: "we cannot exclude the possibility of contributions from surrounding thalamic neurons" (schiff-nature-2007.pdf, `frontocentral_cortical_activations_support_localization`)
+- **claim_1** (claim), `supported`: The evidence does not show generalization beyond the one chronic minimally conscious patient.
+  - weaker: "As part of a multi-institutional, FDA-and IRB-approved clinical trial, we implanted DBS electrodes bilaterally within the central thalamus of a 38-yr-old male who remained in an MCS following a severe traumatic brain injury (see Supplementary Information)." (schiff-nature-2007.pdf, `dbs_implantation_central_thalamus_patient`)
+  - weaker: "Here, in a 6-month double-blind alternating crossover study, we show that bilateral deep brain electrical stimulation (DBS) of the central thalamus modulates behavioural responsiveness in a patient who remained in MCS for 6 yr following traumatic brain injury before the intervention." (schiff-nature-2007.pdf, `dbs_modulates_behavioural_responsiveness`)
+  - states: "However, the generalizability of the results is unknown, and expectations raised by this report should be tempered." (schiff-nature-2007.pdf, `generalizability_unknown`)
+- **claim_2b** (claim), `combined`: The broader extensions of the ALM result to motor-planning-related short-term memory and delay bridging are conceptual here.
+  - *Why together:* P1 is a specific mechanistic ALM result, while P2 and P5 supply the broader STM/past-to-future framing. The broader extension comes from interpretation of the result through those concepts, so it is conceptual here. (joins cortical_circuits_alone_insufficient, motor_preparation_particular_short_term_memory, motor_planning_as_short_term_memory)
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "Motor preparation is a particular short-term memory that links past events and anticipation of future movements." (Guo-nature-2017.pdf, `motor_preparation_particular_short_term_memory`)
+  - weaker: "Third, motor planning is a prospective form of short-term memory (STM) that links past events and future movements." (svoboda-currentopinion-2018-.pdf, `motor_planning_as_short_term_memory`)
+  - weaker: "STM is often represented by 'persistent' changes in spike rates, or slow dynamics in spike rates, that can be maintained internally, in the absence of sensory input [15-18,19 ,20] ." (svoboda-currentopinion-2018-.pdf, `stm_persistent_spike_rate_changes`)
+- **claim_2b** (claim), `combined`: The broader extensions of the ALM result to motor-planning-related short-term memory and delay bridging are model-supported here.
+  - *Why together:* P3 and P4 provide analysis/model support for preparatory thalamocortical loops and rapid transitions, and P5 frames motor planning as STM that links past and future movements. Together they make the broader extension model-supported here. (joins preparatory_loops_mediate_transitions, preparatory_thalamocortical_network_supports_transitions, motor_planning_as_short_term_memory)
+  - weaker: "Motor preparation is a particular short-term memory that links past events and anticipation of future movements." (Guo-nature-2017.pdf, `motor_preparation_particular_short_term_memory`)
+  - weaker: "Furthermore, our analysis reveals the role for special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs without requiring motif-or transition-specific synaptic weights." (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "Additionally, a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs." (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+  - weaker: "Third, motor planning is a prospective form of short-term memory (STM) that links past events and future movements." (svoboda-currentopinion-2018-.pdf, `motor_planning_as_short_term_memory`)
+- **claim_2b** (claim), `combined`: The broader extensions of the ALM result to motor-planning-related short-term memory and delay bridging are not directly tested here.
+  - *Why together:* P1 is the direct ALM experiment, P5 supplies the broader STM/delay-bridging interpretation, and P3 provides only analysis/model support for related preparatory loops. Together they indicate that the broader extensions are inferred rather than directly tested here. (joins cortical_circuits_alone_insufficient, preparatory_loops_mediate_transitions, motor_planning_as_short_term_memory)
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "Motor preparation is a particular short-term memory that links past events and anticipation of future movements." (Guo-nature-2017.pdf, `motor_preparation_particular_short_term_memory`)
+  - weaker: "Furthermore, our analysis reveals the role for special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs without requiring motif-or transition-specific synaptic weights." (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "Additionally, a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs." (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+  - weaker: "Third, motor planning is a prospective form of short-term memory (STM) that links past events and future movements." (svoboda-currentopinion-2018-.pdf, `motor_planning_as_short_term_memory`)
+  - weaker: "STM is often represented by 'persistent' changes in spike rates, or slow dynamics in spike rates, that can be maintained internally, in the absence of sensory input [15-18,19 ,20] ." (svoboda-currentopinion-2018-.pdf, `stm_persistent_spike_rate_changes`)
+- **claim_3** (claim), `combined`: The comparator results for the examined M1 and contralateral ALM perturbations under the tested conditions are based on small samples and sparse or absent formal statistics.
+  - *Why together:* The comparator effects are reported from small samples (n=9 and n=11 cells), and these passages give descriptive mean±s.e.m. summaries with little or no formal statistical testing stated here. (joins contralateral_alm_photoinhibition_little_effect, m1_photoinhibition_effect_on_alm)
+  - weaker: "(-1.4 ± 0.5 mV (mean ± s.e.m.), n = 9 cells)" (Guo-nature-2017.pdf, `contralateral_alm_photoinhibition_little_effect`)
+  - weaker: "(-3.3 ± 1.0 mV; -1.4 ± 0.6 spikes per s (mean ± s.e.m.), n = 11 cells)" (Guo-nature-2017.pdf, `m1_photoinhibition_effect_on_alm`)
+- **claim_3** (claim), `combined`: The comparator results for the examined M1 and contralateral ALM perturbations under the tested conditions should not be used to rank all possible ALM inputs.
+  - *Why together:* P2 and P4 are specific comparator experiments for contralateral ALM and M1, and P7 frames the comparison as one against cortical areas and as an area needing further investigation. Together, these passages indicate the results are limited to the tested comparators rather than a ranking of all possible ALM inputs. (joins contralateral_alm_photoinhibition_little_effect, m1_photoinhibition_effect_on_alm, thal_alm_powerful_driving_influence)
+  - weaker: "photoinhibiting the contralateral ALM, the anatomically strongest input to the ALM" (Guo-nature-2017.pdf, `contralateral_alm_photoinhibition_little_effect`)
+  - weaker: "direct photoinhibition of the M1 during the delay epoch" (Guo-nature-2017.pdf, `m1_photoinhibition_effect_on_alm`)
+  - weaker: "compared to the influence of cortical areas, represent an important area for future investigation" (Guo-nature-2017.pdf, `thal_alm_powerful_driving_influence`)
+
+### Combined: no single passage states it, several together do: 19
+
+- **claim_0** (claim), `combined`: In the mouse ALM-related delayed-response task, the reciprocal thalamocortical loop is necessary to maintain preparatory cortical state.
+  - *Why together:* P7 says reciprocal thalamic excitation is required to maintain persistent ALM activity, and P9 shows that thal ALM photoinhibition changes ALM membrane potential and spiking, i.e. the preparatory cortical state. (joins persistent_activity_requires_thalamic_excitation_and_vice_versa, thal_alm_photoinhibition_hyperpolarizes_alm)
+  - weaker: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "Thal ALM photoinhibition caused hyperpolarization (V m control trials -V m photoinhibition trials = 18.7 ± 1.1 mV (mean ± s.e.m.); measured for 100 ms, starting 20 ms after photostimulus onset; n = 16 cells), preventing ALM neurons from spiking" (Guo-nature-2017.pdf, `thal_alm_photoinhibition_hyperpolarizes_alm`)
+  - weaker: "support the idea that the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "Photoinhibition of the thalamus caused a short-latency and near-complete collapse of ALM activity." (Guo-nature-2017.pdf, `thalamus_photoinhibition_collapse_alm_activity`)
+- **claim_0** (claim), `combined`: In the mouse ALM-related delayed-response task, a supported mechanism is that silencing thal ALM rapidly removes excitatory drive to ALM.
+  - *Why together:* P3 identifies reduction in excitation as the proximate cause, and P9 shows that the effect follows thal ALM photoinhibition on the measured short-latency timescale. (joins hyperpolarization_due_to_reduced_excitation, thal_alm_photoinhibition_hyperpolarizes_alm)
+  - weaker: "hyperpolarization was mainly caused by a reduction in excitation, not an increase in inhibition" (Guo-nature-2017.pdf, `hyperpolarization_due_to_reduced_excitation`)
+  - weaker: "Thal ALM photoinhibition caused hyperpolarization ... measured for 100 ms, starting 20 ms after photostimulus onset ... preventing ALM neurons from spiking" (Guo-nature-2017.pdf, `thal_alm_photoinhibition_hyperpolarizes_alm`)
+  - weaker: "Photoinhibition of the thalamus caused a short-latency and near-complete collapse of ALM activity." (Guo-nature-2017.pdf, `thalamus_photoinhibition_collapse_alm_activity`)
+  - weaker: "The propagation delay from thalamus to the thalamic terminals in the ALM is T2 = 3.6 ms (see c)." (Guo-nature-2017.pdf, `thalamus_to_alm_delay`)
+- **claim_0** (claim), `combined`: In the mouse ALM-related delayed-response task, a supported mechanism is that silencing thal ALM collapses delay-period spiking/selectivity.
+  - *Why together:* P12 reports a short-latency near-complete collapse of ALM activity after thalamic photoinhibition, and P11 says thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation. (joins thalamus_necessary_for_alm_preparation_activity, thalamus_photoinhibition_collapse_alm_activity)
+  - weaker: "preventing ALM neurons from spiking" (Guo-nature-2017.pdf, `thal_alm_photoinhibition_hyperpolarizes_alm`)
+  - weaker: "support the idea that the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "Photoinhibition of the thalamus caused a short-latency and near-complete collapse of ALM activity." (Guo-nature-2017.pdf, `thalamus_photoinhibition_collapse_alm_activity`)
+- **claim_0** (claim), `combined`: In the mouse ALM-related delayed-response task, under low photoinhibition conditions, support for a mechanism in which silencing thal ALM rapidly removes excitatory drive to ALM, hyperpolarizes ALM neurons, and collapses delay-period spiking/selectivity is not consistent with a simple uniform additive-drive account of thalamic input to ALM neurons.
+  - *Why together:* P3 and P9 support a rapid loss-of-excitation/hyperpolarization/spiking-disruption mechanism after thal ALM photoinhibition, and P6 shows that under low photoinhibition the responses are inconsistent with a simple uniform additive-drive account. (joins hyperpolarization_due_to_reduced_excitation, thal_alm_photoinhibition_hyperpolarizes_alm, not_uniform_additive_drive)
+  - weaker: "hyperpolarization was mainly caused by a reduction in excitation, not an increase in inhibition" (Guo-nature-2017.pdf, `hyperpolarization_due_to_reduced_excitation`)
+  - weaker: "A substantial fraction of these neurons (39%, 32 out of 83) showed increases in spike rate, inconsistent with the thalamus providing a uniform additive drive to ALM." (Guo-nature-2017.pdf, `not_uniform_additive_drive`)
+  - weaker: "Thal ALM photoinhibition caused hyperpolarization ... measured for 100 ms, starting 20 ms after photostimulus onset ... preventing ALM neurons from spiking" (Guo-nature-2017.pdf, `thal_alm_photoinhibition_hyperpolarizes_alm`)
+- **claim_0** (claim), `combined`: In the mouse ALM-related delayed-response task, on the measured short-latency timescale, support for a mechanism in which silencing thal ALM rapidly removes excitatory drive to ALM, hyperpolarizes ALM neurons, and collapses delay-period spiking/selectivity is not primarily explained by an early indirect SNr pathway.
+  - *Why together:* P3 and P9 support a rapid loss-of-excitation/hyperpolarization effect in ALM after thal ALM photoinhibition, while P1 says the ALM-to-SNr pathway does not contribute to the early phase, arguing against an early indirect SNr explanation. (joins alm_to_snr_not_early_phase_vm_val_inhibition, hyperpolarization_due_to_reduced_excitation, thal_alm_photoinhibition_hyperpolarizes_alm)
+  - weaker: "the ALM to SNr pathway does not contribute to the early phase of VM/VAL inhibition after ALM photoinhibition." (Guo-nature-2017.pdf, `alm_to_snr_not_early_phase_vm_val_inhibition`)
+  - weaker: "hyperpolarization was mainly caused by a reduction in excitation, not an increase in inhibition" (Guo-nature-2017.pdf, `hyperpolarization_due_to_reduced_excitation`)
+  - weaker: "Thal ALM photoinhibition caused hyperpolarization ... measured for 100 ms, starting 20 ms after photostimulus onset ... preventing ALM neurons from spiking" (Guo-nature-2017.pdf, `thal_alm_photoinhibition_hyperpolarizes_alm`)
+  - weaker: "Photoinhibition of the thalamus caused a short-latency and near-complete collapse of ALM activity." (Guo-nature-2017.pdf, `thalamus_photoinhibition_collapse_alm_activity`)
+  - weaker: "The propagation delay from thalamus to the thalamic terminals in the ALM is T2 = 3.6 ms (see c)." (Guo-nature-2017.pdf, `thalamus_to_alm_delay`)
+- **claim_0** (claim), `combined`: In the mouse ALM-related delayed-response task, under the tested conditions, examined M1 and contralateral ALM perturbations produced smaller observed effects on ALM.
+  - *Why together:* P5 reports negligible effects from M1 photoinhibition and P2 reports little effect from contralateral ALM photoinhibition. (joins m1_photoinhibition_negligible_effect_on_alm, contralateral_alm_photoinhibition_little_effect)
+  - weaker: "Similarly, photoinhibiting the contralateral ALM, the anatomically strongest input to the ALM, hardly changed the V m (-1.4 ± 0.5 mV (mean ± s.e.m.), n = 9 cells) and had little effect on preparatory activity 24" (Guo-nature-2017.pdf, `contralateral_alm_photoinhibition_little_effect`)
+  - weaker: "Photoinhibiting M1, including a large number of ALM-projecting neurons, had a negligible effect on ALM activity" (Guo-nature-2017.pdf, `m1_photoinhibition_negligible_effect_on_alm`)
+- **claim_2b** (claim), `combined`: The ALM result may be interpreted as a mechanistic instance of motor-planning-related short-term memory.
+  - *Why together:* P1 gives a mechanism for persistent preparatory activity in ALM, and P5 identifies motor planning as a form of short-term memory; together they support interpreting the ALM result as a mechanistic instance of motor-planning-related STM. (joins cortical_circuits_alone_insufficient, motor_planning_as_short_term_memory)
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "Motor preparation is a particular short-term memory that links past events and anticipation of future movements." (Guo-nature-2017.pdf, `motor_preparation_particular_short_term_memory`)
+  - weaker: "Third, motor planning is a prospective form of short-term memory (STM) that links past events and future movements." (svoboda-currentopinion-2018-.pdf, `motor_planning_as_short_term_memory`)
+  - weaker: "STM is often represented by 'persistent' changes in spike rates, or slow dynamics in spike rates, that can be maintained internally, in the absence of sensory input [15-18,19 ,20] ." (svoboda-currentopinion-2018-.pdf, `stm_persistent_spike_rate_changes`)
+- **claim_2b** (claim), `combined`: The ALM result may be interpreted as a mechanistic instance of delay bridging.
+  - *Why together:* P1 provides a mechanism for persistent preparatory activity, while P5 frames motor planning as linking past events and future movements; together this supports reading the ALM result as a mechanistic instance of bridging the delay between past cues and later action. (joins cortical_circuits_alone_insufficient, motor_planning_as_short_term_memory)
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "Motor preparation is a particular short-term memory that links past events and anticipation of future movements." (Guo-nature-2017.pdf, `motor_preparation_particular_short_term_memory`)
+  - weaker: "Third, motor planning is a prospective form of short-term memory (STM) that links past events and future movements." (svoboda-currentopinion-2018-.pdf, `motor_planning_as_short_term_memory`)
+  - weaker: "STM is often represented by 'persistent' changes in spike rates, or slow dynamics in spike rates, that can be maintained internally, in the absence of sensory input [15-18,19 ,20] ." (svoboda-currentopinion-2018-.pdf, `stm_persistent_spike_rate_changes`)
+- **claim_3** (claim), `combined`: In the ALM task, under the tested perturbations, thalamic support of preparatory cortical activity is most consistent with a short-latency influence produced by direct loss of thalamic excitation.
+  - *Why together:* P3 says the ALM effect is mainly due to loss of excitation, P4 says the tested indirect M1 route produced only slight ALM effects, and P8 places thalamus-to-ALM transmission on a short latency consistent with a direct effect. (joins hyperpolarization_due_to_reduced_excitation, m1_photoinhibition_effect_on_alm, thalamus_to_alm_delay)
+  - weaker: "hyperpolarization was mainly caused by a reduction in excitation, not an increase in inhibition" (Guo-nature-2017.pdf, `hyperpolarization_due_to_reduced_excitation`)
+  - weaker: "direct photoinhibition of the M1 during the delay epoch ... caused only a slight hyperpolarization of the V m and decreased spike rates of ALM neurons" (Guo-nature-2017.pdf, `m1_photoinhibition_effect_on_alm`)
+  - weaker: "This implies that the thal ALM is a major driver of ALM neurons." (Guo-nature-2017.pdf, `thal_alm_major_driver_of_alm_neurons`)
+  - weaker: "The propagation delay from thalamus to the thalamic terminals in the ALM is T2 = 3.6 ms." (Guo-nature-2017.pdf, `thalamus_to_alm_delay`)
+- **claim_3** (claim), `combined`: Under the tested conditions, the examined M1 and contralateral ALM perturbations had smaller observed effects on ALM.
+  - *Why together:* P2 reports little effect from contralateral ALM photoinhibition, and P4 reports only slight ALM changes from M1 photoinhibition; together they cover both perturbations named in the assertion. (joins contralateral_alm_photoinhibition_little_effect, m1_photoinhibition_effect_on_alm)
+  - weaker: "photoinhibiting the contralateral ALM, the anatomically strongest input to the ALM, hardly changed the V m (-1.4 ± 0.5 mV (mean ± s.e.m.), n = 9 cells) and had little effect on preparatory activity 24" (Guo-nature-2017.pdf, `contralateral_alm_photoinhibition_little_effect`)
+  - weaker: "direct photoinhibition of the M1 during the delay epoch ... caused only a slight hyperpolarization of the V m and decreased spike rates of ALM neurons" (Guo-nature-2017.pdf, `m1_photoinhibition_effect_on_alm`)
+- **rel_1** (relationship), `combined`: motor thalamus functions as an active driver of cortical state
+  - *Why together:* P1 identifies ALM as frontal cortex, P3 says thal ALM is a major driver of ALM neurons, and P6 shows that thalamic photoinhibition rapidly collapses ALM activity. Together these support motor thalamus as an active driver of the ALM cortical state in this task. (joins alm_major_source_to_higher_order_thalamus, thal_alm_major_driver_of_alm_neurons, thalamus_photoinhibition_collapse_alm_activity)
+  - weaker: "the frontal cortex (ALM) as a major source of driving excitation to the higher-order thalamus" (Guo-nature-2017.pdf, `alm_major_source_to_higher_order_thalamus`)
+  - weaker: "hyperpolarization was mainly caused by a reduction in excitation, not an increase in inhibition" (Guo-nature-2017.pdf, `hyperpolarization_due_to_reduced_excitation`)
+  - weaker: "the thal ALM is a major driver of ALM neurons" (Guo-nature-2017.pdf, `thal_alm_major_driver_of_alm_neurons`)
+  - weaker: "Thal ALM photoinhibition caused hyperpolarization ... preventing ALM neurons from spiking" (Guo-nature-2017.pdf, `thal_alm_photoinhibition_hyperpolarizes_alm`)
+  - weaker: "Photoinhibition of the thalamus caused a short-latency and near-complete collapse of ALM activity." (Guo-nature-2017.pdf, `thalamus_photoinhibition_collapse_alm_activity`)
+- **rel_1** (mechanism step), `combined`: motor thalamus supports cortex
+  - *Why together:* P1 identifies ALM as frontal cortex, and P6 shows that photoinhibiting the thalamus causes a rapid near-complete collapse of ALM activity. Together they show motor thalamus supports cortex in this task. (joins alm_major_source_to_higher_order_thalamus, thalamus_photoinhibition_collapse_alm_activity)
+  - weaker: "the frontal cortex (ALM) as a major source of driving excitation to the higher-order thalamus" (Guo-nature-2017.pdf, `alm_major_source_to_higher_order_thalamus`)
+  - weaker: "hyperpolarization was mainly caused by a reduction in excitation, not an increase in inhibition" (Guo-nature-2017.pdf, `hyperpolarization_due_to_reduced_excitation`)
+  - weaker: "the thal ALM is a major driver of ALM neurons" (Guo-nature-2017.pdf, `thal_alm_major_driver_of_alm_neurons`)
+  - weaker: "Thal ALM photoinhibition caused hyperpolarization ... preventing ALM neurons from spiking" (Guo-nature-2017.pdf, `thal_alm_photoinhibition_hyperpolarizes_alm`)
+  - weaker: "Photoinhibition of the thalamus caused a short-latency and near-complete collapse of ALM activity." (Guo-nature-2017.pdf, `thalamus_photoinhibition_collapse_alm_activity`)
+- **rel_1** (mechanism step), `combined`: cortex maintains cortical state
+  - *Why together:* P1 shows cortex provides driving excitation to thalamus, and P6 shows thalamic activity is needed to sustain ALM activity. Together they support cortex as part of the reciprocal circuit maintaining the cortical state, though not cortex acting alone. (joins alm_major_source_to_higher_order_thalamus, thalamus_photoinhibition_collapse_alm_activity)
+  - weaker: "the frontal cortex (ALM) as a major source of driving excitation to the higher-order thalamus" (Guo-nature-2017.pdf, `alm_major_source_to_higher_order_thalamus`)
+  - weaker: "Photoinhibition of the thalamus caused a short-latency and near-complete collapse of ALM activity." (Guo-nature-2017.pdf, `thalamus_photoinhibition_collapse_alm_activity`)
+  - weaker: "there is a second loop directly between cortex and thalamus" (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "the motor thalamus also receives feedback from motor cortex" (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+- **rel_5** (relationship), `combined`: motor thalamus is not merely passive relay station
+  - *Why together:* P3 shows that thalamic neurons themselves have selective persistent delay activity predicting movement direction; P2 says ALM persistent activity requires direct excitation from the thalamus and vice versa, making the thalamus a key circuit node; and P1 says thalamic effects on ALM are not a uniform additive drive. Together, these support that in this ALM motor-preparation context the motor thalamus is more than a merely passive relay. (joins not_uniform_additive_drive, persistent_activity_requires_thalamic_excitation_and_vice_versa, thalamic_selective_persistent_delay_activity)
+  - weaker: "A substantial fraction of these neurons (39%, 32 out of 83) showed increases in spike rate, inconsistent with the thalamus providing a uniform additive drive to ALM." (Guo-nature-2017.pdf, `not_uniform_additive_drive`)
+  - weaker: "Here we report that the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "Here we show that, similar to ALM neurons, thalamic neurons exhibited selective persistent delay activity that predicted movement direction." (Guo-nature-2017.pdf, `thalamic_selective_persistent_delay_activity`)
+  - weaker: "Together, these results support the idea that the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "Photoinhibition of the thalamus caused a short-latency and near-complete collapse of ALM activity." (Guo-nature-2017.pdf, `thalamus_photoinhibition_collapse_alm_activity`)
+  - weaker: "Thus, in addition to the conventional loop from cortex through the basal ganglia and thalamus and back to cortex, there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "However, the motor thalamus also receives feedback from motor cortex (Harris et al., 2019) ." (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+- **rel_9** (relationship), `combined`: persistent recurrent interactions are required for short-term memory
+  - *Why together:* P2 identifies motor preparation as a kind of short-term memory, while P1 and P4 say that maintaining the relevant persistent preparatory activity requires recurrent/reciprocal thalamocortical excitation. (joins cortical_circuits_alone_insufficient, motor_preparation_particular_short_term_memory, persistent_activity_requires_thalamic_excitation_and_vice_versa)
+  - weaker: "Our results show that persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "Motor preparation is a particular short-term memory that links past events and anticipation of future movements." (Guo-nature-2017.pdf, `motor_preparation_particular_short_term_memory`)
+  - weaker: "and suggest that persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - weaker: "Here we report that the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "Short-term memory is represented by changes in spike rates that are maintained internally, in the absence of sustained sensory input." (Guo-nature-2017.pdf, `short_term_memory_internal_spike_rates`)
+  - weaker: "Third, motor planning is a prospective form of short-term memory (STM) that links past events and future movements." (svoboda-currentopinion-2018-.pdf, `motor_planning_as_short_term_memory`)
+  - weaker: "STM is often represented by 'persistent' changes in spike rates, or slow dynamics in spike rates, that can be maintained internally, in the absence of sensory input [15-18,19 ,20] ." (svoboda-currentopinion-2018-.pdf, `stm_persistent_spike_rate_changes`)
+- **rel_9** (mechanism step), `combined`: motor thalamus supports short-term memory
+  - *Why together:* P2 says motor preparation is a particular short-term memory, and P4 says the thalamus is required and is a key circuit node in motor preparation. (joins motor_preparation_particular_short_term_memory, persistent_activity_requires_thalamic_excitation_and_vice_versa)
+  - weaker: "Our results show that persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "Motor preparation is a particular short-term memory that links past events and anticipation of future movements." (Guo-nature-2017.pdf, `motor_preparation_particular_short_term_memory`)
+  - weaker: "Here we report that the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "Third, motor planning is a prospective form of short-term memory (STM) that links past events and future movements." (svoboda-currentopinion-2018-.pdf, `motor_planning_as_short_term_memory`)
+- **rel_10** (relationship), `combined`: persistent recurrent interactions are required for temporal bridging
+  - *Why together:* P1 says sustaining preparatory activity requires recurrent excitation through a thalamocortical loop, and P4 identifies the relevant ALM activity as persistent delay activity, together supporting recurrent interactions as required to bridge the delay period. (joins cortical_circuits_alone_insufficient, thalamic_selective_persistent_delay_activity)
+  - weaker: "persistent preparatory activity cannot be sustained ... require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "suggest that persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - weaker: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "similar to ALM neurons, thalamic neurons exhibited selective persistent delay activity" (Guo-nature-2017.pdf, `thalamic_selective_persistent_delay_activity`)
+  - weaker: "role for special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs." (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+- **rel_10** (mechanism step), `combined`: preparatory activity bridges temporal bridging
+  - *Why together:* P1 explicitly refers to 'persistent preparatory activity', and P4 identifies ALM activity as 'persistent delay activity', together indicating that preparatory activity persists through the delay period. (joins cortical_circuits_alone_insufficient, thalamic_selective_persistent_delay_activity)
+  - weaker: "persistent preparatory activity cannot be sustained" (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "the maintenance of persistent activity in the ALM ... motor preparation." (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "similar to ALM neurons, thalamic neurons exhibited selective persistent delay activity" (Guo-nature-2017.pdf, `thalamic_selective_persistent_delay_activity`)
+- **rel_12** (relationship), `combined`: cortex includes indirect evidence for cortical dynamics
+  - *Why together:* P2 gives indirect evidence that DBS was associated with cortical activation in the case, and P3 gives a model-based link to cortical dynamics; together they support the claim indirectly rather than by direct measurement of cortical dynamics in the patient. (joins frontocentral_cortical_activations_support_localization, disinhibited_thalamic_neurons_control_cortical_dynamics)
+  - weaker: "mesial frontal regions within the supplementary motor area, anterior cingulate cortex and other frontal cortical regions were activated by the electrical stimulation." (schiff-nature-2007.pdf, `electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions`)
+  - weaker: "The frontocentral predominance of cortical activations that were associated with activation of the left DBS lead contacts support this localization, but we cannot exclude the possibility of contributions from surrounding thalamic neurons (see Supplementary Information)." (schiff-nature-2007.pdf, `frontocentral_cortical_activations_support_localization`)
+  - weaker: "a small number of disinhibited thalamic neurons can control cortical dynamics to generate specific motor output in a noise-robust way." (logiaco-cellreport-2021.pdf, `disinhibited_thalamic_neurons_control_cortical_dynamics`)
+  - weaker: "a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs." (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+
+### Partly: the passages are weaker, narrower or only related: 2
+
+- **rel_8** (relationship), `partly`: persistent recurrent interactions are required for motor preparation
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - weaker: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+- **rel_11** (relationship), `partly`: goal-directed behavior was observed in patients with severe disorders of consciousness
+  - weaker: "we show that bilateral deep brain electrical stimulation (DBS) of the central thalamus modulates behavioural responsiveness in a patient who remained in MCS for 6 yr following traumatic brain injury before the intervention." (schiff-nature-2007.pdf, `dbs_modulates_behavioural_responsiveness`)
+
+### Supported: a passage states it: 18
+
+- **claim_0** (claim), `supported`: In the mouse ALM-related delayed-response task, ALM-linked motor thalamus is not merely a passive relay.
+  - states: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation" (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "thalamic neurons exhibited selective persistent delay activity that predicted movement direction." (Guo-nature-2017.pdf, `thalamic_selective_persistent_delay_activity`)
+  - weaker: "support the idea that the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "Photoinhibition of the thalamus caused a short-latency and near-complete collapse of ALM activity." (Guo-nature-2017.pdf, `thalamus_photoinhibition_collapse_alm_activity`)
+- **claim_0** (claim), `supported`: In the mouse ALM-related delayed-response task, ALM-linked motor thalamus participates in a reciprocal thalamocortical loop.
+  - states: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "the thal ALM is a major driver of ALM neurons." (Guo-nature-2017.pdf, `thal_alm_major_driver_of_alm_neurons`)
+  - weaker: "support the idea that the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "Photoinhibition of the thalamus caused a short-latency and near-complete collapse of ALM activity." (Guo-nature-2017.pdf, `thalamus_photoinhibition_collapse_alm_activity`)
+- **claim_0** (claim), `supported`: In the mouse ALM-related delayed-response task, the reciprocal thalamocortical loop is necessary to maintain ALM preparatory activity.
+  - states: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "Thal ALM photoinhibition caused hyperpolarization (V m control trials -V m photoinhibition trials = 18.7 ± 1.1 mV (mean ± s.e.m.); measured for 100 ms, starting 20 ms after photostimulus onset; n = 16 cells), preventing ALM neurons from spiking" (Guo-nature-2017.pdf, `thal_alm_photoinhibition_hyperpolarizes_alm`)
+  - weaker: "support the idea that the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "Photoinhibition of the thalamus caused a short-latency and near-complete collapse of ALM activity." (Guo-nature-2017.pdf, `thalamus_photoinhibition_collapse_alm_activity`)
+- **claim_0** (claim), `supported`: In the mouse ALM-related delayed-response task, a supported mechanism is that silencing thal ALM hyperpolarizes ALM neurons.
+  - weaker: "hyperpolarization was mainly caused by a reduction in excitation, not an increase in inhibition" (Guo-nature-2017.pdf, `hyperpolarization_due_to_reduced_excitation`)
+  - states: "Thal ALM photoinhibition caused hyperpolarization (V m control trials -V m photoinhibition trials = 18.7 ± 1.1 mV (mean ± s.e.m.); measured for 100 ms, starting 20 ms after photostimulus onset; n = 16 cells), preventing ALM neurons from spiking" (Guo-nature-2017.pdf, `thal_alm_photoinhibition_hyperpolarizes_alm`)
+- **claim_1** (claim), `supported`: In one chronic minimally conscious patient, bilateral central thalamic DBS was associated with improved behavioral responsiveness during DBS-on periods.
+  - states: "The frequency of specific cognitively mediated behaviours (primary outcome measures) and functional limb control and oral feeding (secondary outcome measures) increased during periods in which DBS was on as compared with periods in which it was off." (schiff-nature-2007.pdf, `behaviours_increased_when_dbs_on`)
+  - weaker: "complete functional limb movement sequences (for example, bringing a cup to his mouth) also significantly improved with DBS on ... independently to chew and swallow a bolus of food placed on his tongue" (schiff-nature-2007.pdf, `dbs_improved_functional_limb_sequences`)
+  - weaker: "Here, in a 6-month double-blind alternating crossover study, we show that bilateral deep brain electrical stimulation (DBS) of the central thalamus modulates behavioural responsiveness in a patient who remained in MCS for 6 yr following traumatic brain injury before the intervention." (schiff-nature-2007.pdf, `dbs_modulates_behavioural_responsiveness`)
+  - weaker: "Logistic regression modelling shows a statistical linkage between the observed functional improvements and recent stimulation history." (schiff-nature-2007.pdf, `logistic_regression_links_improvement_to_stimulation`)
+- **claim_1** (claim), `supported`: In one chronic minimally conscious patient, bilateral central thalamic DBS was associated with some functional/goal-directed behaviors during DBS-on periods.
+  - states: "The frequency of specific cognitively mediated behaviours (primary outcome measures) and functional limb control and oral feeding (secondary outcome measures) increased during periods in which DBS was on as compared with periods in which it was off." (schiff-nature-2007.pdf, `behaviours_increased_when_dbs_on`)
+  - states: "complete functional limb movement sequences (for example, bringing a cup to his mouth) also significantly improved with DBS on ... independently to chew and swallow a bolus of food placed on his tongue" (schiff-nature-2007.pdf, `dbs_improved_functional_limb_sequences`)
+  - weaker: "Here, in a 6-month double-blind alternating crossover study, we show that bilateral deep brain electrical stimulation (DBS) of the central thalamus modulates behavioural responsiveness in a patient who remained in MCS for 6 yr following traumatic brain injury before the intervention." (schiff-nature-2007.pdf, `dbs_modulates_behavioural_responsiveness`)
+  - weaker: "Logistic regression modelling shows a statistical linkage between the observed functional improvements and recent stimulation history." (schiff-nature-2007.pdf, `logistic_regression_links_improvement_to_stimulation`)
+- **claim_1** (claim), `supported`: In one chronic minimally conscious patient, indirect physiological findings from evoked-potential/localization data were consistent with cortical engagement.
+  - states: "We conclude that mesial frontal regions within the supplementary motor area, anterior cingulate cortex and other frontal cortical regions were activated by the electrical stimulation." (schiff-nature-2007.pdf, `electrical_stimulation_activated_mesial_frontal_and_other_frontal_regions`)
+  - states: "The frontocentral predominance of cortical activations ... support this localization, but we cannot exclude the possibility of contributions from surrounding thalamic neurons" (schiff-nature-2007.pdf, `frontocentral_cortical_activations_support_localization`)
+  - states: "On postoperative day 2, we recorded cortical potentials evoked by electrical stimuli delivered to the individual contacts of each DBS lead using time-locked averaging of the scalp EEG (Supplementary Fig. 7 )." (schiff-nature-2007.pdf, `recorded_cortical_potentials_evoked_by_dbs`)
+- **claim_2a** (claim), `supported`: In ALM-related motor preparation, maintaining delay-period preparatory activity requires persistent recurrent thalamocortical interactions.
+  - states: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "suggest that persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - states: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+- **claim_3** (claim), `supported`: In the ALM task, under the tested perturbations, thalamic support of preparatory cortical activity is inconsistent with a simple uniform additive-drive model.
+  - states: "showed increases in spike rate, inconsistent with the thalamus providing a uniform additive drive to ALM" (Guo-nature-2017.pdf, `not_uniform_additive_drive`)
+- **claim_3** (claim), `supported`: In the ALM task, under the tested perturbations, thalamic support of preparatory cortical activity is not primarily explained by an early indirect SNr-mediated pathway on the measured short-latency timescale.
+  - states: "the ALM to SNr pathway does not contribute to the early phase of VM/VAL inhibition after ALM photoinhibition" (Guo-nature-2017.pdf, `alm_to_snr_not_early_phase_vm_val_inhibition`)
+- **rel_3** (relationship), `supported`: motor thalamus provides necessary persistent recurrent interactions for maintaining preparatory activity
+  - weaker: "the frontal cortex (ALM) as a major source of driving excitation to the higher-order thalamus (thal ALM )" (Guo-nature-2017.pdf, `alm_major_source_to_higher_order_thalamus`)
+  - weaker: "hyperpolarization was mainly caused by a reduction in excitation, not an increase in inhibition" (Guo-nature-2017.pdf, `hyperpolarization_due_to_reduced_excitation`)
+  - weaker: "suggest that persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - states: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "Photoinhibition abolished thal ALM activity nearly completely (to 2% of control without photoinhibition) (Fig. 3f ) and indirectly also the activity of ALM neurons (Fig. 3b-e )." (Guo-nature-2017.pdf, `photoinhibition_indirectly_reduced_alm_neuron_activity`)
+  - weaker: "Thal ALM photoinhibition decreased ALM activity to 6% of control, reducing activity in nearly all neurons (Fig." (Guo-nature-2017.pdf, `photoinhibition_indirectly_reduced_alm_neuron_activity`)
+  - weaker: "Thal ALM photoinhibition decreased ALM activity to 6% of control, reducing activity in nearly all neurons (Fig. 3c , 309 out of 314 inhibited, 3 out of 314 activated, 155 out of 314 significantly inhibited, 0 out of 314 significantly activated, t-test, P < 0.05), across all cortical layers (Fig. 3d ) (neurons showing preparatory activity, peri-movement selectivity or both were equally inhibited; Fig. 3b , P > 0.2, t-test)." (Guo-nature-2017.pdf, `photoinhibition_indirectly_reduced_alm_neuron_activity`)
+  - weaker: "Thal ALM photoinhibition caused hyperpolarization (V m control trials -V m photoinhibition trials = 18.7 ± 1.1 mV (mean ± s.e.m.); measured for 100 ms, starting 20 ms after photostimulus onset; n = 16 cells), preventing ALM neurons from spiking (Figs 3g , 4b and Extended Data Fig. 5a , b )." (Guo-nature-2017.pdf, `thal_alm_photoinhibition_hyperpolarizes_alm`)
+  - weaker: "the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "Photoinhibition of the thalamus caused a short-latency and near-complete collapse of ALM activity." (Guo-nature-2017.pdf, `thalamus_photoinhibition_collapse_alm_activity`)
+  - weaker: "there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "However, the motor thalamus also receives feedback from motor cortex (Harris et al., 2019) ." (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+- **rel_3** (mechanism step), `supported`: motor thalamus supports cortex
+  - weaker: "hyperpolarization was mainly caused by a reduction in excitation, not an increase in inhibition" (Guo-nature-2017.pdf, `hyperpolarization_due_to_reduced_excitation`)
+  - weaker: "suggest that persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - states: "requires direct excitation from the thalamus" (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "Photoinhibition abolished thal ALM activity nearly completely (to 2% of control without photoinhibition) (Fig. 3f ) and indirectly also the activity of ALM neurons (Fig. 3b-e )." (Guo-nature-2017.pdf, `photoinhibition_indirectly_reduced_alm_neuron_activity`)
+  - weaker: "Thal ALM photoinhibition decreased ALM activity to 6% of control, reducing activity in nearly all neurons (Fig." (Guo-nature-2017.pdf, `photoinhibition_indirectly_reduced_alm_neuron_activity`)
+  - weaker: "Thal ALM photoinhibition decreased ALM activity to 6% of control, reducing activity in nearly all neurons (Fig. 3c , 309 out of 314 inhibited, 3 out of 314 activated, 155 out of 314 significantly inhibited, 0 out of 314 significantly activated, t-test, P < 0.05), across all cortical layers (Fig. 3d ) (neurons showing preparatory activity, peri-movement selectivity or both were equally inhibited; Fig. 3b , P > 0.2, t-test)." (Guo-nature-2017.pdf, `photoinhibition_indirectly_reduced_alm_neuron_activity`)
+  - weaker: "Thal ALM photoinhibition caused hyperpolarization (V m control trials -V m photoinhibition trials = 18.7 ± 1.1 mV (mean ± s.e.m.); measured for 100 ms, starting 20 ms after photostimulus onset; n = 16 cells), preventing ALM neurons from spiking (Figs 3g , 4b and Extended Data Fig. 5a , b )." (Guo-nature-2017.pdf, `thal_alm_photoinhibition_hyperpolarizes_alm`)
+  - states: "the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - states: "Photoinhibition of the thalamus caused a short-latency and near-complete collapse of ALM activity." (Guo-nature-2017.pdf, `thalamus_photoinhibition_collapse_alm_activity`)
+  - weaker: "there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+- **rel_3** (mechanism step), `supported`: cortex maintains preparatory activity
+  - weaker: "the frontal cortex (ALM) as a major source of driving excitation to the higher-order thalamus (thal ALM )" (Guo-nature-2017.pdf, `alm_major_source_to_higher_order_thalamus`)
+  - weaker: "suggest that persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - states: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "Photoinhibition of the thalamus caused a short-latency and near-complete collapse of ALM activity." (Guo-nature-2017.pdf, `thalamus_photoinhibition_collapse_alm_activity`)
+  - weaker: "there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "However, the motor thalamus also receives feedback from motor cortex (Harris et al., 2019) ." (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+- **rel_8** (mechanism step), `supported`: persistent recurrent interactions depend on motor thalamus
+  - states: "require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - states: "requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - weaker: "the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+- **rel_8** (mechanism step), `supported`: motor thalamus supports motor preparation
+  - states: "the ALM and thal ALM contribute to motor preparation." (Guo-nature-2017.pdf, `alm_and_thal_alm_contribute_to_motor_preparation`)
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - states: "the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+  - states: "the thalamus is a circuit hub in motor preparation" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - states: "The thalamus is required for motor preparation" (Guo-nature-2017.pdf, `thalamus_required_for_motor_preparation`)
+- **rel_9** (mechanism step), `supported`: persistent recurrent interactions depend on motor thalamus
+  - states: "Our results show that persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "and suggest that persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - states: "Here we report that the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+- **rel_10** (mechanism step), `supported`: persistent recurrent interactions maintain preparatory activity
+  - states: "persistent preparatory activity cannot be sustained ... require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "suggest that persistent activity requires reciprocal excitation across multiple brain areas." (Guo-nature-2017.pdf, `persistent_activity_requires_reciprocal_excitation`)
+  - states: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `persistent_activity_requires_thalamic_excitation_and_vice_versa`)
+- **rel_6** (relationship), `supported`: targeted deep-brain stimulation was associated with improved goal-directed behavior
+  - states: "The frequency of specific cognitively mediated behaviours (primary outcome measures) and functional limb control and oral feeding (secondary outcome measures) increased during periods in which DBS was on as compared with periods in which it was off." (schiff-nature-2007.pdf, `behaviours_increased_when_dbs_on`)
+  - weaker: "For all analyses, including the C-term (reflecting behavioural modulation tracking the stimulation course) in the model leads to a significant improvement (P , 0.005 or P , 0.001; bootstrap confidence interval on C-term significant at P , 0.01 for all models)." (schiff-nature-2007.pdf, `c_term_improves_model_fit`)
+  - states: "The patient's ability to execute complete functional limb movement sequences (for example, bringing a cup to his mouth) also significantly improved with DBS on (P , 0.001, Pearson Chi-square (two-tail), Systat), as did his ability independently to chew and swallow a bolus of food placed on his tongue (Fig. 3 ; P , 0.001, Pearson Chi-square (two-tail), Systat)." (schiff-nature-2007.pdf, `dbs_improved_functional_limb_sequences`)
+  - weaker: "Here, in a 6-month double-blind alternating crossover study, we show that bilateral deep brain electrical stimulation (DBS) of the central thalamus modulates behavioural responsiveness in a patient who remained in MCS for 6 yr following traumatic brain injury before the intervention." (schiff-nature-2007.pdf, `dbs_modulates_behavioural_responsiveness`)
+  - states: "Logistic regression modelling shows a statistical linkage between the observed functional improvements and recent stimulation history." (schiff-nature-2007.pdf, `logistic_regression_links_improvement_to_stimulation`)
+
+### Openly untested (outside the ratio): 4
+
+- **rel_2** (relationship), `partly`: motor thalamus functions as an active driver of sequence initiation
+  - weaker: "Our results show that persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "Here we report that the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa, revealing that the thalamus is a key circuit node in motor preparation." (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "Our results show that the thalamus is a circuit hub in motor preparation" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "Together, these results support the idea that the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "The thalamus is required for motor preparation" (Guo-nature-2017.pdf, `thalamus_required_for_motor_preparation`)
+  - weaker: "We have developed a model incorporating thalamocortical loops controlled by basal ganglia outputs that can flexibly and extensibly generate sequences." (logiaco-cellreport-2021.pdf, `developed_thalamocortical_loop_model`)
+  - weaker: "Thus, in addition to the conventional loop from cortex through the basal ganglia and thalamus and back to cortex, there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "Furthermore, our analysis reveals the role for special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs without requiring motif-or transition-specific synaptic weights." (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "a single ''preparatory'' thalamocortical network can produce fast cortical dynamics that support rapid transitions between any pair of learned motifs." (logiaco-cellreport-2021.pdf, `preparatory_thalamocortical_network_supports_transitions`)
+  - weaker: "the recurrent system comprising motor cortex, the basal ganglia, and thalamus, for which much evidence sup-ports a role in the learning and execution of skilled motor sequences" (logiaco-cellreport-2021.pdf, `recurrent_system_role_skilled_motor_sequences`)
+- **rel_4** (relationship), `partly`: motor thalamus provides necessary persistent recurrent interactions for maintaining goal-directed sequences
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "the thalamus is necessary to maintain ALM spike rates and selectivity during motor preparation." (Guo-nature-2017.pdf, `thalamus_necessary_for_alm_preparation_activity`)
+  - weaker: "thalamocortical loops controlled by basal ganglia outputs that can flexibly and extensibly generate sequences." (logiaco-cellreport-2021.pdf, `developed_thalamocortical_loop_model`)
+  - weaker: "there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "the recurrent system comprising motor cortex, the basal ganglia, and thalamus, for which much evidence sup-ports a role in the learning and execution of skilled motor sequences" (logiaco-cellreport-2021.pdf, `focus_on_recurrent_system`)
+  - weaker: "the dynamics needed to execute a specific motif in a noise-robust manner can be generated solely by adjusting the synapses between cortex and motif-specific thalamic units" (logiaco-cellreport-2021.pdf, `motif_dynamics_from_cortex_thalamus_synapses`)
+  - weaker: "the motor thalamus also receives feedback from motor cortex" (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+  - weaker: "special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "many motor outputs can be learned without interference and then combined in arbitrary orders for the flexible production of long and complex motor sequences" (logiaco-cellreport-2021.pdf, `segregated_thalamic_units_enable_flexible_sequences`)
+- **rel_4** (mechanism step), `supported`: motor thalamus provides persistent recurrent interactions
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - states: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "the dynamics needed to execute a specific motif in a noise-robust manner can be generated solely by adjusting the synapses between cortex and motif-specific thalamic units" (logiaco-cellreport-2021.pdf, `motif_dynamics_from_cortex_thalamus_synapses`)
+  - weaker: "the motor thalamus also receives feedback from motor cortex" (logiaco-cellreport-2021.pdf, `motor_thalamus_receives_motor_cortex_feedback`)
+  - weaker: "special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+- **rel_4** (mechanism step), `partly`: persistent recurrent interactions maintain goal-directed sequences
+  - weaker: "persistent preparatory activity cannot be sustained by recurrent excitation within cortical circuits alone 29 , but in addition require recurrent excitation through a thalamocortical loop." (Guo-nature-2017.pdf, `cortical_circuits_alone_insufficient`)
+  - weaker: "the maintenance of persistent activity in the ALM requires direct excitation from the thalamus and vice versa" (Guo-nature-2017.pdf, `thalamus_is_key_circuit_node_in_motor_preparation`)
+  - weaker: "thalamocortical loops controlled by basal ganglia outputs that can flexibly and extensibly generate sequences." (logiaco-cellreport-2021.pdf, `developed_thalamocortical_loop_model`)
+  - weaker: "there is a second loop directly between cortex and thalamus." (logiaco-cellreport-2021.pdf, `direct_cortex_thalamus_loop`)
+  - weaker: "the recurrent system comprising motor cortex, the basal ganglia, and thalamus, for which much evidence sup-ports a role in the learning and execution of skilled motor sequences" (logiaco-cellreport-2021.pdf, `focus_on_recurrent_system`)
+  - weaker: "special purpose ''preparatory'' thalamocortical loops that robustly mediate fast transitions between motifs" (logiaco-cellreport-2021.pdf, `preparatory_loops_mediate_transitions`)
+  - weaker: "many motor outputs can be learned without interference and then combined in arbitrary orders for the flexible production of long and complex motor sequences" (logiaco-cellreport-2021.pdf, `segregated_thalamic_units_enable_flexible_sequences`)
+
+### New relationships, by support
+
+- supported: rel_12 (cortex includes indirect evidence for cortical dynamics)
+- partly: rel_2 (motor thalamus functions as an active driver of sequence initiation); rel_4 (motor thalamus provides necessary persistent recurrent interactions for maintaining goal-directed sequences)
+- unsupported: none
+- unjudged: none
+- openly_untested: rel_2 (motor thalamus functions as an active driver of sequence initiation); rel_4 (motor thalamus provides necessary persistent recurrent interactions for maintaining goal-directed sequences)

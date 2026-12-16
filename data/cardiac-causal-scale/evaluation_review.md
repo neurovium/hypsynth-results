@@ -1,0 +1,994 @@
+# What the judge said: 20261215T172600Z_gpt-5.4_pilot3d
+
+Judge: openai gpt-5.4, effort high, prompts v3. The judge was checked with planted errors only, not against a scientist. The judge is the model that wrote this hypothesis, so it may be lenient with its own writing.
+
+Each passage is quoted in its own words and marked with what the judge says it does: *states* the assertion, states the *reverse*, or is *weaker*.
+
+## Version 0
+
+- CAI-support: 0.86 (48 of 56): 39 supported, 9 combined, 0 opposite, 6 partly, 2 not found
+- ICR: 0.35 (8 of 23)
+- Novelty: 0.04 (1 of 23)
+
+### Flagged: a passage states the opposite, or none states it: 2
+
+- **claim_5** (claim), `not_found`: The BVP model was later called FitzHugh-Nagumo.
+  - No cited passage bears on it.
+- **rel_3** (mechanism step), `not_found`: cardiac system exhibits specific macroscopic scale of peak causation
+  - No cited passage bears on it.
+
+### Combined: no single passage states it, several together do: 9
+
+- **claim_0** (claim), `combined`: The rotating centers (rotors) of spiral waves in a cardiac system do not act as a universal macro-scale mechanism across all spatiotemporal scales.
+  - *Why together:* P11 and P12 jointly indicate that rotor number is not consistently associated with stronger downward information flow in cross-scale descriptions of the cardiac system, which supports the claim that rotors are not a universal macro-scale mechanism across spatiotemporal scales. (joins rotors_not_necessarily_higher_downward_flow, rotors_not_necessarily_higher_downward_flow)
+  - weaker: "These negative clinical results suggest that our current understanding of the causality between rotors and spiral waves is incomplete." (Ashikaga_James_2017.pdf, `causality_understanding_incomplete`)
+  - weaker: "we evaluated the downward causation from macro-to micro-scale behaviors of a cardiac system as inter-scale information flow that can be used as a surrogate for the mechanism that maintains spiral waves." (Ashikaga_James_2017.pdf, `downward_causation_as_inter_scale_information_flow`)
+  - weaker: "higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `higher_rotor_numbers_not_necessarily_higher_downward_flow`)
+  - weaker: "As the system description became more macro-scale, higher numbers of rotors were associated with lower downward information flow." (Ashikaga_James_2017.pdf, `macro_scale_rotors_lower_downward_flow`)
+  - weaker: "rotors are significantly associated with lower values of both upward and downward information flow." (Ashikaga_James_2017.pdf, `rotors_lower_information_flow_scale_4_5`)
+  - weaker: "This finding casts a shadow of doubt on the concept of rotors as the causal mechanism that maintains spiral waves." (Ashikaga_James_2017.pdf, `rotors_not_causal_mechanism_maintaining_spiral_waves`)
+  - weaker: "This finding contradicts the concept that rotors are the causal mechanism that maintain spiral waves, and may account for the conflicting evidence from clinical studies targeting rotors to eliminate AF." (Ashikaga_James_2017.pdf, `rotors_not_causal_mechanism_maintaining_spiral_waves`)
+  - weaker: "This finding contradicts the concept that the rotors are the causal mechanism that maintains spiral waves, and may account for the conflicting evidence from clinical studies targeting rotors to eliminate AF." (Ashikaga_James_2017.pdf, `rotors_not_causal_mechanism_maintaining_spiral_waves`)
+  - weaker: "Downward information flow from macro-to micro-scale descriptions of the cardiac system is significantly correlated with the number of rotors, but higher numbers of rotors are not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+  - weaker: "In addition, higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+  - weaker: "Both mechanisms might function together" (Winfree_1990.pdf, `rotor_wave_train_fragments_in_refractory_region`)
+- **claim_5** (claim), `combined`: The behavior that the BVP model qualitatively reproduces includes threshold states of the four-variable Hodgkin-Huxley nerve membrane model.
+  - *Why together:* P9 and P10 connect the HH model to the BVP model as a qualitatively similar member of the same represented class, and P1 specifies that this shared qualitative behavior includes a quasithreshold, i.e. threshold-like, phenomenon. (joins bvp_and_hh_contain_quasithreshold_phenomenon, bvp_represents_excitable_oscillatory_systems, hh_belongs_excitable_oscillatory_class)
+  - weaker: "The BVP and HH models contain a quasithreshold phenomenon" (FitzHugh_1961.pdf, `bvp_and_hh_contain_quasithreshold_phenomenon`)
+  - weaker: "threshold, refractori- ness, and finite and infinite trains of impulses." (FitzHugh_1961.pdf, `bvp_exhibits_basic_dynamic_interrelationships`)
+  - weaker: "threshold, refractori- ness, and finite and infinite trains of impulses." (FitzHugh_1961.pdf, `bvp_exhibits_basic_dynamic_interrelationships`)
+  - weaker: "the BVP model can be taken as a representative of a still wider class of non-linear excitable-oscillatory systems which show threshold and refractory properties as well as oscillations or infinite trains of responses." (FitzHugh_1961.pdf, `bvp_model_represents_excitable_oscillatory_systems`)
+  - weaker: "The more general BVP model described below is presented in the same spirit to represent a wider class of non-linear systems which can show a stable state and threshold phenomena as well as stable oscillations." (FitzHugh_1961.pdf, `bvp_model_represents_wider_class_of_nonlinear_systems`)
+  - weaker: "This BVP model serves as a simple representative of a class of excitable-oscillatory systems including the Hodgkin-Huxley (HH) model of the squid giant axon." (FitzHugh_1961.pdf, `bvp_represents_excitable_oscillatory_systems`)
+  - weaker: "The qualitative similarity of Figs. 1 and 7 suggests that, with the reservation expressed just above, the HH model can be considered as belonging to the same general class of excitable-oscillatory systems as the BVP model." (FitzHugh_1961.pdf, `hh_belongs_excitable_oscillatory_class`)
+  - weaker: "These systems have phase planes which qualitatively resemble that of the BVP model." (FitzHugh_1961.pdf, `systems_phase_planes_resemble_bvp`)
+- **claim_5** (claim), `combined`: The behavior that the BVP model qualitatively reproduces includes refractory states of the four-variable Hodgkin-Huxley nerve membrane model.
+  - *Why together:* P7 says the BVP model is a representative of systems with refractory properties, P9 says that the HH model is in the class the BVP model represents, and P13 ties that relationship specifically to a projection of the 4-dimensional HH phase space onto a similar diagram. Together, these support that the BVP model qualitatively reproduces HH behavior including refractory states. (joins bvp_model_represents_excitable_oscillatory_systems, bvp_represents_excitable_oscillatory_systems, hh_projection_similar_diagram)
+  - weaker: "threshold, refractori- ness, and finite and infinite trains of impulses." (FitzHugh_1961.pdf, `bvp_exhibits_basic_dynamic_interrelationships`)
+  - weaker: "threshold, refractori- ness, and finite and infinite trains of impulses." (FitzHugh_1961.pdf, `bvp_exhibits_basic_dynamic_interrelationships`)
+  - weaker: "the BVP model can be taken as a representative of a still wider class of non-linear excitable-oscillatory systems which show threshold and refractory properties as well as oscillations or infinite trains of responses." (FitzHugh_1961.pdf, `bvp_model_represents_excitable_oscillatory_systems`)
+  - weaker: "This BVP model serves as a simple representative of a class of excitable-oscillatory systems including the Hodgkin-Huxley (HH) model of the squid giant axon." (FitzHugh_1961.pdf, `bvp_represents_excitable_oscillatory_systems`)
+  - weaker: "The qualitative similarity of Figs. 1 and 7 suggests that, with the reservation expressed just above, the HH model can be considered as belonging to the same general class of excitable-oscillatory systems as the BVP model." (FitzHugh_1961.pdf, `hh_belongs_excitable_oscillatory_class`)
+  - weaker: "A similar physiological state diagram can also be derived mathematically from the HH model and relates the latter to the same class of excitable-oscillatory systems." (FitzHugh_1961.pdf, `hh_model_has_similar_state_diagram`)
+  - weaker: "A properly chosen projection from the 4-dimensional HH phase space onto a plane produces a similar diagram which shows the underlying relationship between the two models." (FitzHugh_1961.pdf, `hh_projection_similar_diagram`)
+  - weaker: "These systems have phase planes which qualitatively resemble that of the BVP model." (FitzHugh_1961.pdf, `systems_phase_planes_resemble_bvp`)
+- **claim_5** (claim), `combined`: The behavior that the BVP model qualitatively reproduces includes resting states of the four-variable Hodgkin-Huxley nerve membrane model.
+  - *Why together:* P13 connects the BVP model with the 4-dimensional HH model through a similar diagram, and P14 says both models have a singular point representing the resting state; together this supports that resting-state behavior is shared qualitatively. (joins hh_projection_similar_diagram, impulse_trains_in_bvp_and_hh)
+  - weaker: "The more general BVP model described below is presented in the same spirit to represent a wider class of non-linear systems which can show a stable state and threshold phenomena as well as stable oscillations." (FitzHugh_1961.pdf, `bvp_model_represents_wider_class_of_nonlinear_systems`)
+  - weaker: "This BVP model serves as a simple representative of a class of excitable-oscillatory systems including the Hodgkin-Huxley (HH) model of the squid giant axon." (FitzHugh_1961.pdf, `bvp_represents_excitable_oscillatory_systems`)
+  - weaker: "The qualitative similarity of Figs. 1 and 7 suggests that, with the reservation expressed just above, the HH model can be considered as belonging to the same general class of excitable-oscillatory systems as the BVP model." (FitzHugh_1961.pdf, `hh_belongs_excitable_oscillatory_class`)
+  - weaker: "A similar physiological state diagram can also be derived mathematically from the HH model and relates the latter to the same class of excitable-oscillatory systems." (FitzHugh_1961.pdf, `hh_model_has_similar_state_diagram`)
+  - weaker: "A properly chosen projection from the 4-dimensional HH phase space onto a plane produces a similar diagram which shows the underlying relationship between the two models." (FitzHugh_1961.pdf, `hh_projection_similar_diagram`)
+  - weaker: "Impulse trains occur in the BVP and HH models for a range of constant applied currents which make the singular point representing the resting state unstable." (FitzHugh_1961.pdf, `impulse_trains_in_bvp_and_hh`)
+- **claim_5** (claim), `combined`: The behavior that the BVP model qualitatively reproduces includes impulse trains of the four-variable Hodgkin-Huxley nerve membrane model under constant applied current.
+  - *Why together:* P13 provides the relationship between the BVP model and the 4-dimensional HH model, and P14 reports impulse trains in both under constant applied currents; together this supports that BVP qualitatively reproduces HH impulse-train behavior under that condition. (joins hh_projection_similar_diagram, impulse_trains_in_bvp_and_hh)
+  - weaker: "finite and infinite trains of impulses." (FitzHugh_1961.pdf, `bvp_exhibits_basic_dynamic_interrelationships`)
+  - weaker: "finite and infinite trains of impulses." (FitzHugh_1961.pdf, `bvp_exhibits_basic_dynamic_interrelationships`)
+  - weaker: "the BVP model can be taken as a representative of a still wider class of non-linear excitable-oscillatory systems which show threshold and refractory properties as well as oscillations or infinite trains of responses." (FitzHugh_1961.pdf, `bvp_model_represents_excitable_oscillatory_systems`)
+  - weaker: "This BVP model serves as a simple representative of a class of excitable-oscillatory systems including the Hodgkin-Huxley (HH) model of the squid giant axon." (FitzHugh_1961.pdf, `bvp_represents_excitable_oscillatory_systems`)
+  - weaker: "The qualitative similarity of Figs. 1 and 7 suggests that, with the reservation expressed just above, the HH model can be considered as belonging to the same general class of excitable-oscillatory systems as the BVP model." (FitzHugh_1961.pdf, `hh_belongs_excitable_oscillatory_class`)
+  - weaker: "A properly chosen projection from the 4-dimensional HH phase space onto a plane produces a similar diagram which shows the underlying relationship between the two models." (FitzHugh_1961.pdf, `hh_projection_similar_diagram`)
+  - weaker: "Impulse trains occur in the BVP and HH models for a range of constant applied currents which make the singular point representing the resting state unstable." (FitzHugh_1961.pdf, `impulse_trains_in_bvp_and_hh`)
+- **rel_1** (relationship), `combined`: rotors do not act as universal macro-scale mechanism
+  - *Why together:* P10 supplies the macro-scale/non-universal part by saying that in macro-to-micro descriptions, higher numbers of rotors are not necessarily linked to higher downward information flow, and P8 says that finding contradicts the idea that rotors are the causal mechanism maintaining spiral waves. (joins rotors_not_causal_mechanism_maintaining_spiral_waves, rotors_not_necessarily_higher_downward_flow)
+  - weaker: "These negative clinical results suggest that our current understanding of the causality between rotors and spiral waves is incomplete." (Ashikaga_James_2017.pdf, `causality_understanding_incomplete`)
+  - weaker: "Using a simple model of cardiac system, we found that higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `higher_rotor_numbers_not_necessarily_higher_downward_flow`)
+  - weaker: "As the system description became more macro-scale, higher numbers of rotors were associated with lower downward information flow." (Ashikaga_James_2017.pdf, `macro_scale_rotors_lower_downward_flow`)
+  - weaker: "In fact, this finding is consistent with the negative outcomes of recent clinical studies targeting rotors to eliminate AF (Benharash et al., 2015; Gianni et al., 2016; Berntsen et al., 2016; and Buch et al., 2016) ." (Ashikaga_James_2017.pdf, `negative_clinical_outcomes_rotor_targeting_af`)
+  - weaker: "At this point, there is no consensus in the literature as to whether the mechanism that maintains AF is a rotor (Mandapati et al., 2000; Narayan et al., 2012; and Haissaguerre et al., 2014) , multiple wavelets (Moe and Abildskov, 1959; Allessie et al., 2010; and de Groot et al., 2016) , or focal activities (Lee et al., 2013) ." (Ashikaga_James_2017.pdf, `no_consensus_on_af_maintenance_mechanism`)
+  - weaker: "rotors are significantly associated with lower values of both upward and downward information flow." (Ashikaga_James_2017.pdf, `rotors_lower_information_flow_scale_4_5`)
+  - weaker: "This finding casts a shadow of doubt on the concept of rotors as the causal mechanism that maintains spiral waves." (Ashikaga_James_2017.pdf, `rotors_not_causal_mechanism_maintaining_spiral_waves`)
+  - weaker: "This finding contradicts the concept that rotors are the causal mechanism that maintain spiral waves, and may account for the conflicting evidence from clinical studies targeting rotors to eliminate AF." (Ashikaga_James_2017.pdf, `rotors_not_causal_mechanism_maintaining_spiral_waves`)
+  - weaker: "This finding contradicts the concept that the rotors are the causal mechanism that maintains spiral waves, and may account for the conflicting evidence from clinical studies targeting rotors to eliminate AF." (Ashikaga_James_2017.pdf, `rotors_not_causal_mechanism_maintaining_spiral_waves`)
+  - weaker: "Downward information flow from macro-to micro-scale descriptions of the cardiac system is significantly correlated with the number of rotors, but higher numbers of rotors are not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+  - weaker: "In addition, higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+- **rel_3** (relationship), `combined`: rotors lose causal power to maintain spiral waves
+  - *Why together:* P3 reports lower downward information flow with rotors, and P5 says that finding contradicts rotors as the causal mechanism maintaining spiral waves. (joins rotors_lower_information_flow_scale_4_5, rotors_not_causal_mechanism_maintaining_spiral_waves)
+  - weaker: "our current understanding of the causality between rotors and spiral waves is incomplete." (Ashikaga_James_2017.pdf, `causality_understanding_incomplete`)
+  - weaker: "higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `higher_rotor_numbers_not_necessarily_higher_downward_flow`)
+  - weaker: "rotors are significantly associated with lower values of both upward and downward information flow." (Ashikaga_James_2017.pdf, `rotors_lower_information_flow_scale_4_5`)
+  - weaker: "casts a shadow of doubt on the concept of rotors as the causal mechanism that maintains spiral waves." (Ashikaga_James_2017.pdf, `rotors_not_causal_mechanism_maintaining_spiral_waves`)
+  - weaker: "contradicts the concept that rotors are the causal mechanism that maintain spiral waves" (Ashikaga_James_2017.pdf, `rotors_not_causal_mechanism_maintaining_spiral_waves`)
+  - weaker: "contradicts the concept that the rotors are the causal mechanism that maintains spiral waves" (Ashikaga_James_2017.pdf, `rotors_not_causal_mechanism_maintaining_spiral_waves`)
+  - weaker: "higher numbers of rotors are not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+  - weaker: "higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+- **rel_3** (mechanism step), `combined`: rotors lose causal power to maintain spiral waves
+  - *Why together:* P3 reports lower downward information flow with rotors, and P5 says that finding contradicts rotors as the causal mechanism maintaining spiral waves. (joins rotors_lower_information_flow_scale_4_5, rotors_not_causal_mechanism_maintaining_spiral_waves)
+  - weaker: "our current understanding of the causality between rotors and spiral waves is incomplete." (Ashikaga_James_2017.pdf, `causality_understanding_incomplete`)
+  - weaker: "higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `higher_rotor_numbers_not_necessarily_higher_downward_flow`)
+  - weaker: "rotors are significantly associated with lower values of both upward and downward information flow." (Ashikaga_James_2017.pdf, `rotors_lower_information_flow_scale_4_5`)
+  - weaker: "casts a shadow of doubt on the concept of rotors as the causal mechanism that maintains spiral waves." (Ashikaga_James_2017.pdf, `rotors_not_causal_mechanism_maintaining_spiral_waves`)
+  - weaker: "contradicts the concept that rotors are the causal mechanism that maintain spiral waves" (Ashikaga_James_2017.pdf, `rotors_not_causal_mechanism_maintaining_spiral_waves`)
+  - weaker: "contradicts the concept that the rotors are the causal mechanism that maintains spiral waves" (Ashikaga_James_2017.pdf, `rotors_not_causal_mechanism_maintaining_spiral_waves`)
+  - weaker: "higher numbers of rotors are not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+  - weaker: "higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+- **rel_23** (relationship), `combined`: BVP model qualitatively reproduces behavior of Hodgkin-Huxley model
+  - *Why together:* P6 says the BVP model is a simple representative of a class that includes the HH model; P1 adds that both models share quasithreshold behavior; P8 says the HH current-response figures correspond to the BVP figures; and P10 says the HH model has a similar physiological-state diagram, supporting shared resting/refractory-state structure and an underlying qualitative relationship between the models. (joins bvp_and_hh_contain_quasithreshold_phenomenon, bvp_represents_excitable_oscillatory_systems, hh_current_steps_pulses_correspond_bvp, hh_projection_similar_diagram)
+  - weaker: "The BVP and HH models contain a quasithreshold phenomenon" (FitzHugh_1961.pdf, `bvp_and_hh_contain_quasithreshold_phenomenon`)
+  - weaker: "Thus the BVP model helps in under- standing and explaining the HH model." (FitzHugh_1961.pdf, `bvp_helps_understand_hh_model`)
+  - weaker: "This BVP model serves as a simple representative of a class of excitable-oscillatory systems including the Hodgkin-Huxley (HH) model of the squid giant axon." (FitzHugh_1961.pdf, `bvp_represents_excitable_oscillatory_systems`)
+  - weaker: "The qualitative similarity of Figs. 1 and 7 suggests that, with the reservation expressed just above, the HH model can be considered as belonging to the same general class of excitable-oscillatory systems as the BVP model." (FitzHugh_1961.pdf, `hh_belongs_excitable_oscillatory_class`)
+  - weaker: "Figs. 8 to 10 show the effects of various steps and pulses of current; they corre- spond to Figs. 3 to 5 for the BVP model." (FitzHugh_1961.pdf, `hh_current_steps_pulses_correspond_bvp`)
+  - weaker: "A similar physiological state diagram can also be derived mathematically from the HH model and relates the latter to the same class of excitable-oscillatory systems." (FitzHugh_1961.pdf, `hh_model_has_similar_state_diagram`)
+  - weaker: "A properly chosen projection from the 4-dimensional HH phase space onto a plane produces a similar diagram which shows the underlying relationship between the two models." (FitzHugh_1961.pdf, `hh_projection_similar_diagram`)
+  - weaker: "Impulse trains occur in the BVP and HH models for a range of constant applied currents which make the singular point representing the resting state unstable." (FitzHugh_1961.pdf, `impulse_trains_in_bvp_and_hh`)
+
+### Partly: the passages are weaker, narrower or only related: 6
+
+- **claim_0** (claim), `partly`: The cardiac system exhibits a specific macroscopic scale of peak causation.
+  - weaker: "we evaluated the downward causation from macro-to micro-scale behaviors of a cardiac system as inter-scale information flow" (Ashikaga_James_2017.pdf, `downward_causation_as_inter_scale_information_flow`)
+  - weaker: "As the system description became more macro-scale, higher numbers of rotors were associated with lower downward information flow." (Ashikaga_James_2017.pdf, `macro_scale_rotors_lower_downward_flow`)
+  - weaker: "Finally, by assessing EI(S) over all coarse grains of S m , one can ask at which level of {S} causation reaches a maximum." (Hoel_et_al_2013.pdf, `causation_reaches_maximum_across_coarse_grains`)
+  - weaker: "By comparing EI at different levels, we show that, depending on how a system is organized, causal interactions can peak at a macro rather than at a micro spatiotemporal scale." (Hoel_et_al_2013.pdf, `ei_can_peak_at_macro_scale`)
+  - weaker: "This paper provides a principled way of assessing at which spatiotemporal grain size the causal interactions within a system reach a maximum." (Hoel_et_al_2013.pdf, `paper_assesses_peak_causal_grain_size`)
+- **claim_0** (claim), `partly`: Beyond the specific macroscopic scale of peak causation, rotors lose their causal power to maintain spiral waves.
+  - weaker: "we evaluated the downward causation from macro-to micro-scale behaviors of a cardiac system as inter-scale information flow that can be used as a surrogate for the mechanism that maintains spiral waves." (Ashikaga_James_2017.pdf, `downward_causation_as_inter_scale_information_flow`)
+  - weaker: "higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `higher_rotor_numbers_not_necessarily_higher_downward_flow`)
+  - weaker: "As the system description became more macro-scale, higher numbers of rotors were associated with lower downward information flow." (Ashikaga_James_2017.pdf, `macro_scale_rotors_lower_downward_flow`)
+  - weaker: "rotors are significantly associated with lower values of both upward and downward information flow." (Ashikaga_James_2017.pdf, `rotors_lower_information_flow_scale_4_5`)
+  - weaker: "This finding casts a shadow of doubt on the concept of rotors as the causal mechanism that maintains spiral waves." (Ashikaga_James_2017.pdf, `rotors_not_causal_mechanism_maintaining_spiral_waves`)
+  - weaker: "This finding contradicts the concept that rotors are the causal mechanism that maintain spiral waves, and may account for the conflicting evidence from clinical studies targeting rotors to eliminate AF." (Ashikaga_James_2017.pdf, `rotors_not_causal_mechanism_maintaining_spiral_waves`)
+  - weaker: "This finding contradicts the concept that the rotors are the causal mechanism that maintains spiral waves, and may account for the conflicting evidence from clinical studies targeting rotors to eliminate AF." (Ashikaga_James_2017.pdf, `rotors_not_causal_mechanism_maintaining_spiral_waves`)
+  - weaker: "Downward information flow from macro-to micro-scale descriptions of the cardiac system is significantly correlated with the number of rotors, but higher numbers of rotors are not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+  - weaker: "In addition, higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+  - weaker: "Finally, by assessing EI(S) over all coarse grains of S m , one can ask at which level of {S} causation reaches a maximum." (Hoel_et_al_2013.pdf, `causation_reaches_maximum_across_coarse_grains`)
+  - weaker: "By comparing EI at different levels, we show that, depending on how a system is organized, causal interactions can peak at a macro rather than at a micro spatiotemporal scale." (Hoel_et_al_2013.pdf, `ei_can_peak_at_macro_scale`)
+  - weaker: "This paper provides a principled way of assessing at which spatiotemporal grain size the causal interactions within a system reach a maximum." (Hoel_et_al_2013.pdf, `paper_assesses_peak_causal_grain_size`)
+- **rel_5** (relationship), `partly`: continuous excitable medium supports rotors
+  - weaker: "generic excitable media, which support rotating waves" (Winfree_1990.pdf, `excitable_media_support_rotating_waves`)
+  - weaker: "Such media are susceptible to a self-sustaining high-frequency periodic mode of activity in the form of freely movable paired vortices in two dimensions or vortex filaments in three dimensions." (Winfree_1990.pdf, `excitable_media_support_vortices`)
+  - weaker: "Pinwheel experiments in any excitable medium result in a stable reentrant vortex unless the medium is too small to accommodate the vortex core." (Winfree_1990.pdf, `pinwheel_experiments_result_in_stable_reentrant_vortex`)
+  - weaker: "spiral-shaped (2-dimensional) or scroll-shaped (3-dimensional) fronts radiating away from an all-or-none rotating vortex" (Winfree_1990.pdf, `spiral_scroll_fronts_radiate_from_rotating_vortex`)
+  - weaker: "vortex reentry must result from any stimulus that arranges the state-space image of a large enough piece of continuous uniformly anisotropic medium" (Winfree_1990.pdf, `vortex_reentry_results_from_appropriate_stimulus_arrangement`)
+  - weaker: "These vortices have a characteristic size and period in any given medium, and can arise anywhere in a uniform medium, depending only on recent stimulation." (Winfree_1990.pdf, `vortices_can_arise_anywhere_in_uniform_medium`)
+  - weaker: "There is no question that vortices can be stable in the absence of any obstacle or hole in continuous uniform excitable media of unlimited size." (Winfree_1990.pdf, `vortices_stable_in_continuous_uniform_excitable_media`)
+- **rel_8** (relationship), `partly`: rotors may underlie reentrant tachycardias
+  - weaker: "A rotor, the rotating center of spiral waves, is thought to be one of the causal mechanisms that maintains atrial fibrillation (AF) in human" (Ashikaga_James_2017.pdf, `rotor_proposed_causal_mechanism_af`)
+  - weaker: "A rotor, the rotation center of spiral waves, has been proposed as a causal mechanism to maintain atrial fibrillation (AF) in human." (Ashikaga_James_2017.pdf, `rotor_proposed_causal_mechanism_af`)
+  - weaker: "reentrant tachycardias may consist of vortex filaments lying within the" (Winfree_1990.pdf, `reentrant_tachycardias_may_consist_of_vortex_filaments`)
+  - weaker: "Such vortices may underlie common reentrant tachycardias that degenerate into ventricular fibrillation." (Winfree_1990.pdf, `vortices_may_underlie_reentrant_tachycardias`)
+  - weaker: "Localized rotors or focal impulses were detected in 98 (97%) of 101 cases with sustained AF" (Narayan_et_al_2012.pdf, `localized_rotors_detected_in_sustained_af`)
+  - weaker: "Localized rotors or focal impulses were detected in 98 (97%) of 101 cases with sustained AF." (Narayan_et_al_2012.pdf, `localized_sources_detected`)
+  - weaker: "AF may be sustained by localized sources (electrical rotors and focal impulses)" (Narayan_et_al_2012.pdf, `localized_sources_hypothesis`)
+  - weaker: "Localized electrical rotors and focal impulse sources are prevalent sustaining mechanisms for human AF." (Narayan_et_al_2012.pdf, `rotors_prevalent_sustaining_mechanisms_for_human_af`)
+- **rel_12** (relationship), `partly`: macro mechanisms are more deterministic and/or less degenerate than micro mechanisms description
+  - weaker: "causal models that represent systems at higher scales can have increased eff, in fact, so much so that it outweighs the decrease in H(I D ) [3] ." (Hoel_2017.pdf, `higher_scale_models_can_have_increased_effectiveness`)
+  - weaker: "Since the ratio of eff can increase to a greater degree than the accompanying decrease in the ratio of size, the macro can beat the micro." (Hoel_2017.pdf, `macro_beats_micro_when_eff_gain_exceeds_size_loss`)
+  - weaker: "While all macro causal models inherently have a smaller size, there may be an increase in eff." (Hoel_2017.pdf, `macro_can_gain_effectiveness`)
+  - weaker: "In this case, spatiotemporal causal emergence [CE(S) = 2.92 bits] is due to an increase in determinism that far outweighs a slight increase in degeneracy and the decrease in size." (Hoel_et_al_2013.pdf, `causal_emergence_due_to_determinism`)
+  - weaker: "Causal emergence may arise not only from macro gains in determinism (as above), but also from reducing degeneracy." (Hoel_et_al_2013.pdf, `causal_emergence_from_determinism_or_degeneracy`)
+  - weaker: "greater effectiveness stems from macro mechanisms constructed from their constituting micro mechanisms in such a way that, at the macro level, determinism is increased and/or degeneracy is decreased." (Hoel_et_al_2013.pdf, `macro_effectiveness_from_determinism_or_less_degeneracy`)
+  - weaker: "Both macro and micro are deterministic, but by eliminating degeneracy" (Hoel_et_al_2013.pdf, `macro_eliminates_degeneracy`)
+  - weaker: "This happens when coarse-grained macro mechanisms are more effective (more deterministic and/or less degenerate) than the underlying micro mechanisms" (Hoel_et_al_2013.pdf, `macro_mechanisms_more_effective`)
+  - weaker: "A positive ΔI Eff can thus be due to the macro reducing the degeneracy of the micro level, increasing the determinism of the micro level, or both." (Hoel_et_al_2013.pdf, `positive_delta_i_eff_mechanism`)
+- **rel_17** (relationship), `partly`: downward inter-scale information flow serves as downward causation surrogate
+  - weaker: "we evaluated the downward causation from macro-to micro-scale behaviors of a cardiac system as inter-scale information flow" (Ashikaga_James_2017.pdf, `downward_causation_as_inter_scale_information_flow`)
+  - weaker: "This downward causation is quantifiable as inter-scale information flow" (Ashikaga_James_2017.pdf, `downward_causation_quantifiable_as_inter_scale_information_flow`)
+  - weaker: "transfer entropy is synonymous with inter-scale information flow in this system and can be used as a surrogate for the downward causation observed clinically." (Ashikaga_James_2017.pdf, `te_surrogate_downward_causation`)
+
+### Supported: a passage states it: 39
+
+- **claim_1** (claim), `supported`: Healthy ventricular myocardium behaves electrically like a continuous excitable medium.
+  - states: "healthy ventricular myocardium ... behaves electrically so much like a continuous uniformly anisotropic excitable medium." (Winfree_1990.pdf, `healthy_myocardium_continuous_excitable_medium`)
+  - weaker: "According to this analogy of myocardium to generic excitable media ... a large enough piece of continuous uniformly anisotropic medium" (Winfree_1990.pdf, `myocardium_as_continuous_uniformly_anisotropic_excitable_medium`)
+  - weaker: "myocardium behaves in many respects like generic excitable media" (Winfree_1990.pdf, `myocardium_like_excitable_media`)
+  - weaker: "numerical models of ventricular myocardial membrane support vortex reentry" (Winfree_1990.pdf, `ventricular_membrane_models_support_vortex_reentry`)
+  - weaker: "a similar vortex is shown to be implicit in a more complex electrophysiological conduction equation fitted specifically to ventricular myocardium." (Winfree_1990.pdf, `ventricular_model_shows_similar_vortex`)
+- **claim_1** (claim), `supported`: A continuous excitable medium supports self-sustaining rotating vortices (rotors).
+  - states: "Such media are susceptible to a self-sustaining high-frequency periodic mode of activity in the form of freely movable paired vortices in two dimensions or vortex filaments in three dimensions." (Winfree_1990.pdf, `excitable_media_support_vortices`)
+  - weaker: "vortex reentry must result from any stimulus that arranges the state-space image of a large enough piece of continuous uniformly anisotropic medium" (Winfree_1990.pdf, `myocardium_as_continuous_uniformly_anisotropic_excitable_medium`)
+  - weaker: "generic excitable media, which support rotating waves" (Winfree_1990.pdf, `myocardium_like_excitable_media`)
+  - states: "Pinwheel experiments in any excitable medium result in a stable reentrant vortex unless the medium is too small to accommodate the vortex core." (Winfree_1990.pdf, `pinwheel_experiments_result_in_stable_reentrant_vortex`)
+  - weaker: "spiral-shaped (2-dimensional) or scroll-shaped (3-dimensional) fronts radiating away from an all-or-none rotating vortex" (Winfree_1990.pdf, `spiral_scroll_fronts_radiate_from_rotating_vortex`)
+  - weaker: "A uniform excitable medium supports two alternative geographical patterns of excitation." (Winfree_1990.pdf, `uniform_excitable_medium_two_patterns`)
+  - weaker: "numerical models of ventricular myocardial membrane support vortex reentry" (Winfree_1990.pdf, `ventricular_membrane_models_support_vortex_reentry`)
+  - weaker: "a similar vortex is shown to be implicit in a more complex electrophysiological conduction equation fitted specifically to ventricular myocardium." (Winfree_1990.pdf, `ventricular_model_shows_similar_vortex`)
+  - weaker: "the existence of a vortex or vortices requires some part of the medium to span the loop like a stretched rubber membrane." (Winfree_1990.pdf, `vortex_requires_medium_to_span_loop`)
+  - weaker: "These vortices have a characteristic size and period in any given medium, and can arise anywhere in a uniform medium, depending only on recent stimulation." (Winfree_1990.pdf, `vortices_can_arise_anywhere_in_uniform_medium`)
+  - weaker: "There is no question that vortices can be stable in the absence of any obstacle or hole in continuous uniform excitable media of unlimited size." (Winfree_1990.pdf, `vortices_stable_in_continuous_uniform_excitable_media`)
+  - weaker: "Localized rotors or focal impulses were detected in 98 (97%) of 101 cases with sustained AF" (Narayan_et_al_2012.pdf, `localized_sources_detected`)
+  - weaker: "human atrial fibrillation (AF) may be sustained by localized sources (electrical rotors and focal impulses)" (Narayan_et_al_2012.pdf, `localized_sources_hypothesis`)
+  - weaker: "Localized electrical rotors and focal impulse sources are prevalent sustaining mechanisms for human AF." (Narayan_et_al_2012.pdf, `rotors_prevalent_sustaining_mechanisms_for_human_af`)
+- **claim_1** (claim), `supported`: The self-sustaining rotating vortices (rotors) are organized around a phase singularity.
+  - weaker: "the rotor of the spiral wave as a phase singularity" (Ashikaga_James_2017.pdf, `rotor_as_phase_singularity`)
+  - states: "Such a point lies at the center of any vortex." (Winfree_1990.pdf, `phase_singularity_center_of_vortex`)
+  - states: "phase singularities and their surrounding vortices" (Winfree_1990.pdf, `phase_singularity_creation_onset_fibrillation`)
+  - states: "During reentry the excitation front ends within the medium, rotating about a phase singularity that may or may not move spontaneously." (Winfree_1990.pdf, `reentry_rotates_about_phase_singularity`)
+  - states: "The pivot about which a vortex rotates is a phase singularity in the rhythmic pattern of timing around it.4" (Winfree_1990.pdf, `vortex_pivot_is_phase_singularity`)
+- **claim_1** (claim), `supported`: Creating phase singularities corresponds to the onset of fibrillation.
+  - weaker: "The greater the profusion, the more swiftly reentrant tachycardia may deteriorate to fibrillation, possibly because the early stage of fibrillation is an abundance of interacting vortex filaments." (Winfree_1990.pdf, `greater_phase_singularity_profusion_speeds_fibrillation`)
+  - states: "Creation of 2-dimensional or 3-dimensional phase singularities and their surrounding vortices corresponds to triggering the onset of fibrillation" (Winfree_1990.pdf, `phase_singularity_creation_onset_fibrillation`)
+  - reverse: "This is only tachycardia, not yet fibrillation, but ventricular tachycardia is lethal in itself and fibrillation usually follows promptly anyway." (Winfree_1990.pdf, `ventricular_tachycardia_precedes_fibrillation`)
+  - weaker: "In normal intact myocardium, ventricular fibrillation commonly ensues promptly after such a situation arises." (Winfree_1990.pdf, `vf_ensues_after_vortex_situation`)
+- **claim_1** (claim), `supported`: Annihilating phase singularities corresponds to defibrillation.
+  - weaker: "defibrillation fails only if at least one area has been left fibrillating." (Winfree_1990.pdf, `defibrillation_fails_if_area_left_fibrillating`)
+  - weaker: "The greater the profusion, the more swiftly reentrant tachycardia may deteriorate to fibrillation, possibly because the early stage of fibrillation is an abundance of interacting vortex filaments." (Winfree_1990.pdf, `greater_phase_singularity_profusion_speeds_fibrillation`)
+  - states: "annihilation (without a t the same time recreating others) corresponds to defibrillation" (Winfree_1990.pdf, `phase_singularity_creation_onset_fibrillation`)
+- **claim_1** (claim), `supported`: Self-sustaining rotating vortices (rotors) may underlie reentrant tachycardias that degenerate into ventricular fibrillation.
+  - weaker: "The greater the profusion, the more swiftly reentrant tachycardia may deteriorate to fibrillation, possibly because the early stage of fibrillation is an abundance of interacting vortex filaments." (Winfree_1990.pdf, `greater_phase_singularity_profusion_speeds_fibrillation`)
+  - weaker: "vortex reentry must result from any stimulus that arranges the state-space image of a large enough piece of continuous uniformly anisotropic medium" (Winfree_1990.pdf, `myocardium_as_continuous_uniformly_anisotropic_excitable_medium`)
+  - weaker: "persistent vortices that apparently catalyze the development of fibrillation" (Winfree_1990.pdf, `persistent_vortices_catalyze_fibrillation_development`)
+  - weaker: "reentrant tachycardias may consist of vortex filaments lying within the" (Winfree_1990.pdf, `reentrant_tachycardias_may_consist_of_vortex_filaments`)
+  - weaker: "This is only tachycardia, not yet fibrillation, but ventricular tachycardia is lethal in itself and fibrillation usually follows promptly anyway." (Winfree_1990.pdf, `ventricular_tachycardia_precedes_fibrillation`)
+  - weaker: "In normal intact myocardium, ventricular fibrillation commonly ensues promptly after such a situation arises." (Winfree_1990.pdf, `vf_ensues_after_vortex_situation`)
+  - states: "Such vortices may underlie common reentrant tachycardias that degenerate into ventricular fibrillation, the commonest cause of sudden cardiac death." (Winfree_1990.pdf, `vortices_may_underlie_reentrant_tachycardias`)
+  - weaker: "Localized rotors or focal impulses were detected in 98 (97%) of 101 cases with sustained AF" (Narayan_et_al_2012.pdf, `localized_sources_detected`)
+  - weaker: "human atrial fibrillation (AF) may be sustained by localized sources (electrical rotors and focal impulses)" (Narayan_et_al_2012.pdf, `localized_sources_hypothesis`)
+  - weaker: "Localized electrical rotors and focal impulse sources are prevalent sustaining mechanisms for human AF." (Narayan_et_al_2012.pdf, `rotors_prevalent_sustaining_mechanisms_for_human_af`)
+- **claim_2** (claim), `supported`: In simple systems whose micro mechanisms are fixed, effective information (EI) can peak at a macro level in space and/or time.
+  - states: "the maximal possible EI, EI max , is still at the same macroscale (EI(S M ) = 1 bit > EI(S m ) = 0.81 bits)." (Hoel_2017.pdf, `ei_max_at_same_macroscale`)
+  - weaker: "causal models that represent systems at higher scales can have increased eff, in fact, so much so that it outweighs the decrease in H(I D ) [3] ." (Hoel_2017.pdf, `higher_scale_models_can_have_increased_effectiveness`)
+  - weaker: "how the macro beats the micro: while H(I D ) is necessarily decreasing at the macroscale, the conditional entropy H(I D |E D ) may be decreasing to a greater degree, making the total mutual information higher." (Hoel_2017.pdf, `macro_beats_micro_via_mutual_information`)
+  - weaker: "Since the ratio of eff can increase to a greater degree than the accompanying decrease in the ratio of size, the macro can beat the micro." (Hoel_2017.pdf, `macro_beats_micro_when_eff_gain_exceeds_size_loss`)
+  - weaker: "While all macro causal models inherently have a smaller size, there may be an increase in eff." (Hoel_2017.pdf, `macro_can_gain_effectiveness`)
+  - weaker: "For such a system EI max (S M ) = 1 bit, no matter how large the size of the system is" (Hoel_2017.pdf, `macro_ei_one_bit`)
+  - weaker: "For this macro causal model of the system EI = 1 bit, meaning that causal emergence occurs, again because the I D is warped by model choice." (Hoel_2017.pdf, `macro_model_ei_one_bit`)
+  - weaker: "a macro causal model S M can remain the same even as the underlying microscale drops off to an infinitesimal EI." (Hoel_2017.pdf, `macro_model_remains_informative`)
+  - states: "Correspondingly, the macroscale causal model (with its associated I D and E D ) with EI max is the one that most fully uses the causal capacity of the system." (Hoel_2017.pdf, `macroscale_model_maximizes_causal_capacity_use`)
+  - weaker: "In this case, spatiotemporal causal emergence [CE(S) = 2.92 bits] is due to an increase in determinism that far outweighs a slight increase in degeneracy and the decrease in size." (Hoel_et_al_2013.pdf, `causal_emergence_due_to_determinism`)
+  - states: "Thus, although the macro level supervenes upon the micro, it can supersede it causally, leading to genuine causal emergence-the gain in EI when moving from a micro to a macro level of analysis." (Hoel_et_al_2013.pdf, `causal_emergence_gain_in_ei`)
+  - weaker: "However, causal emergence implies that the macro level with highest EI is the one that is optimal to characterize, predict, and retrodict the behavior of the system-the one that "carves nature at its joints" (26) ." (Hoel_et_al_2013.pdf, `causal_emergence_optimal_macro_level`)
+  - weaker: "Genuine causal emergence can then be said to occur whenever there is a gain in EI (CE > 0) at the optimal macro level." (Hoel_et_al_2013.pdf, `causal_emergence_when_ei_gain_at_optimal_macro_level`)
+  - states: "The main result obtained in the simulations is that coarse graining, both in space and in time, can yield a higher value of EI." (Hoel_et_al_2013.pdf, `coarse_graining_yields_higher_ei`)
+  - weaker: "EI can actually be maximal at a macro level, depending on the system's architecture." (Hoel_et_al_2013.pdf, `ei_can_be_maximal_at_macro_level`)
+  - weaker: "causal interactions can peak at a macro rather than at a micro spatiotemporal scale." (Hoel_et_al_2013.pdf, `ei_can_peak_at_macro_scale`)
+  - states: "By measuring EI at micro and macro levels in simple systems whose micro mechanisms are fixed, we show that for certain causal architectures EI can peak at a macro level in space and/or time." (Hoel_et_al_2013.pdf, `ei_peaks_at_macro_level`)
+  - weaker: "EI can nevertheless peak at a macro spatiotemporal scale." (Hoel_et_al_2013.pdf, `ei_peaks_at_macro_scale`)
+  - weaker: "ultimately allowing the supervening macro EI to exceed the micro EI." (Hoel_et_al_2013.pdf, `macro_ei_can_exceed_micro_ei`)
+  - weaker: "Examples with simulated systems demonstrate that, after coarse graining the micro mechanisms in both space and time, EI can be higher at a macro level than at a micro level." (Hoel_et_al_2013.pdf, `simulated_examples_show_higher_macro_ei`)
+- **claim_2** (claim), `supported`: In simple systems whose micro mechanisms are fixed, causal emergence occurs when the coarse-grained macro mechanisms are more deterministic and/or less degenerate than the micro mechanisms, enough to outweigh the smaller macro state space.
+  - weaker: "the expected determinism and degeneracy of I D contribute equally to eff, which is how effective I D is at transforming interventions into unique effects: e f f ectiveness = [determinism]degeneracy." (Hoel_2017.pdf, `determinism_and_degeneracy_contribute_to_effectiveness`)
+  - weaker: "the expected determinism and degeneracy of ID contribute equally to eff, which is how effective ID is at transforming interventions into unique effects: = -. (5)" (Hoel_2017.pdf, `determinism_and_degeneracy_contribute_to_effectiveness`)
+  - weaker: "causal models that represent systems at higher scales can have increased eff, in fact, so much so that it outweighs the decrease in H(I D ) [3] ." (Hoel_2017.pdf, `higher_scale_models_can_have_increased_effectiveness`)
+  - weaker: "while H(I D ) is necessarily decreasing at the macroscale, the conditional entropy H(I D |E D ) may be decreasing to a greater degree, making the total mutual information higher." (Hoel_2017.pdf, `macro_beats_micro_via_mutual_information`)
+  - weaker: "Since the ratio of eff can increase to a greater degree than the accompanying decrease in the ratio of size, the macro can beat the micro." (Hoel_2017.pdf, `macro_beats_micro_when_eff_gain_exceeds_size_loss`)
+  - weaker: "While all macro causal models inherently have a smaller size, there may be an increase in eff." (Hoel_2017.pdf, `macro_can_gain_effectiveness`)
+  - weaker: "In this case, spatiotemporal causal emergence [CE(S) = 2.92 bits] is due to an increase in determinism that far outweighs a slight increase in degeneracy and the decrease in size." (Hoel_et_al_2013.pdf, `causal_emergence_due_to_determinism`)
+  - weaker: "Causal emergence may arise not only from macro gains in determinism (as above), but also from reducing degeneracy." (Hoel_et_al_2013.pdf, `causal_emergence_from_determinism_or_degeneracy`)
+  - weaker: "Thus, although the macro level supervenes upon the micro, it can supersede it causally, leading to genuine causal emergence-the gain in EI when moving from a micro to a macro level of analysis." (Hoel_et_al_2013.pdf, `causal_emergence_gain_in_ei`)
+  - weaker: "Genuine causal emergence can then be said to occur whenever there is a gain in EI (CE > 0) at the optimal macro level." (Hoel_et_al_2013.pdf, `causal_emergence_when_ei_gain_at_optimal_macro_level`)
+  - weaker: "The main result obtained in the simulations is that coarse graining, both in space and in time, can yield a higher value of EI." (Hoel_et_al_2013.pdf, `coarse_graining_yields_higher_ei`)
+  - weaker: "greater effectiveness stems from macro mechanisms constructed from their constituting micro mechanisms in such a way that, at the macro level, determinism is increased and/or degeneracy is decreased." (Hoel_et_al_2013.pdf, `macro_effectiveness_from_determinism_or_less_degeneracy`)
+  - weaker: "Both macro and micro are deterministic, but by eliminating degeneracy ΔI Eff = 1.79 bits > -ΔI Size = 1.22 bits." (Hoel_et_al_2013.pdf, `macro_eliminates_degeneracy`)
+  - states: "This happens when coarse-grained macro mechanisms are more effective (more deterministic and/or less degenerate) than the underlying micro mechanisms, to an extent that overcomes the smaller state space." (Hoel_et_al_2013.pdf, `macro_mechanisms_more_effective`)
+  - weaker: "A positive ΔI Eff can thus be due to the macro reducing the degeneracy of the micro level, increasing the determinism of the micro level, or both." (Hoel_et_al_2013.pdf, `positive_delta_i_eff_mechanism`)
+  - weaker: "Examples with simulated systems demonstrate that, after coarse graining the micro mechanisms in both space and time, EI can be higher at a macro level than at a micro level." (Hoel_et_al_2013.pdf, `simulated_examples_show_higher_macro_ei`)
+- **claim_3** (claim), `supported`: In a modified FitzHugh-Nagumo model of a cardiac system with spiral waves, analyzed at multiple scales by a renormalization group, transfer entropy quantified upward and downward inter-scale information flow, a surrogate for downward causation.
+  - weaker: "First, we evaluated the downward causation from macro-to micro-scale behaviors of a cardiac system as inter-scale information flow that can be used as a surrogate for the mechanism that maintains spiral waves." (Ashikaga_James_2017.pdf, `downward_causation_as_inter_scale_information_flow`)
+  - weaker: "This downward causation is quantifiable as inter-scale information flow that can be used as a surrogate for the mechanism that maintains spiral waves." (Ashikaga_James_2017.pdf, `downward_causation_quantifiable_as_inter_scale_information_flow`)
+  - weaker: "We evaluated upward and downward information flow between scales on the 2D lattice [Fig. 1(b) ]." (Ashikaga_James_2017.pdf, `evaluate_upward_and_downward_information_flow`)
+  - weaker: "Using the same data set, we evaluated the validity of downward inter-scale transfer entropy as information flow." (Ashikaga_James_2017.pdf, `evaluated_downward_te_validity`)
+  - weaker: "First, we evaluated whether transfer entropy captures inter-scale information flow without synergistic effects in a representative data set." (Ashikaga_James_2017.pdf, `evaluated_upward_te_without_synergy`)
+  - weaker: "The mean of both upward and downward inter-scale information flow" (Ashikaga_James_2017.pdf, `information_flow_decreases_toward_macro_scale`)
+  - weaker: "in multiple scales by generating a renormalization group from a numerical model of cardiac excitation, and quantified inter-scale information flow between macro-and micro-scale behaviors of the system." (Ashikaga_James_2017.pdf, `quantified_inter_scale_information_flow_method`)
+  - weaker: "This finding indicates that there are no synergistic effects in the system, and thus transfer entropy is an appropriate metric to quantify downward inter-scale information flow from macro-to micro-scale descriptions of the system." (Ashikaga_James_2017.pdf, `te_appropriate_for_downward_flow`)
+  - weaker: "This finding indicates that there are no synergistic effects in the system, and thus transfer entropy is an appropriate metric to quantify upward inter-scale information flow from microscopic to macroscopic descriptions of the system." (Ashikaga_James_2017.pdf, `te_appropriate_metric_upward_flow`)
+  - weaker: "This finding indicates that transfer entropy captures the net information that flows from macro-to micro-scale behaviors of a cardiac system, but not synergistic effects in the system." (Ashikaga_James_2017.pdf, `te_captures_macro_to_micro_information`)
+  - weaker: "In this study, we demonstrate that transfer entropy and intrinsic transfer entropy between scales are identical, therefore, there are no synergistic effects in the system, which indicates that transfer entropy captures direct information transfer alone." (Ashikaga_James_2017.pdf, `te_equals_ite_between_scales`)
+  - weaker: "Because transfer entropy in this system does not include synergistic effects, it is reasonable to interpret transfer entropy as information flow." (Ashikaga_James_2017.pdf, `te_reasonable_as_information_flow`)
+  - weaker: "Therefore, transfer entropy is synonymous with inter-scale information flow in this system and can be used as a surrogate for the downward causation observed clinically." (Ashikaga_James_2017.pdf, `te_surrogate_downward_causation`)
+  - states: "We found that transfer entropy quantified the upward and downward inter-scale information flow between micro-and macro-scale descriptions of the cardiac system with spiral waves." (Ashikaga_James_2017.pdf, `transfer_entropy_quantified_upward_downward_flow`)
+  - weaker: "Likewise, we defined downward information flow as transfer entropy from a macro-scale component to the corresponding block of 2 × 2 immediately adjacent components on the next micro scale." (Ashikaga_James_2017.pdf, `upward_information_flow_definition`)
+  - weaker: "We defined upward information flow as transfer entropy from a microscale component to the corresponding component on the next macro scale." (Ashikaga_James_2017.pdf, `upward_information_flow_definition`)
+- **claim_3** (claim), `supported`: In a modified FitzHugh-Nagumo model of a cardiac system with spiral waves, analyzed at multiple scales by a renormalization group, inter-scale information flow significantly decreased as the description became more macro-scale.
+  - states: "The mean of both upward and downward inter-scale information flow significantly decreased from micro-to macro-scale descriptions of the system" (Ashikaga_James_2017.pdf, `information_flow_decreases_toward_macro_scale`)
+  - states: "inter-scale information flow significantly decreased as the description of the system became more macro-scale." (Ashikaga_James_2017.pdf, `inter_scale_flow_decreases_macro_scale`)
+  - states: "inter-scale information flow significantly decreased as the description of the system became more macro-scale." (Ashikaga_James_2017.pdf, `inter_scale_flow_decreases_macro_scale`)
+  - weaker: "the mean transfer entropy over the lattice decreased from micro to macro scales" (Ashikaga_James_2017.pdf, `upward_te_regionally_heterogeneous`)
+- **claim_3** (claim), `supported`: In a modified FitzHugh-Nagumo model of a cardiac system with spiral waves, analyzed at multiple scales by a renormalization group, downward information flow was significantly correlated with the number of rotors, but with large scatter.
+  - weaker: "Downward information flow from macro-to micro-scale descriptions of the cardiac system is significantly correlated with the number of rotors, but higher numbers of rotors are not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `downward_flow_correlates_with_rotor_number`)
+  - weaker: "Finally, downward information flow was significantly correlated with the number of rotors, but the higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `downward_flow_correlates_with_rotor_number`)
+  - weaker: "Finally, inter-scale information flow was significantly correlated with the number of rotors, but the scatter was large." (Ashikaga_James_2017.pdf, `flow_correlated_with_rotor_number`)
+  - weaker: "Using a simple model of cardiac system, we found that higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `higher_rotor_numbers_not_necessarily_higher_downward_flow`)
+  - weaker: "This indicates that higher numbers of rotors are significantly associated with higher values of both upward and downward information flow, but the scatter is large." (Ashikaga_James_2017.pdf, `higher_rotors_associated_with_higher_information_flow`)
+  - states: "Between any scales, the number of rotors was significantly correlated with both the mean upward and downward information flow, but the correlation coefficient was relatively small [Fig. 5(c), Table I ]." (Ashikaga_James_2017.pdf, `rotor_count_correlated_with_information_flow`)
+  - weaker: "In addition, higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+  - weaker: "For example, between scales 1 and 2, the correlation coefficient of the mean upward and downward information flow was 0.2690 and 0.2464, respectively." (Ashikaga_James_2017.pdf, `scale_1_2_correlation_coefficients`)
+- **claim_3** (claim), `supported`: At micro scales in a modified FitzHugh-Nagumo model of a cardiac system with spiral waves, analyzed at multiple scales by a renormalization group, more rotors were associated with higher downward information flow.
+  - weaker: "As the scale becomes more macro, the correlation coefficient of the mean upward and downward information flow decreased further, and became negative between scales 4 and 5." (Ashikaga_James_2017.pdf, `correlation_decreases_at_macro_scales`)
+  - weaker: "higher numbers of rotors are significantly associated with higher values of both upward and downward information flow" (Ashikaga_James_2017.pdf, `higher_rotors_associated_with_higher_information_flow`)
+  - states: "At micro scales, higher numbers of rotors were associated with higher downward information flow." (Ashikaga_James_2017.pdf, `micro_scale_rotors_higher_downward_flow`)
+  - weaker: "the number of rotors was significantly correlated with both the mean upward and downward information flow" (Ashikaga_James_2017.pdf, `rotor_count_correlated_with_information_flow`)
+  - states: "For example, between scales 1 and 2, the correlation coefficient of the mean upward and downward information flow was 0.2690 and 0.2464, respectively." (Ashikaga_James_2017.pdf, `scale_1_2_correlation_coefficients`)
+- **claim_3** (claim), `supported`: At more macro scales in a modified FitzHugh-Nagumo model of a cardiac system with spiral waves, analyzed at multiple scales by a renormalization group, more rotors were associated with lower downward information flow.
+  - states: "As the scale becomes more macro, the correlation coefficient of the mean upward and downward information flow decreased further, and became negative between scales 4 and 5." (Ashikaga_James_2017.pdf, `correlation_decreases_at_macro_scales`)
+  - weaker: "Downward information flow from macro-to micro-scale descriptions of the cardiac system is significantly correlated with the number of rotors, but higher numbers of rotors are not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `downward_flow_correlates_with_rotor_number`)
+  - weaker: "Finally, downward information flow was significantly correlated with the number of rotors, but the higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `downward_flow_correlates_with_rotor_number`)
+  - weaker: "Using a simple model of cardiac system, we found that higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `higher_rotor_numbers_not_necessarily_higher_downward_flow`)
+  - states: "As the system description became more macro-scale, higher numbers of rotors were associated with lower downward information flow." (Ashikaga_James_2017.pdf, `macro_scale_rotors_lower_downward_flow`)
+  - weaker: "rotors are significantly associated with lower values of both upward and downward information flow." (Ashikaga_James_2017.pdf, `rotors_lower_information_flow_scale_4_5`)
+  - weaker: "In addition, higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+- **claim_4** (claim), `supported`: A system has a causal capacity analogous to Shannon's channel capacity.
+  - weaker: "macroscales are error-correcting codes, and that many systems have a causal capacity that exceeds their microscale representations." (Hoel_2017.pdf, `causal_capacity_exceeds_microscale`)
+  - weaker: "The causal model that uses the full causal capacity of a system has an associated I D , which achieves its success in the same manner as the input distribution that uses the full channel capacity: by sending only a subset of the possible messages during channel usage." (Hoel_2017.pdf, `causal_model_full_capacity_uses_subset_messages`)
+  - states: "systems have a particular causal capacity that resembles an information channel's capacity" (Hoel_2017.pdf, `different_scales_use_capacity_differently`)
+  - weaker: "greater usage of the system's innate causal capacity" (Hoel_2017.pdf, `higher_scale_models_greater_usage_causal_capacity`)
+  - weaker: "using more of the available causal capacity." (Hoel_2017.pdf, `macroscale_as_code_removes_uncertainty`)
+  - weaker: "use the full causal capacity." (Hoel_2017.pdf, `macroscale_descriptions_use_full_causal_capacity`)
+  - weaker: "uses the causal capacity of the system." (Hoel_2017.pdf, `macroscale_model_maximizes_causal_capacity_use`)
+  - weaker: "via the same mathematical principles of how error-correcting codes take advantage of an information channel's capacity." (Hoel_2017.pdf, `macroscales_can_be_coarse_grains_or_black_boxed_models`)
+  - states: "the closer the causal capacity approximates the channel capacity." (Hoel_2017.pdf, `more_model_choice_closer_to_channel_capacity`)
+  - weaker: "uses the full causal capacity of the system" (Hoel_2017.pdf, `only_macroscale_modeling_uses_full_causal_capacity`)
+- **claim_4** (claim), `supported`: For some systems, only macroscale descriptions (coarse-grainings or models that leave variables exogenous) use a system's causal capacity fully, in the same way error-correcting codes exploit a noisy channel.
+  - weaker: "macroscales are error-correcting codes, and that many systems have a causal capacity that exceeds their microscale representations." (Hoel_2017.pdf, `causal_capacity_exceeds_microscale`)
+  - weaker: "The causal model that uses the full causal capacity of a system has an associated I D , which achieves its success in the same manner as the input distribution that uses the full channel capacity: by sending only a subset of the possible messages during channel usage." (Hoel_2017.pdf, `causal_model_full_capacity_uses_subset_messages`)
+  - weaker: "different scales the system (where each scale is represented as a causal model with some associated set of interventions) take advantage of to differing degrees." (Hoel_2017.pdf, `different_scales_use_capacity_differently`)
+  - weaker: "greater usage of the system's innate causal capacity than its microscale representation." (Hoel_2017.pdf, `higher_scale_models_greater_usage_causal_capacity`)
+  - weaker: "the macro beats the micro: while H(I D ) is necessarily decreasing at the macroscale, the conditional entropy H(I D |E D ) may be decreasing to a greater degree, making the total mutual information higher." (Hoel_2017.pdf, `macro_beats_micro_via_mutual_information`)
+  - weaker: "a macro causal model S M can remain the same even as the underlying microscale drops off to an infinitesimal EI." (Hoel_2017.pdf, `macro_model_remains_informative`)
+  - weaker: "A macroscale is a code that removes the uncertainty of causal relationships, thus using more of the available causal capacity." (Hoel_2017.pdf, `macroscale_as_code_removes_uncertainty`)
+  - weaker: "For some systems, only macroscale descriptions use the full causal capacity." (Hoel_2017.pdf, `macroscale_descriptions_use_full_causal_capacity`)
+  - weaker: "the macroscale causal model (with its associated I D and E D ) with EI max is the one that most fully uses the causal capacity of the system." (Hoel_2017.pdf, `macroscale_model_maximizes_causal_capacity_use`)
+  - weaker: "These macroscales can either be coarse-grains, or may leave variables and states out of the model (exogenous, or "black boxed") in various ways, which can improve the efficacy and informativeness via the same mathematical principles of how error-correcting codes take advantage of an information channel's capacity." (Hoel_2017.pdf, `macroscales_can_be_coarse_grains_or_black_boxed_models`)
+  - weaker: "a macroscale description of a system (a map) can be more informative than a fully detailed microscale description of the system (the territory)." (Hoel_2017.pdf, `map_more_informative_than_territory`)
+  - weaker: "the causal structure of some systems cannot be fully captured by even the most detailed microscale description." (Hoel_2017.pdf, `microscale_description_cannot_fully_capture_causal_structure`)
+  - weaker: "the closer the causal capacity approximates the channel capacity." (Hoel_2017.pdf, `more_model_choice_closer_to_channel_capacity`)
+  - states: "for some systems only modeling at a macroscale uses the full causal capacity of the system; it is this way that higher scales can have causal influence above and beyond the microscale." (Hoel_2017.pdf, `only_macroscale_modeling_uses_full_causal_capacity`)
+  - weaker: "the macro S M beats the micro S m and constitutes the optimal causal model of system S." (Hoel_et_al_2013.pdf, `causal_emergence_macro_beats_micro`)
+- **claim_4** (claim), `supported`: For some systems, a macroscale model (the map) can be more causally informative than the full microscale description (the territory).
+  - states: "macroscales are error-correcting codes, and that many systems have a causal capacity that exceeds their microscale representations." (Hoel_2017.pdf, `causal_capacity_exceeds_microscale`)
+  - weaker: "different scales the system (where each scale is represented as a causal model with some associated set of interventions) take advantage of to differing degrees." (Hoel_2017.pdf, `different_scales_use_capacity_differently`)
+  - states: "This can lead to a greater usage of the system's innate causal capacity than its microscale representation." (Hoel_2017.pdf, `higher_scale_models_greater_usage_causal_capacity`)
+  - states: "the macro beats the micro: while H(I D ) is necessarily decreasing at the macroscale, the conditional entropy H(I D |E D ) may be decreasing to a greater degree, making the total mutual information higher." (Hoel_2017.pdf, `macro_beats_micro_via_mutual_information`)
+  - states: "a macro causal model S M can remain the same even as the underlying microscale drops off to an infinitesimal EI." (Hoel_2017.pdf, `macro_model_remains_informative`)
+  - weaker: "A macroscale is a code that removes the uncertainty of causal relationships, thus using more of the available causal capacity." (Hoel_2017.pdf, `macroscale_as_code_removes_uncertainty`)
+  - states: "For some systems, only macroscale descriptions use the full causal capacity." (Hoel_2017.pdf, `macroscale_descriptions_use_full_causal_capacity`)
+  - weaker: "the macroscale causal model (with its associated I D and E D ) with EI max is the one that most fully uses the causal capacity of the system." (Hoel_2017.pdf, `macroscale_model_maximizes_causal_capacity_use`)
+  - weaker: "can improve the efficacy and informativeness" (Hoel_2017.pdf, `macroscales_can_be_coarse_grains_or_black_boxed_models`)
+  - states: "a macroscale description of a system (a map) can be more informative than a fully detailed microscale description of the system (the territory)." (Hoel_2017.pdf, `map_more_informative_than_territory`)
+  - weaker: "the causal structure of some systems cannot be fully captured by even the most detailed microscale description." (Hoel_2017.pdf, `microscale_description_cannot_fully_capture_causal_structure`)
+  - weaker: "higher scales can have causal influence above and beyond the microscale." (Hoel_2017.pdf, `only_macroscale_modeling_uses_full_causal_capacity`)
+  - states: "the macro S M beats the micro S m and constitutes the optimal causal model of system S." (Hoel_et_al_2013.pdf, `causal_emergence_macro_beats_micro`)
+- **claim_5** (claim), `supported`: The BVP model is a two-variable generalization of van der Pol's relaxation oscillator.
+  - states: "Van der Pol's equation for a relaxation oscillator is generalized by the addition of terms to produce a pair of non-linear differential equations with either a stable singular point or a limit cycle. The resulting "BVP model" has two variables of state" (FitzHugh_1961.pdf, `bvp_model_generalization`)
+  - weaker: "The BVP model has only two variables of state instead of the four of the HH model" (FitzHugh_1961.pdf, `bvp_model_has_two_state_variables`)
+  - weaker: "The more general BVP model described below is presented in the same spirit" (FitzHugh_1961.pdf, `bvp_model_represents_wider_class_of_nonlinear_systems`)
+- **claim_5** (claim), `supported`: The BVP model has one variable for excitability.
+  - states: "The resulting "BVP model" has two variables of state, representing excitability and refractoriness" (FitzHugh_1961.pdf, `bvp_model_generalization`)
+- **claim_5** (claim), `supported`: The BVP model has one variable for refractoriness.
+  - states: "The resulting "BVP model" has two variables of state, representing excitability and refractoriness" (FitzHugh_1961.pdf, `bvp_model_generalization`)
+- **claim_5** (claim), `supported`: The BVP model qualitatively reproduces the excitable behavior of the four-variable Hodgkin-Huxley nerve membrane model.
+  - weaker: "The BVP and HH models contain a quasithreshold phenomenon" (FitzHugh_1961.pdf, `bvp_and_hh_contain_quasithreshold_phenomenon`)
+  - weaker: "threshold, refractori- ness, and finite and infinite trains of impulses." (FitzHugh_1961.pdf, `bvp_exhibits_basic_dynamic_interrelationships`)
+  - weaker: "threshold, refractori- ness, and finite and infinite trains of impulses." (FitzHugh_1961.pdf, `bvp_exhibits_basic_dynamic_interrelationships`)
+  - weaker: "the BVP model can be taken as a representative of a still wider class of non-linear excitable-oscillatory systems which show threshold and refractory properties as well as oscillations or infinite trains of responses." (FitzHugh_1961.pdf, `bvp_model_represents_excitable_oscillatory_systems`)
+  - weaker: "The more general BVP model described below is presented in the same spirit to represent a wider class of non-linear systems which can show a stable state and threshold phenomena as well as stable oscillations." (FitzHugh_1961.pdf, `bvp_model_represents_wider_class_of_nonlinear_systems`)
+  - states: "This BVP model serves as a simple representative of a class of excitable-oscillatory systems including the Hodgkin-Huxley (HH) model of the squid giant axon." (FitzHugh_1961.pdf, `bvp_represents_excitable_oscillatory_systems`)
+  - weaker: "The qualitative similarity of Figs. 1 and 7 suggests that, with the reservation expressed just above, the HH model can be considered as belonging to the same general class of excitable-oscillatory systems as the BVP model." (FitzHugh_1961.pdf, `hh_belongs_excitable_oscillatory_class`)
+  - weaker: "Figs. 8 to 10 show the effects of various steps and pulses of current; they corre- spond to Figs. 3 to 5 for the BVP model." (FitzHugh_1961.pdf, `hh_current_steps_pulses_correspond_bvp`)
+  - weaker: "A similar physiological state diagram can also be derived mathematically from the HH model and relates the latter to the same class of excitable-oscillatory systems." (FitzHugh_1961.pdf, `hh_model_has_similar_state_diagram`)
+  - weaker: "A properly chosen projection from the 4-dimensional HH phase space onto a plane produces a similar diagram which shows the underlying relationship between the two models." (FitzHugh_1961.pdf, `hh_projection_similar_diagram`)
+  - weaker: "These systems have phase planes which qualitatively resemble that of the BVP model." (FitzHugh_1961.pdf, `systems_phase_planes_resemble_bvp`)
+- **claim_5** (claim), `supported`: The BVP model qualitatively reproduces the oscillatory behavior of the four-variable Hodgkin-Huxley nerve membrane model.
+  - weaker: "finite and infinite trains of impulses." (FitzHugh_1961.pdf, `bvp_exhibits_basic_dynamic_interrelationships`)
+  - weaker: "finite and infinite trains of impulses." (FitzHugh_1961.pdf, `bvp_exhibits_basic_dynamic_interrelationships`)
+  - weaker: "the BVP model can be taken as a representative of a still wider class of non-linear excitable-oscillatory systems which show threshold and refractory properties as well as oscillations or infinite trains of responses." (FitzHugh_1961.pdf, `bvp_model_represents_excitable_oscillatory_systems`)
+  - weaker: "The more general BVP model described below is presented in the same spirit to represent a wider class of non-linear systems which can show a stable state and threshold phenomena as well as stable oscillations." (FitzHugh_1961.pdf, `bvp_model_represents_wider_class_of_nonlinear_systems`)
+  - states: "This BVP model serves as a simple representative of a class of excitable-oscillatory systems including the Hodgkin-Huxley (HH) model of the squid giant axon." (FitzHugh_1961.pdf, `bvp_represents_excitable_oscillatory_systems`)
+  - weaker: "The qualitative similarity of Figs. 1 and 7 suggests that, with the reservation expressed just above, the HH model can be considered as belonging to the same general class of excitable-oscillatory systems as the BVP model." (FitzHugh_1961.pdf, `hh_belongs_excitable_oscillatory_class`)
+  - weaker: "A similar physiological state diagram can also be derived mathematically from the HH model and relates the latter to the same class of excitable-oscillatory systems." (FitzHugh_1961.pdf, `hh_model_has_similar_state_diagram`)
+  - weaker: "A properly chosen projection from the 4-dimensional HH phase space onto a plane produces a similar diagram which shows the underlying relationship between the two models." (FitzHugh_1961.pdf, `hh_projection_similar_diagram`)
+  - weaker: "Impulse trains occur in the BVP and HH models for a range of constant applied currents which make the singular point representing the resting state unstable." (FitzHugh_1961.pdf, `impulse_trains_in_bvp_and_hh`)
+  - weaker: "These systems have phase planes which qualitatively resemble that of the BVP model." (FitzHugh_1961.pdf, `systems_phase_planes_resemble_bvp`)
+- **rel_4** (relationship), `supported`: healthy ventricular myocardium behaves electrically like continuous excitable medium
+  - weaker: "If the material is continuous and sufficiently excitable (low threshold, abrupt large response), these pulses of excitation propagate without attenuation (e.g., the action potential in cardiac muscle)." (Winfree_1990.pdf, `cardiac_muscle_action_potential_example`)
+  - states: "healthy ventricular myocardium, exposed by electrical stimulation and high-resolution mapping, is that, despite its gross nonuniformities and structural discontinuities on the submillimeter scale, it behaves electrically so much like a continuous uniformly anisotropic excitable medium." (Winfree_1990.pdf, `healthy_myocardium_continuous_excitable_medium`)
+  - weaker: "According to this analogy of myocardium to generic excitable media, vortex reentry must result from any stimulus that arranges the state-space image of a large enough piece of continuous uniformly anisotropic medium so as to stretch across this excitation-recovery cycle." (Winfree_1990.pdf, `myocardium_as_continuous_uniformly_anisotropic_excitable_medium`)
+  - weaker: "myocardium behaves in many respects like generic excitable media" (Winfree_1990.pdf, `myocardium_like_excitable_media`)
+  - weaker: "Both simple and complexly realistic numerical models of ventricular myocardial membrane support vortex reentry" (Winfree_1990.pdf, `ventricular_membrane_models_support_vortex_reentry`)
+  - weaker: "a similar vortex is shown to be implicit in a more complex electrophysiological conduction equation fitted specifically to ventricular myocardium." (Winfree_1990.pdf, `ventricular_model_shows_similar_vortex`)
+- **rel_5** (mechanism step), `supported`: rotors are organized around phase singularity
+  - weaker: "We defined the rotor of the spiral wave as a phase singularity" (Ashikaga_James_2017.pdf, `rotor_as_phase_singularity`)
+  - states: "Such a point lies at the center of any vortex." (Winfree_1990.pdf, `phase_singularity_center_of_vortex`)
+  - states: "The pivot about which a vortex rotates is a phase singularity in the rhythmic pattern of timing around it.4" (Winfree_1990.pdf, `vortex_pivot_is_phase_singularity`)
+- **rel_6** (relationship), `supported`: phase singularity corresponds to the onset of fibrillation onset
+  - weaker: "induction of persistent vortices that apparently catalyze the development of fibrillation" (Winfree_1990.pdf, `persistent_vortices_catalyze_fibrillation_development`)
+  - states: "Creation of 2-dimensional or 3-dimensional phase singularities and their surrounding vortices corresponds to triggering the onset of fibrillation" (Winfree_1990.pdf, `phase_singularity_creation_onset_fibrillation`)
+- **rel_7** (relationship), `supported`: phase singularity corresponds to defibrillation
+  - states: "Creation of 2-dimensional or 3-dimensional phase singularities and their surrounding vortices corresponds to triggering the onset of fibrillation, and annihilation (without a t the same time recreating others) corresponds to defibrillation." (Winfree_1990.pdf, `phase_singularity_annihilation_defibrillation`)
+- **rel_9** (relationship), `supported`: reentrant tachycardias degenerate into ventricular fibrillation
+  - weaker: "reentrant tachycardia may deteriorate to fibrillation" (Winfree_1990.pdf, `greater_phase_singularity_profusion_speeds_fibrillation`)
+  - states: "reentrant tachycardias that degenerate into ventricular fibrillation" (Winfree_1990.pdf, `reentrant_tachycardias_degenerate_into_vf`)
+  - weaker: "ventricular tachycardia is lethal in itself and fibrillation usually follows promptly anyway" (Winfree_1990.pdf, `ventricular_tachycardia_precedes_fibrillation`)
+  - weaker: "ventricular fibrillation commonly ensues promptly after such a situation arises" (Winfree_1990.pdf, `vf_ensues_after_vortex_situation`)
+- **rel_10** (relationship), `supported`: macro level can maximize effective information
+  - states: "However, the maximal possible EI, EI max , is still at the same macroscale (EI(S M ) = 1 bit > EI(S m ) = 0.81 bits)." (Hoel_2017.pdf, `ei_max_at_same_macroscale`)
+  - weaker: "Therefore we can directly state how the macro beats the micro: while H(I D ) is necessarily decreasing at the macroscale, the conditional entropy H(I D |E D ) may be decreasing to a greater degree, making the total mutual information higher." (Hoel_2017.pdf, `macro_beats_micro_via_mutual_information`)
+  - states: "For such a system EI max (S M ) = 1 bit, no matter how large the size of the system is (from a mapping M of n z into macrostate 1 and all remaining n -1 states into macrostate 2)." (Hoel_2017.pdf, `macro_ei_one_bit`)
+  - weaker: "That is, a macro causal model S M can remain the same even as the underlying microscale drops off to an infinitesimal EI." (Hoel_2017.pdf, `macro_model_remains_informative`)
+  - weaker: "Correspondingly, the macroscale causal model (with its associated I D and E D ) with EI max is the one that most fully uses the causal capacity of the system." (Hoel_2017.pdf, `macroscale_model_maximizes_causal_capacity_use`)
+  - weaker: "The main result obtained in the simulations is that coarse graining, both in space and in time, can yield a higher value of EI." (Hoel_et_al_2013.pdf, `coarse_graining_yields_higher_ei`)
+  - states: "However, causal analysis also demonstrates that EI can actually be maximal at a macro level, depending on the system's architecture." (Hoel_et_al_2013.pdf, `ei_can_be_maximal_at_macro_level`)
+  - states: "By measuring EI at micro and macro levels in simple systems whose micro mechanisms are fixed, we show that for certain causal architectures EI can peak at a macro level in space and/or time." (Hoel_et_al_2013.pdf, `ei_peaks_at_macro_level`)
+  - states: "Although in the example systems the macro mechanisms are completely specified by their underlying micro mechanisms, EI can nevertheless peak at a macro spatiotemporal scale." (Hoel_et_al_2013.pdf, `ei_peaks_at_macro_scale`)
+  - weaker: "The modified distribution of micro perturbations yielding a uniform distribution of macro perturbations makes EI sensitive to the causal structure at each level, ultimately allowing the supervening macro EI to exceed the micro EI." (Hoel_et_al_2013.pdf, `macro_ei_can_exceed_micro_ei`)
+  - weaker: "after coarse graining the micro mechanisms in both space and time, EI can be higher at a macro level than at a micro level" (Hoel_et_al_2013.pdf, `simulated_examples_show_higher_macro_ei`)
+- **rel_11** (relationship), `supported`: effective information indicates causal emergence
+  - weaker: "EI = 1 bit, meaning that causal emergence occurs" (Hoel_2017.pdf, `macro_model_ei_one_bit`)
+  - weaker: "This approach leads to a straightforward way of quantifying causal emergence as the supersedence of a macro causal model over a micro one." (Hoel_et_al_2013.pdf, `causal_emergence_as_macro_supersedence`)
+  - states: "genuine causal emergence-the gain in EI when moving from a micro to a macro level of analysis." (Hoel_et_al_2013.pdf, `causal_emergence_gain_in_ei`)
+  - weaker: "causal emergence implies that the macro level with highest EI is the one that is optimal to characterize, predict, and retrodict the behavior of the system" (Hoel_et_al_2013.pdf, `causal_emergence_optimal_macro_level`)
+  - states: "Genuine causal emergence can then be said to occur whenever there is a gain in EI (CE > 0) at the optimal macro level." (Hoel_et_al_2013.pdf, `causal_emergence_when_ei_gain_at_optimal_macro_level`)
+  - weaker: "By comparing EI at different levels, we show that, depending on how a system is organized, causal interactions can peak at a macro rather than at a micro spatiotemporal scale." (Hoel_et_al_2013.pdf, `ei_can_peak_at_macro_scale`)
+  - weaker: "By measuring EI at micro and macro levels in simple systems whose micro mechanisms are fixed, we show that for certain causal architectures EI can peak at a macro level in space and/or time." (Hoel_et_al_2013.pdf, `ei_peaks_at_macro_level`)
+  - weaker: "Although in the example systems the macro mechanisms are completely specified by their underlying micro mechanisms, EI can nevertheless peak at a macro spatiotemporal scale." (Hoel_et_al_2013.pdf, `ei_peaks_at_macro_scale`)
+  - weaker: "ultimately allowing the supervening macro EI to exceed the micro EI." (Hoel_et_al_2013.pdf, `macro_ei_can_exceed_micro_ei`)
+  - states: "if EI(S) is maximal for a macro-level S M rather than the micro-level S m , then CE > 0 and causal emergence occurs." (Hoel_et_al_2013.pdf, `macro_level_maximal_ei_implies_causal_emergence`)
+- **rel_13** (relationship), `supported`: macroscale descriptions can fully use causal capacity
+  - weaker: "macroscales are error-correcting codes, and that many systems have a causal capacity that exceeds their microscale representations." (Hoel_2017.pdf, `causal_capacity_exceeds_microscale`)
+  - weaker: "The causal model that uses the full causal capacity of a system has an associated I D" (Hoel_2017.pdf, `causal_model_full_capacity_uses_subset_messages`)
+  - weaker: "This can lead to a greater usage of the system's innate causal capacity than its microscale representation." (Hoel_2017.pdf, `higher_scale_models_greater_usage_causal_capacity`)
+  - states: "For some systems, only macroscale descriptions use the full causal capacity." (Hoel_2017.pdf, `macroscale_descriptions_use_full_causal_capacity`)
+  - weaker: "Correspondingly, the macroscale causal model (with its associated I D and E D ) with EI max is the one that most fully uses the causal capacity of the system." (Hoel_2017.pdf, `macroscale_model_maximizes_causal_capacity_use`)
+  - weaker: "These macroscales can either be coarse-grains, or may leave variables and states out of the model (exogenous, or "black boxed") in various ways, which can improve the efficacy and informativeness via the same mathematical principles of how error-correcting codes take advantage of an information channel's capacity." (Hoel_2017.pdf, `macroscales_can_be_coarse_grains_or_black_boxed_models`)
+  - states: "It does, however, indicate that for some systems only modeling at a macroscale uses the full causal capacity of the system; it is this way that higher scales can have causal influence above and beyond the microscale." (Hoel_2017.pdf, `only_macroscale_modeling_uses_full_causal_capacity`)
+- **rel_14** (relationship), `supported`: macroscale descriptions can be more causally informative than full microscale description
+  - weaker: "macroscales are error-correcting codes, and that many systems have a causal capacity that exceeds their microscale representations." (Hoel_2017.pdf, `causal_capacity_exceeds_microscale`)
+  - weaker: "systems have a particular causal capacity that resembles an information channel's capacity, which different scales the system (where each scale is represented as a causal model with some associated set of interventions) take advantage of to differing degrees." (Hoel_2017.pdf, `different_scales_use_capacity_differently`)
+  - weaker: "This can lead to a greater usage of the system's innate causal capacity than its microscale representation." (Hoel_2017.pdf, `higher_scale_models_greater_usage_causal_capacity`)
+  - states: "the macro beats the micro: while H(I D ) is necessarily decreasing at the macroscale, the conditional entropy H(I D |E D ) may be decreasing to a greater degree, making the total mutual information higher." (Hoel_2017.pdf, `macro_beats_micro_via_mutual_information`)
+  - states: "a macro causal model S M can remain the same even as the underlying microscale drops off to an infinitesimal EI." (Hoel_2017.pdf, `macro_model_remains_informative`)
+  - weaker: "A macroscale is a code that removes the uncertainty of causal relationships, thus using more of the available causal capacity." (Hoel_2017.pdf, `macroscale_as_code_removes_uncertainty`)
+  - weaker: "For some systems, only macroscale descriptions use the full causal capacity." (Hoel_2017.pdf, `macroscale_descriptions_use_full_causal_capacity`)
+  - weaker: "These macroscales can either be coarse-grains, or may leave variables and states out of the model (exogenous, or "black boxed") in various ways, which can improve the efficacy and informativeness via the same mathematical principles of how error-correcting codes take advantage of an information channel's capacity." (Hoel_2017.pdf, `macroscales_improve_efficacy_and_informativeness`)
+  - states: "a macroscale description of a system (a map) can be more informative than a fully detailed microscale description of the system (the territory)." (Hoel_2017.pdf, `map_more_informative_than_territory`)
+  - weaker: "the causal structure of some systems cannot be fully captured by even the most detailed microscale description." (Hoel_2017.pdf, `microscale_description_cannot_fully_capture_causal_structure`)
+  - weaker: "for some systems only modeling at a macroscale uses the full causal capacity of the system; it is this way that higher scales can have causal influence above and beyond the microscale." (Hoel_2017.pdf, `only_macroscale_modeling_uses_full_causal_capacity`)
+  - states: "the macro S M beats the micro S m and constitutes the optimal causal model of system S." (Hoel_et_al_2013.pdf, `causal_emergence_macro_beats_micro`)
+- **rel_14** (mechanism step), `supported`: macroscale descriptions can fully use causal capacity
+  - weaker: "macroscales are error-correcting codes, and that many systems have a causal capacity that exceeds their microscale representations." (Hoel_2017.pdf, `causal_capacity_exceeds_microscale`)
+  - weaker: "systems have a particular causal capacity that resembles an information channel's capacity, which different scales the system (where each scale is represented as a causal model with some associated set of interventions) take advantage of to differing degrees." (Hoel_2017.pdf, `different_scales_use_capacity_differently`)
+  - weaker: "This can lead to a greater usage of the system's innate causal capacity than its microscale representation." (Hoel_2017.pdf, `higher_scale_models_greater_usage_causal_capacity`)
+  - weaker: "the macro beats the micro: while H(I D ) is necessarily decreasing at the macroscale, the conditional entropy H(I D |E D ) may be decreasing to a greater degree, making the total mutual information higher." (Hoel_2017.pdf, `macro_beats_micro_via_mutual_information`)
+  - weaker: "a macro causal model S M can remain the same even as the underlying microscale drops off to an infinitesimal EI." (Hoel_2017.pdf, `macro_model_remains_informative`)
+  - weaker: "A macroscale is a code that removes the uncertainty of causal relationships, thus using more of the available causal capacity." (Hoel_2017.pdf, `macroscale_as_code_removes_uncertainty`)
+  - states: "For some systems, only macroscale descriptions use the full causal capacity." (Hoel_2017.pdf, `macroscale_descriptions_use_full_causal_capacity`)
+  - weaker: "These macroscales can either be coarse-grains, or may leave variables and states out of the model (exogenous, or "black boxed") in various ways, which can improve the efficacy and informativeness via the same mathematical principles of how error-correcting codes take advantage of an information channel's capacity." (Hoel_2017.pdf, `macroscales_improve_efficacy_and_informativeness`)
+  - weaker: "a macroscale description of a system (a map) can be more informative than a fully detailed microscale description of the system (the territory)." (Hoel_2017.pdf, `map_more_informative_than_territory`)
+  - weaker: "the causal structure of some systems cannot be fully captured by even the most detailed microscale description." (Hoel_2017.pdf, `microscale_description_cannot_fully_capture_causal_structure`)
+  - states: "for some systems only modeling at a macroscale uses the full causal capacity of the system" (Hoel_2017.pdf, `only_macroscale_modeling_uses_full_causal_capacity`)
+  - weaker: "the macro S M beats the micro S m and constitutes the optimal causal model of system S." (Hoel_et_al_2013.pdf, `causal_emergence_macro_beats_micro`)
+- **rel_14** (mechanism step), `supported`: macroscale descriptions can be more causally informative than full microscale description
+  - weaker: "macroscales are error-correcting codes, and that many systems have a causal capacity that exceeds their microscale representations." (Hoel_2017.pdf, `causal_capacity_exceeds_microscale`)
+  - weaker: "systems have a particular causal capacity that resembles an information channel's capacity, which different scales the system (where each scale is represented as a causal model with some associated set of interventions) take advantage of to differing degrees." (Hoel_2017.pdf, `different_scales_use_capacity_differently`)
+  - weaker: "This can lead to a greater usage of the system's innate causal capacity than its microscale representation." (Hoel_2017.pdf, `higher_scale_models_greater_usage_causal_capacity`)
+  - states: "the macro beats the micro: while H(I D ) is necessarily decreasing at the macroscale, the conditional entropy H(I D |E D ) may be decreasing to a greater degree, making the total mutual information higher." (Hoel_2017.pdf, `macro_beats_micro_via_mutual_information`)
+  - states: "a macro causal model S M can remain the same even as the underlying microscale drops off to an infinitesimal EI." (Hoel_2017.pdf, `macro_model_remains_informative`)
+  - weaker: "A macroscale is a code that removes the uncertainty of causal relationships, thus using more of the available causal capacity." (Hoel_2017.pdf, `macroscale_as_code_removes_uncertainty`)
+  - weaker: "For some systems, only macroscale descriptions use the full causal capacity." (Hoel_2017.pdf, `macroscale_descriptions_use_full_causal_capacity`)
+  - weaker: "These macroscales can either be coarse-grains, or may leave variables and states out of the model (exogenous, or "black boxed") in various ways, which can improve the efficacy and informativeness via the same mathematical principles of how error-correcting codes take advantage of an information channel's capacity." (Hoel_2017.pdf, `macroscales_improve_efficacy_and_informativeness`)
+  - states: "a macroscale description of a system (a map) can be more informative than a fully detailed microscale description of the system (the territory)." (Hoel_2017.pdf, `map_more_informative_than_territory`)
+  - weaker: "the causal structure of some systems cannot be fully captured by even the most detailed microscale description." (Hoel_2017.pdf, `microscale_description_cannot_fully_capture_causal_structure`)
+  - weaker: "for some systems only modeling at a macroscale uses the full causal capacity of the system; it is this way that higher scales can have causal influence above and beyond the microscale." (Hoel_2017.pdf, `only_macroscale_modeling_uses_full_causal_capacity`)
+  - states: "the macro S M beats the micro S m and constitutes the optimal causal model of system S." (Hoel_et_al_2013.pdf, `causal_emergence_macro_beats_micro`)
+- **rel_15** (relationship), `supported`: transfer entropy quantified upward inter-scale information flow
+  - weaker: "We evaluated upward and downward information flow between scales on the 2D lattice [Fig. 1(b) ]." (Ashikaga_James_2017.pdf, `evaluate_upward_and_downward_information_flow`)
+  - weaker: "First, we evaluated whether transfer entropy captures inter-scale information flow without synergistic effects in a representative data set." (Ashikaga_James_2017.pdf, `evaluated_upward_te_without_synergy`)
+  - states: "This finding indicates that there are no synergistic effects in the system, and thus transfer entropy is an appropriate metric to quantify upward inter-scale information flow from microscopic to macroscopic descriptions of the system." (Ashikaga_James_2017.pdf, `te_appropriate_metric_upward_flow`)
+  - weaker: "In this study, we demonstrate that transfer entropy and intrinsic transfer entropy between scales are identical, therefore, there are no synergistic effects in the system, which indicates that transfer entropy captures direct information transfer alone." (Ashikaga_James_2017.pdf, `te_equals_ite_between_scales`)
+  - weaker: "Importantly, the spatial profile of inter-scale transfer entropy [Fig. 2(b) ] and inter-scale intrinsic transfer entropy [Fig. 2(c) ] was identical." (Ashikaga_James_2017.pdf, `te_intrinsic_te_identical`)
+  - weaker: "Because transfer entropy in this system does not include synergistic effects, it is reasonable to interpret transfer entropy as information flow." (Ashikaga_James_2017.pdf, `te_reasonable_as_information_flow`)
+  - states: "We found that transfer entropy quantified the upward and downward inter-scale information flow between micro-and macro-scale descriptions of the cardiac system with spiral waves." (Ashikaga_James_2017.pdf, `transfer_entropy_quantified_upward_downward_flow`)
+  - states: "We defined upward information flow as transfer entropy from a microscale component to the corresponding component on the next macro scale." (Ashikaga_James_2017.pdf, `upward_information_flow_definition`)
+  - weaker: "Overall, upward inter-scale transfer entropy was regionally heterogeneous, and the mean transfer entropy over the lattice decreased from micro to macro scales (Fig. 2 )." (Ashikaga_James_2017.pdf, `upward_te_regionally_heterogeneous`)
+- **rel_16** (relationship), `supported`: transfer entropy quantified downward inter-scale information flow
+  - weaker: "Using the same data set, we evaluated the validity of downward inter-scale transfer entropy as information flow." (Ashikaga_James_2017.pdf, `evaluated_downward_te_validity`)
+  - states: "This finding indicates that there are no synergistic effects in the system, and thus transfer entropy is an appropriate metric to quantify downward inter-scale information flow from macro-to micro-scale descriptions of the system." (Ashikaga_James_2017.pdf, `te_appropriate_for_downward_flow`)
+  - states: "This finding indicates that transfer entropy captures the net information that flows from macro-to micro-scale behaviors of a cardiac system, but not synergistic effects in the system." (Ashikaga_James_2017.pdf, `te_captures_macro_to_micro_information`)
+  - weaker: "In this study, we demonstrate that transfer entropy and intrinsic transfer entropy between scales are identical, therefore, there are no synergistic effects in the system, which indicates that transfer entropy captures direct information transfer alone." (Ashikaga_James_2017.pdf, `te_equals_ite_between_scales`)
+  - weaker: "First, the spatial profile of transfer entropy and intrinsic transfer entropy was identical." (Ashikaga_James_2017.pdf, `te_intrinsic_te_identical`)
+  - weaker: "Similar to upward inter-scale transfer entropy, the spatial profile of downward inter-scale transfer entropy [Fig. 3(b) ] and downward inter-scale intrinsic transfer entropy [Fig. 3(c) ] was identical." (Ashikaga_James_2017.pdf, `te_intrinsic_te_identical`)
+  - weaker: "Because transfer entropy in this system does not include synergistic effects, it is reasonable to interpret transfer entropy as information flow." (Ashikaga_James_2017.pdf, `te_reasonable_as_information_flow`)
+  - states: "We found that transfer entropy quantified the upward and downward inter-scale information flow between micro-and macro-scale descriptions of the cardiac system with spiral waves." (Ashikaga_James_2017.pdf, `transfer_entropy_quantified_upward_downward_flow`)
+- **rel_18** (relationship), `supported`: multiple scales show downward inter-scale information flow
+  - states: "both upward and downward inter-scale information flow significantly decreased from micro-to macro-scale descriptions of the system" (Ashikaga_James_2017.pdf, `information_flow_decreases_toward_macro_scale`)
+  - weaker: "inter-scale information flow significantly decreased as the description of the system became more macro-scale" (Ashikaga_James_2017.pdf, `inter_scale_flow_decreases_macro_scale`)
+  - weaker: "inter-scale information flow significantly decreased as the description of the system became more macro-scale" (Ashikaga_James_2017.pdf, `inter_scale_flow_decreases_macro_scale`)
+- **rel_19** (relationship), `supported`: number of rotors is significantly correlated with downward inter-scale information flow
+  - states: "Downward information flow from macro-to micro-scale descriptions of the cardiac system is significantly correlated with the number of rotors, but higher numbers of rotors are not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `downward_flow_correlates_with_rotor_number`)
+  - states: "Finally, downward information flow was significantly correlated with the number of rotors, but the higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `downward_flow_correlates_with_rotor_number`)
+  - weaker: "Finally, inter-scale information flow was significantly correlated with the number of rotors, but the scatter was large." (Ashikaga_James_2017.pdf, `flow_correlated_with_rotor_number`)
+  - states: "Between any scales, the number of rotors was significantly correlated with both the mean upward and downward information flow, but the correlation coefficient was relatively small [Fig. 5(c), Table I ]." (Ashikaga_James_2017.pdf, `rotor_count_correlated_with_information_flow`)
+  - weaker: "For example, between scales 1 and 2, the correlation coefficient of the mean upward and downward information flow was 0.2690 and 0.2464, respectively." (Ashikaga_James_2017.pdf, `scale_1_2_correlation_coefficients`)
+- **rel_20** (relationship), `supported`: number of rotors is associated with higher downward inter-scale information flow
+  - weaker: "Downward information flow from macro-to micro-scale descriptions of the cardiac system is significantly correlated with the number of rotors, but higher numbers of rotors are not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `downward_flow_correlates_with_rotor_number`)
+  - weaker: "Finally, downward information flow was significantly correlated with the number of rotors, but the higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `downward_flow_correlates_with_rotor_number`)
+  - weaker: "Finally, inter-scale information flow was significantly correlated with the number of rotors, but the scatter was large." (Ashikaga_James_2017.pdf, `flow_correlated_with_rotor_number`)
+  - weaker: "This indicates that higher numbers of rotors are significantly associated with higher values of both upward and downward information flow, but the scatter is large." (Ashikaga_James_2017.pdf, `higher_rotors_associated_with_higher_information_flow`)
+  - states: "At micro scales, higher numbers of rotors were associated with higher downward information flow." (Ashikaga_James_2017.pdf, `micro_scale_rotors_higher_downward_flow`)
+  - weaker: "Between any scales, the number of rotors was significantly correlated with both the mean upward and downward information flow, but the correlation coefficient was relatively small [Fig. 5(c), Table I ]." (Ashikaga_James_2017.pdf, `rotor_count_correlated_with_information_flow`)
+  - weaker: "For example, between scales 1 and 2, the correlation coefficient of the mean upward and downward information flow was 0.2690 and 0.2464, respectively." (Ashikaga_James_2017.pdf, `scale_1_2_correlation_coefficients`)
+- **rel_21** (relationship), `supported`: number of rotors is associated with lower downward inter-scale information flow
+  - weaker: "the correlation coefficient of the mean upward and downward information flow decreased further, and became negative between scales 4 and 5." (Ashikaga_James_2017.pdf, `correlation_decreases_at_macro_scales`)
+  - weaker: "Downward information flow from macro-to micro-scale descriptions of the cardiac system is significantly correlated with the number of rotors, but higher numbers of rotors are not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `downward_flow_correlates_with_rotor_number`)
+  - weaker: "downward information flow was significantly correlated with the number of rotors, but the higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `downward_flow_correlates_with_rotor_number`)
+  - weaker: "higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `higher_rotor_numbers_not_necessarily_higher_downward_flow`)
+  - states: "As the system description became more macro-scale, higher numbers of rotors were associated with lower downward information flow." (Ashikaga_James_2017.pdf, `macro_scale_rotors_lower_downward_flow`)
+  - weaker: "rotors are significantly associated with lower values of both upward and downward information flow." (Ashikaga_James_2017.pdf, `rotors_lower_information_flow_scale_4_5`)
+  - weaker: "higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+- **rel_22** (relationship), `supported`: BVP model qualitatively reproduces excitable and oscillatory behavior
+  - weaker: "it is meant rather to exhibit as clearly as possible those basic dynamic interrelationships between the variables of state which are responsible for the properties of threshold, refractori- ness, and finite and infinite trains of impulses." (FitzHugh_1961.pdf, `bvp_exhibits_basic_dynamic_interrelationships`)
+  - weaker: "it is meant rather to exhibit as clearly as possible those basic dynamic interrelationships between the variables of state which are responsible for the properties of threshold, refractori- ness, and finite and infinite trains of impulses." (FitzHugh_1961.pdf, `bvp_exhibits_basic_dynamic_interrelationships`)
+  - weaker: "with either a stable singular point or a limit cycle. The resulting "BVP model" has two variables of state, representing excitability and refractoriness, and qualitatively resembles Bonhoeffer's theoretical model for the iron wire model of nerve." (FitzHugh_1961.pdf, `bvp_model_generalization`)
+  - states: "Just as the van der Pol equation represents qualitatively a wide variety of relaxa- tion oscillators, the BVP model can be taken as a representative of a still wider class of non-linear excitable-oscillatory systems which show threshold and refractory properties as well as oscillations or infinite trains of responses." (FitzHugh_1961.pdf, `bvp_model_represents_excitable_oscillatory_systems`)
+  - weaker: "The more general BVP model described below is presented in the same spirit to represent a wider class of non-linear systems which can show a stable state and threshold phenomena as well as stable oscillations." (FitzHugh_1961.pdf, `bvp_model_represents_wider_class_of_nonlinear_systems`)
+  - states: "This BVP model serves as a simple representative of a class of excitable-oscillatory systems including the Hodgkin-Huxley (HH) model of the squid giant axon." (FitzHugh_1961.pdf, `bvp_represents_excitable_oscillatory_systems`)
+  - weaker: "These systems have phase planes which qualitatively resemble that of the BVP model." (FitzHugh_1961.pdf, `systems_phase_planes_resemble_bvp`)
+
+### Openly untested (outside the ratio): 1
+
+- **rel_2** (relationship), `partly`: cardiac system exhibits specific macroscopic scale of peak causation
+  - weaker: "the downward causation from macro-to micro-scale behaviors of a cardiac system as inter-scale information flow" (Ashikaga_James_2017.pdf, `downward_causation_as_inter_scale_information_flow`)
+  - weaker: "transfer entropy quantified the upward and downward inter-scale information flow between micro-and macro-scale descriptions of the cardiac system with spiral waves." (Ashikaga_James_2017.pdf, `transfer_entropy_quantified_upward_downward_flow`)
+  - weaker: "one can ask at which level of {S} causation reaches a maximum." (Hoel_et_al_2013.pdf, `causation_reaches_maximum_across_coarse_grains`)
+  - weaker: "causal interactions can peak at a macro rather than at a micro spatiotemporal scale." (Hoel_et_al_2013.pdf, `ei_can_peak_at_macro_scale`)
+  - weaker: "assessing at which spatiotemporal grain size the causal interactions within a system reach a maximum." (Hoel_et_al_2013.pdf, `paper_assesses_peak_causal_grain_size`)
+
+### Contradictions inside the hypothesis: 1
+
+- rel_2 and claim_3: If causation, measured by inter-scale information flow, decreases as the description becomes more macro-scale, then causation does not peak at a specific macroscopic scale.
+
+### New relationships, by support
+
+- supported: none
+- partly: rel_2 (cardiac system exhibits specific macroscopic scale of peak causation)
+- unsupported: none
+- unjudged: none
+- openly_untested: rel_2 (cardiac system exhibits specific macroscopic scale of peak causation)
+
+## Version 4
+
+- CAI-support: 0.80 (69 of 86): 51 supported, 18 combined, 0 opposite, 14 partly, 3 not found
+- ICR: 0.96 (22 of 23)
+- Novelty: 0.09 (2 of 23)
+
+### Flagged: a passage states the opposite, or none states it: 3
+
+- **claim_6** (claim), `not_found`: The clinical and modeled preparations differ in mapping.
+  - No cited passage bears on it.
+- **rel_22** (mechanism step), `not_found`: BVP model is related to modified FitzHugh-Nagumo model
+  - No cited passage bears on it.
+- **rel_26** (mechanism step), `not_found`: modified FitzHugh-Nagumo model belongs to BVP model
+  - No cited passage bears on it.
+
+### Statements about the evidence (outside the ratio): 6
+
+- **claim_0** (claim), `partly`: The pattern in the Ashikaga modified FitzHugh-Nagumo cardiac model analyzed by renormalization-group coarse-graining, in which rotor number is not scale-invariantly associated with downward inter-scale transfer-entropy-based information flow and the association is positive at finer scales and negative at coarser scales, does not support a direct negation of rotor maintenance causality across cardiac systems.
+  - weaker: "Using a simple model of cardiac system, we found that higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `higher_rotor_numbers_not_necessarily_higher_downward_flow`)
+  - weaker: "It is possible that our findings may not directly be extrapolated to a more realistic cardiac system with tissue heterogeneity and anisotropy." (Ashikaga_James_2017.pdf, `limited_extrapolation_to_realistic_cardiac_systems`)
+  - weaker: "As the system description became more macro-scale, higher numbers of rotors were associated with lower downward information flow." (Ashikaga_James_2017.pdf, `macro_scale_rotors_lower_downward_flow`)
+  - weaker: "At micro scales, higher numbers of rotors were associated with higher downward information flow." (Ashikaga_James_2017.pdf, `micro_scale_rotors_higher_downward_flow`)
+  - weaker: "Downward information flow from macro-to micro-scale descriptions of the cardiac system is significantly correlated with the number of rotors, but higher numbers of rotors are not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+  - weaker: "In addition, higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+- **claim_0** (claim), `partly`: The pattern in the Ashikaga modified FitzHugh-Nagumo cardiac model analyzed by renormalization-group coarse-graining, in which rotor number is not scale-invariantly associated with downward inter-scale transfer-entropy-based information flow and the association is positive at finer scales and negative at coarser scales, does not support identification of a peak-causation scale.
+  - weaker: "As the system description became more macro-scale, higher numbers of rotors were associated with lower downward information flow." (Ashikaga_James_2017.pdf, `macro_scale_rotors_lower_downward_flow`)
+  - weaker: "At micro scales, higher numbers of rotors were associated with higher downward information flow." (Ashikaga_James_2017.pdf, `micro_scale_rotors_higher_downward_flow`)
+- **claim_3** (claim), `supported`: In the modified FitzHugh-Nagumo model of a cardiac system with spiral waves analyzed at multiple scales by a renormalization group, the authors treated downward inter-scale transfer entropy as an operational surrogate for downward causation.
+  - weaker: "it is reasonable to interpret transfer entropy as information flow." (Ashikaga_James_2017.pdf, `te_reasonable_as_information_flow`)
+  - states: "Therefore, transfer entropy is synonymous with inter-scale information flow in this system and can be used as a surrogate for the downward causation observed clinically." (Ashikaga_James_2017.pdf, `te_surrogate_downward_causation`)
+  - weaker: "transfer entropy quantified the upward and downward inter-scale information flow between micro-and macro-scale descriptions of the cardiac system with spiral waves." (Ashikaga_James_2017.pdf, `transfer_entropy_quantified_upward_downward_flow`)
+- **claim_3** (claim), `combined`: This corpus does not show that transfer entropy establishes causation in the intervention-based sense.
+  - *Why together:* P10 presents transfer entropy as quantifying inter-scale information flow, and P9 says it is a surrogate for downward causation, so together they support an operational information-flow reading rather than showing intervention-based causation. (joins te_surrogate_downward_causation, transfer_entropy_quantified_upward_downward_flow)
+  - weaker: "transfer entropy captures direct information transfer alone." (Ashikaga_James_2017.pdf, `te_equals_ite_between_scales`)
+  - weaker: "it is reasonable to interpret transfer entropy as information flow." (Ashikaga_James_2017.pdf, `te_reasonable_as_information_flow`)
+  - weaker: "Therefore, transfer entropy is synonymous with inter-scale information flow in this system and can be used as a surrogate for the downward causation observed clinically." (Ashikaga_James_2017.pdf, `te_surrogate_downward_causation`)
+  - weaker: "We found that transfer entropy quantified the upward and downward inter-scale information flow between micro-and macro-scale descriptions of the cardiac system with spiral waves." (Ashikaga_James_2017.pdf, `transfer_entropy_quantified_upward_downward_flow`)
+  - weaker: "Despite being interesting and useful metrics, these either fail to accurately measure causation, or are heuristics [8] ." (Hoel_2017.pdf, `metrics_fail_to_measure_causation`)
+- **claim_6** (claim), `combined`: The scale-dependent rotor-information-flow pattern in the Ashikaga model is not a tested explanation of mixed clinical rotor-targeting findings.
+  - *Why together:* P4 links the model finding to conflicting clinical evidence only tentatively ('may account'), and P2 says the findings may not directly be extrapolated to a more realistic cardiac system, so the explanation is presented as speculative rather than as a tested clinical explanation. (joins limited_extrapolation_to_realistic_cardiac_systems, may_explain_conflicting_clinical_evidence)
+  - weaker: "It is possible that our findings may not directly be extrapolated to a more realistic cardiac system with tissue heterogeneity and anisotropy." (Ashikaga_James_2017.pdf, `limited_extrapolation_to_realistic_cardiac_systems`)
+  - weaker: "this finding is consistent with the negative outcomes of recent clinical studies targeting rotors to eliminate AF" (Ashikaga_James_2017.pdf, `may_explain_conflicting_clinical_evidence`)
+  - weaker: "This finding ... may account for the conflicting evidence from clinical studies targeting rotors to eliminate AF." (Ashikaga_James_2017.pdf, `may_explain_conflicting_clinical_evidence`)
+  - weaker: "This finding ... may account for the conflicting evidence from clinical studies targeting rotors to eliminate AF." (Ashikaga_James_2017.pdf, `may_explain_conflicting_clinical_evidence`)
+- **claim_6** (claim), `combined`: The corpus does not directly test the translational link between the scale-dependent rotor-information-flow pattern in the Ashikaga model and mixed clinical rotor-targeting findings.
+  - *Why together:* P4 presents the model-clinical connection only as something that 'may account' for conflicting clinical evidence, while P2 says the findings may not directly be extrapolated to a more realistic cardiac system; together they indicate the link is not directly translationally tested. (joins limited_extrapolation_to_realistic_cardiac_systems, may_explain_conflicting_clinical_evidence)
+  - weaker: "It is possible that our findings may not directly be extrapolated to a more realistic cardiac system with tissue heterogeneity and anisotropy." (Ashikaga_James_2017.pdf, `limited_extrapolation_to_realistic_cardiac_systems`)
+  - weaker: "this finding is consistent with the negative outcomes of recent clinical studies targeting rotors to eliminate AF" (Ashikaga_James_2017.pdf, `may_explain_conflicting_clinical_evidence`)
+  - weaker: "This finding ... may account for the conflicting evidence from clinical studies targeting rotors to eliminate AF." (Ashikaga_James_2017.pdf, `may_explain_conflicting_clinical_evidence`)
+  - weaker: "This finding ... may account for the conflicting evidence from clinical studies targeting rotors to eliminate AF." (Ashikaga_James_2017.pdf, `may_explain_conflicting_clinical_evidence`)
+
+### Combined: no single passage states it, several together do: 18
+
+- **claim_0** (claim), `combined`: In the Ashikaga modified FitzHugh-Nagumo cardiac model analyzed by renormalization-group coarse-graining, the association between rotor number and downward inter-scale transfer-entropy-based information flow is not scale-invariant.
+  - *Why together:* P4 reports a positive association at micro scales, while P3 reports a negative association as the description becomes more macro-scale, so the association changes with scale rather than remaining invariant. (joins macro_scale_rotors_lower_downward_flow, micro_scale_rotors_higher_downward_flow)
+  - weaker: "Using a simple model of cardiac system, we found that higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `higher_rotor_numbers_not_necessarily_higher_downward_flow`)
+  - weaker: "As the system description became more macro-scale, higher numbers of rotors were associated with lower downward information flow." (Ashikaga_James_2017.pdf, `macro_scale_rotors_lower_downward_flow`)
+  - weaker: "At micro scales, higher numbers of rotors were associated with higher downward information flow." (Ashikaga_James_2017.pdf, `micro_scale_rotors_higher_downward_flow`)
+  - weaker: "Downward information flow from macro-to micro-scale descriptions of the cardiac system is significantly correlated with the number of rotors, but higher numbers of rotors are not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+  - weaker: "In addition, higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+- **claim_1** (claim), `combined`: At the spatial scale considered in Winfree's ventricular preparation, healthy ventricular myocardium, treated as a continuous excitable medium, supports phase-singularity-centered rotors.
+  - *Why together:* P5 says healthy ventricular myocardium behaves like a continuous excitable medium, P9 gives the >1 mm scale under discussion, P3 says such media support vortices, and P1 identifies the rotor with a phase singularity. (joins rotor_as_phase_singularity, excitable_media_support_vortices, healthy_myocardium_continuous_excitable_medium, spatial_resolution_exceeding_1mm)
+  - weaker: "the rotor of the spiral wave as a phase singularity" (Ashikaga_James_2017.pdf, `rotor_as_phase_singularity`)
+  - weaker: "Such media are susceptible to a self-sustaining high-frequency periodic mode of activity in the form of freely movable paired vortices in two dimensions or vortex filaments in three dimensions." (Winfree_1990.pdf, `excitable_media_support_vortices`)
+  - weaker: "it behaves electrically so much like a continuous uniformly anisotropic excitable medium." (Winfree_1990.pdf, `healthy_myocardium_continuous_excitable_medium`)
+  - weaker: "at spatial resolution exceeding 1 mm (i.e., ignoring cellular structure)" (Winfree_1990.pdf, `spatial_resolution_exceeding_1mm`)
+- **claim_1** (claim), `combined`: Phase-singularity-centered rotors may underlie reentrant tachycardias that degenerate into ventricular fibrillation.
+  - *Why together:* P10 says vortices may underlie reentrant tachycardias that degenerate into ventricular fibrillation; P8 links those vortices to phase singularities; and P1 identifies the rotor with a phase singularity. (joins vortices_may_underlie_reentrant_tachycardias, phase_singularity_creation_onset_fibrillation, rotor_as_phase_singularity)
+  - weaker: "the rotor of the spiral wave as a phase singularity" (Ashikaga_James_2017.pdf, `rotor_as_phase_singularity`)
+  - weaker: "phase singularities and their surrounding vortices" (Winfree_1990.pdf, `phase_singularity_creation_onset_fibrillation`)
+  - weaker: "Such vortices may underlie common reentrant tachycardias that degenerate into ventricular fibrillation" (Winfree_1990.pdf, `vortices_may_underlie_reentrant_tachycardias`)
+- **claim_2** (claim), `combined`: In simple systems whose micro mechanisms are fixed, causal emergence occurs when coarse-grained macro mechanisms become more deterministic and/or less degenerate than the micro mechanisms enough to offset the smaller macro state space.
+  - *Why together:* P4 gives the general macro-level condition of increased determinism and/or decreased degeneracy, while P1 and P5 show examples where those gains outweigh the decrease in size, with P1 explicitly tying that to causal emergence. (joins causal_emergence_due_to_determinism, macro_effectiveness_from_determinism_or_less_degeneracy, macro_eliminates_degeneracy)
+  - weaker: "In this case, spatiotemporal causal emergence [CE(S) = 2.92 bits] is due to an increase in determinism that far outweighs a slight increase in degeneracy and the decrease in size." (Hoel_et_al_2013.pdf, `causal_emergence_due_to_determinism`)
+  - weaker: "greater effectiveness stems from macro mechanisms constructed from their constituting micro mechanisms in such a way that, at the macro level, determinism is increased and/or degeneracy is decreased." (Hoel_et_al_2013.pdf, `macro_effectiveness_from_determinism_or_less_degeneracy`)
+  - weaker: "Both macro and micro are deterministic, but by eliminating degeneracy ΔI Eff = 1.79 bits > -ΔI Size = 1.22 bits." (Hoel_et_al_2013.pdf, `macro_eliminates_degeneracy`)
+- **claim_5** (claim), `combined`: The BVP/FitzHugh-Nagumo model lineage is a two-variable excitable-oscillatory reduction.
+  - *Why together:* P4 gives a two-variable model with excitable/oscillatory dynamics, P5 makes it a reduction relative to the four-variable HH model, and P6 explicitly places it in the excitable-oscillatory class. (joins bvp_model_generalization, bvp_model_has_two_state_variables, bvp_model_represents_excitable_oscillatory_systems)
+  - weaker: "produce a pair of non-linear differential equations with either a stable singular point or a limit cycle. The resulting "BVP model" has two variables of state, representing excitability and refractoriness" (FitzHugh_1961.pdf, `bvp_model_generalization`)
+  - weaker: "The BVP model has only two variables of state instead of the four of the HH model" (FitzHugh_1961.pdf, `bvp_model_has_two_state_variables`)
+  - weaker: "the BVP model can be taken as a representative of a still wider class of non-linear excitable-oscillatory systems" (FitzHugh_1961.pdf, `bvp_model_represents_excitable_oscillatory_systems`)
+  - weaker: "This approach is, however, not so informative ... where interactions between all four variables are essential." (FitzHugh_1961.pdf, `reduced_systems_less_informative_for_impulse_trains`)
+- **claim_5** (claim), `combined`: The BVP/FitzHugh-Nagumo model lineage qualitatively reproduces key Hodgkin-Huxley behaviors.
+  - *Why together:* P9 says the HH phase space can be projected to a similar diagram showing an underlying relationship, P8 says HH current-step/pulse effects correspond to BVP ones, and P10 gives a shared impulse-train behavior. (joins hh_current_steps_pulses_correspond_bvp, hh_projection_similar_diagram, impulse_trains_in_bvp_and_hh)
+  - weaker: "effects of various steps and pulses of current; they corre- spond to Figs. 3 to 5 for the BVP model" (FitzHugh_1961.pdf, `hh_current_steps_pulses_correspond_bvp`)
+  - weaker: "produces a similar diagram which shows the underlying relationship between the two models" (FitzHugh_1961.pdf, `hh_projection_similar_diagram`)
+  - weaker: "Impulse trains occur in the BVP and HH models for a range of constant applied currents" (FitzHugh_1961.pdf, `impulse_trains_in_bvp_and_hh`)
+  - weaker: "This approach is, however, not so informative in explaining how trains of im- pulses occur in the HH equations, where interactions between all four variables are essential." (FitzHugh_1961.pdf, `reduced_systems_less_informative_for_impulse_trains`)
+- **claim_5** (claim), `combined`: The key Hodgkin-Huxley behaviors that the BVP/FitzHugh-Nagumo model lineage qualitatively reproduces include threshold behavior.
+  - *Why together:* P6 identifies threshold as a characteristic BVP property, while P8 and P9 connect HH current responses and the HH state-diagram structure to the BVP model. (joins bvp_model_represents_excitable_oscillatory_systems, hh_current_steps_pulses_correspond_bvp, hh_projection_similar_diagram)
+  - weaker: "show threshold and refractory properties" (FitzHugh_1961.pdf, `bvp_model_represents_excitable_oscillatory_systems`)
+  - weaker: "effects of various steps and pulses of current; they corre- spond to Figs. 3 to 5 for the BVP model" (FitzHugh_1961.pdf, `hh_current_steps_pulses_correspond_bvp`)
+  - weaker: "produces a similar diagram which shows the underlying relationship between the two models" (FitzHugh_1961.pdf, `hh_projection_similar_diagram`)
+- **claim_5** (claim), `combined`: The key Hodgkin-Huxley behaviors that the BVP/FitzHugh-Nagumo model lineage qualitatively reproduces include refractory behavior.
+  - *Why together:* P4 and P6 identify refractoriness as a core BVP state/property, and P9 says the HH projection yields a similar diagram showing the models' underlying relationship. (joins bvp_model_generalization, bvp_model_represents_excitable_oscillatory_systems, hh_projection_similar_diagram)
+  - weaker: "The resulting "BVP model" has two variables of state, representing excitability and refractoriness" (FitzHugh_1961.pdf, `bvp_model_generalization`)
+  - weaker: "show threshold and refractory properties" (FitzHugh_1961.pdf, `bvp_model_represents_excitable_oscillatory_systems`)
+  - weaker: "produces a similar diagram which shows the underlying relationship between the two models" (FitzHugh_1961.pdf, `hh_projection_similar_diagram`)
+- **claim_5** (claim), `combined`: The key Hodgkin-Huxley behaviors that the BVP/FitzHugh-Nagumo model lineage qualitatively reproduces include resting behavior.
+  - *Why together:* P9 says the two models share a similar diagrammatic organization, and P10 explicitly refers to the resting state in both models. (joins hh_projection_similar_diagram, impulse_trains_in_bvp_and_hh)
+  - weaker: "produces a similar diagram which shows the underlying relationship between the two models" (FitzHugh_1961.pdf, `hh_projection_similar_diagram`)
+  - weaker: "the singular point representing the resting state unstable" (FitzHugh_1961.pdf, `impulse_trains_in_bvp_and_hh`)
+- **claim_5** (claim), `combined`: The qualitative reproduction of key Hodgkin-Huxley behaviors by the BVP/FitzHugh-Nagumo model lineage does not imply quantitative equivalence.
+  - *Why together:* P6 frames the BVP model as qualitative and class-representative rather than exact, and P5 emphasizes its dimensional simplification relative to HH, which argues against quantitative equivalence. (joins bvp_model_has_two_state_variables, bvp_model_represents_excitable_oscillatory_systems)
+  - weaker: "The BVP model has only two variables of state instead of the four of the HH model" (FitzHugh_1961.pdf, `bvp_model_has_two_state_variables`)
+  - weaker: "represents qualitatively a wide variety of relaxa- tion oscillators ... representative of a still wider class of non-linear excitable-oscillatory systems" (FitzHugh_1961.pdf, `bvp_model_represents_excitable_oscillatory_systems`)
+- **claim_5** (claim), `combined`: The modified FitzHugh-Nagumo cardiac model belongs to the reduced excitable-oscillatory lineage of the BVP/FitzHugh-Nagumo model lineage.
+  - *Why together:* P1 identifies the cardiac model as modified FitzHugh-Nagumo; P2 describes it as a simple excitable-media model; P5 and P6 characterize the broader BVP/FitzHugh-Nagumo lineage as reduced/two-variable and excitable-oscillatory. (joins modified_fitzhugh_nagumo_model_used, modified_fitzhugh_nagumo_model_used, bvp_model_has_two_state_variables, bvp_model_represents_excitable_oscillatory_systems)
+  - weaker: "modified Fitzhugh-Nagumo model to represent cardiac action potential" (Ashikaga_James_2017.pdf, `modified_fitzhugh_nagumo_model_used`)
+  - weaker: "a relatively simple model of excitable media" (Ashikaga_James_2017.pdf, `modified_fitzhugh_nagumo_model_used`)
+  - weaker: "only two variables of state instead of the four of the HH model" (FitzHugh_1961.pdf, `bvp_model_has_two_state_variables`)
+  - weaker: "representative of a still wider class of non-linear excitable-oscillatory systems" (FitzHugh_1961.pdf, `bvp_model_represents_excitable_oscillatory_systems`)
+- **claim_5** (claim), `combined`: The modified FitzHugh-Nagumo cardiac model therefore plausibly captures behavior relevant to cardiac spiral-wave modeling.
+  - *Why together:* In the spiral-wave/rotor modeling context, P1 says the authors used a modified FitzHugh-Nagumo model to represent cardiac action potentials, and P2 describes that model as a simple excitable-media model, making its relevance to cardiac spiral-wave behavior plausible. (joins modified_fitzhugh_nagumo_model_used, modified_fitzhugh_nagumo_model_used)
+  - weaker: "modified Fitzhugh-Nagumo model to represent cardiac action potential" (Ashikaga_James_2017.pdf, `modified_fitzhugh_nagumo_model_used`)
+  - weaker: "a relatively simple model of excitable media" (Ashikaga_James_2017.pdf, `modified_fitzhugh_nagumo_model_used`)
+  - weaker: "This phenomenon would therefore be expected to result from any new theoretical model of heart muscle which belonged to the class of models being discussed." (FitzHugh_1961.pdf, `new_heart_muscle_models_expected_break_reexcitation`)
+- **rel_1** (relationship), `combined`: rotors do not act as universal macro-scale mechanism
+  - *Why together:* P4 reports a positive association between rotor number and downward information flow at micro scales, while P3 reports a negative association as the description becomes more macro-scale. Taken together, they show the association changes direction across scales rather than supporting a scale-invariant universal macro-scale role for rotors under this information-flow measure. (joins macro_scale_rotors_lower_downward_flow, micro_scale_rotors_higher_downward_flow)
+  - weaker: "Using a simple model of cardiac system, we found that higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `higher_rotor_numbers_not_necessarily_higher_downward_flow`)
+  - weaker: "As the system description became more macro-scale, higher numbers of rotors were associated with lower downward information flow." (Ashikaga_James_2017.pdf, `macro_scale_rotors_lower_downward_flow`)
+  - weaker: "At micro scales, higher numbers of rotors were associated with higher downward information flow." (Ashikaga_James_2017.pdf, `micro_scale_rotors_higher_downward_flow`)
+  - weaker: "Downward information flow from macro-to micro-scale descriptions of the cardiac system is significantly correlated with the number of rotors, but higher numbers of rotors are not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+  - weaker: "In addition, higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+- **rel_3** (relationship), `combined`: rotors lose causal power to maintain spiral waves
+  - *Why together:* P1 makes downward inter-scale information flow the study's surrogate for the mechanism that maintains spiral waves, and P3 says that at more macro scales higher rotor counts were associated with lower downward information flow. (joins downward_causation_quantifiable_as_inter_scale_information_flow, macro_scale_rotors_lower_downward_flow)
+  - weaker: "This downward causation is quantifiable as inter-scale information flow that can be used as a surrogate for the mechanism that maintains spiral waves." (Ashikaga_James_2017.pdf, `downward_causation_quantifiable_as_inter_scale_information_flow`)
+  - weaker: "higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `higher_rotor_numbers_not_necessarily_higher_downward_flow`)
+  - weaker: "As the system description became more macro-scale, higher numbers of rotors were associated with lower downward information flow." (Ashikaga_James_2017.pdf, `macro_scale_rotors_lower_downward_flow`)
+  - weaker: "rotors are significantly associated with lower values of both upward and downward information flow." (Ashikaga_James_2017.pdf, `rotors_lower_information_flow_scale_4_5`)
+  - weaker: "Downward information flow from macro-to micro-scale descriptions of the cardiac system is significantly correlated with the number of rotors, but higher numbers of rotors are not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+  - weaker: "higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+- **rel_5** (mechanism step), `combined`: continuous excitable medium supports spiral waves
+  - *Why together:* P2 says excitable media support rotating waves, and P6 specifies that one such rotating-wave pattern is spiral-shaped fronts, i.e. spiral waves. (joins excitable_media_support_rotating_waves, spiral_scroll_fronts_radiate_from_rotating_vortex)
+  - weaker: "generic excitable media, which support rotating waves" (Winfree_1990.pdf, `excitable_media_support_rotating_waves`)
+  - weaker: "spiral-shaped (2-dimensional) or scroll-shaped (3-dimensional) fronts radiating away from an all-or-none rotating vortex" (Winfree_1990.pdf, `spiral_scroll_fronts_radiate_from_rotating_vortex`)
+- **rel_6** (mechanism step), `combined`: rotors can trigger fibrillation onset
+  - *Why together:* P1 defines the rotor as a phase singularity, and P4 says creation of phase singularities and their surrounding vortices corresponds to triggering the onset of fibrillation. (joins rotor_as_phase_singularity, phase_singularity_creation_onset_fibrillation)
+  - weaker: "We defined the rotor of the spiral wave as a phase singularity" (Ashikaga_James_2017.pdf, `rotor_as_phase_singularity`)
+  - weaker: "persistent vortices that apparently catalyze the development of fibrillation." (Winfree_1990.pdf, `persistent_vortices_catalyze_fibrillation_development`)
+  - weaker: "Creation of 2-dimensional or 3-dimensional phase singularities and their surrounding vortices corresponds to triggering the onset of fibrillation" (Winfree_1990.pdf, `phase_singularity_creation_onset_fibrillation`)
+- **rel_23** (relationship), `combined`: BVP model qualitatively reproduces behavior of Hodgkin-Huxley model
+  - *Why together:* P1 gives the BVP model's threshold/refractory/oscillatory repertoire, P4 places the HH model in the same excitable-oscillatory class, and P3 and P6 show corresponding current-step/pulse and impulse-train/resting-state behavior, jointly supporting a qualitative match. (joins bvp_model_represents_excitable_oscillatory_systems, hh_current_steps_pulses_correspond_bvp, hh_model_has_similar_state_diagram, impulse_trains_in_bvp_and_hh)
+  - weaker: "the BVP model can be taken as a representative of a still wider class of non-linear excitable-oscillatory systems which show threshold and refractory properties as well as oscillations or infinite trains of responses." (FitzHugh_1961.pdf, `bvp_model_represents_excitable_oscillatory_systems`)
+  - weaker: "Figs. 8 to 10 show the effects of various steps and pulses of current; they corre- spond to Figs. 3 to 5 for the BVP model." (FitzHugh_1961.pdf, `hh_current_steps_pulses_correspond_bvp`)
+  - weaker: "A similar physiological state diagram can also be derived mathematically from the HH model and relates the latter to the same class of excitable-oscillatory systems." (FitzHugh_1961.pdf, `hh_model_has_similar_state_diagram`)
+  - weaker: "A properly chosen projection from the 4-dimensional HH phase space onto a plane produces a similar diagram which shows the underlying relationship between the two models." (FitzHugh_1961.pdf, `hh_projection_similar_diagram`)
+  - weaker: "Impulse trains occur in the BVP and HH models for a range of constant applied currents which make the singular point representing the resting state unstable." (FitzHugh_1961.pdf, `impulse_trains_in_bvp_and_hh`)
+- **rel_23** (mechanism step), `combined`: BVP model qualitatively reproduces excitable and oscillatory behavior
+  - *Why together:* P1 identifies the BVP model as representative of excitable-oscillatory systems, P4 connects the HH model to that same excitable-oscillatory class, and P6 adds shared impulse-train behavior. (joins bvp_model_represents_excitable_oscillatory_systems, hh_model_has_similar_state_diagram, impulse_trains_in_bvp_and_hh)
+  - weaker: "the BVP model can be taken as a representative of a still wider class of non-linear excitable-oscillatory systems which show threshold and refractory properties as well as oscillations or infinite trains of responses." (FitzHugh_1961.pdf, `bvp_model_represents_excitable_oscillatory_systems`)
+  - weaker: "Figs. 8 to 10 show the effects of various steps and pulses of current; they corre- spond to Figs. 3 to 5 for the BVP model." (FitzHugh_1961.pdf, `hh_current_steps_pulses_correspond_bvp`)
+  - weaker: "A similar physiological state diagram can also be derived mathematically from the HH model and relates the latter to the same class of excitable-oscillatory systems." (FitzHugh_1961.pdf, `hh_model_has_similar_state_diagram`)
+  - weaker: "Impulse trains occur in the BVP and HH models for a range of constant applied currents which make the singular point representing the resting state unstable." (FitzHugh_1961.pdf, `impulse_trains_in_bvp_and_hh`)
+
+### Partly: the passages are weaker, narrower or only related: 14
+
+- **claim_0** (claim), `partly`: The pattern in the Ashikaga modified FitzHugh-Nagumo cardiac model analyzed by renormalization-group coarse-graining, in which rotor number is not scale-invariantly associated with downward inter-scale transfer-entropy-based information flow and the association is positive at finer scales and negative at coarser scales, supports only a preparation-specific challenge to a scale-invariant rotor-maintenance signature in that model.
+  - weaker: "Using a simple model of cardiac system, we found that higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `higher_rotor_numbers_not_necessarily_higher_downward_flow`)
+  - weaker: "It is possible that our findings may not directly be extrapolated to a more realistic cardiac system with tissue heterogeneity and anisotropy." (Ashikaga_James_2017.pdf, `limited_extrapolation_to_realistic_cardiac_systems`)
+  - weaker: "As the system description became more macro-scale, higher numbers of rotors were associated with lower downward information flow." (Ashikaga_James_2017.pdf, `macro_scale_rotors_lower_downward_flow`)
+  - weaker: "At micro scales, higher numbers of rotors were associated with higher downward information flow." (Ashikaga_James_2017.pdf, `micro_scale_rotors_higher_downward_flow`)
+  - weaker: "Downward information flow from macro-to micro-scale descriptions of the cardiac system is significantly correlated with the number of rotors, but higher numbers of rotors are not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+  - weaker: "In addition, higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+- **claim_1** (claim), `partly`: Phase singularity creation is not a universal onset requirement for tachycardia or fibrillation dynamics.
+  - weaker: "fibrillation arises in healthy myocardium from initial conditions devoid of the phase singularities that mark the edges of fragmented activation fronts, that is, devoid of vortices." (Winfree_1990.pdf, `fibrillation_arises_without_phase_singularities`)
+  - weaker: "could not be the principal mechanism for induction by single electrical shock during the vulnerable period in healthy tissue if these experiments are correctly interpreted." (Winfree_1990.pdf, `mechanisms_not_principal_in_healthy_tissue`)
+  - weaker: "Creation of 2-dimensional or 3-dimensional phase singularities and their surrounding vortices corresponds to triggering the onset of fibrillation" (Winfree_1990.pdf, `phase_singularity_creation_onset_fibrillation`)
+- **claim_1** (claim), `partly`: Phase singularity annihilation is not a necessity-and-sufficiency law across preparations for defibrillation.
+  - weaker: "defibrillation fails only if at least one area has been left fibrillating." (Winfree_1990.pdf, `defibrillation_fails_if_area_left_fibrillating`)
+  - weaker: "fibrillation arises in healthy myocardium from initial conditions devoid of the phase singularities that mark the edges of fragmented activation fronts, that is, devoid of vortices." (Winfree_1990.pdf, `fibrillation_arises_without_phase_singularities`)
+  - weaker: "annihilation ... corresponds to defibrillation." (Winfree_1990.pdf, `phase_singularity_creation_onset_fibrillation`)
+- **claim_3** (claim), `partly`: In the Ashikaga model, the reported associations between inter-scale information flow and rotor number were modest and scattered.
+  - weaker: "inter-scale information flow was significantly correlated with the number of rotors, but the scatter was large." (Ashikaga_James_2017.pdf, `flow_correlated_with_rotor_number`)
+- **claim_4** (claim), `partly`: For some systems, a macroscale model being more causally informative than the full microscale description is analogous to how an error-correcting code exploits a noisy channel.
+  - weaker: "macroscales are error-correcting codes ... many systems have a causal capacity that exceeds their microscale representations." (Hoel_2017.pdf, `causal_capacity_exceeds_microscale`)
+  - weaker: "For some systems, only macroscale descriptions use the full causal capacity." (Hoel_2017.pdf, `macroscale_descriptions_use_full_causal_capacity`)
+  - weaker: "a macroscale description of a system (a map) can be more informative than a fully detailed microscale description of the system (the territory)." (Hoel_2017.pdf, `map_more_informative_than_territory`)
+  - weaker: "for some systems only modeling at a macroscale uses the full causal capacity of the system; it is this way that higher scales can have causal influence above and beyond the microscale." (Hoel_2017.pdf, `only_macroscale_modeling_uses_full_causal_capacity`)
+- **claim_6** (claim), `partly`: The clinical and modeled preparations differ in tissue type.
+  - weaker: "It is possible that our findings may not directly be extrapolated to a more realistic cardiac system with tissue heterogeneity and anisotropy." (Ashikaga_James_2017.pdf, `limited_extrapolation_to_realistic_cardiac_systems`)
+- **claim_6** (claim), `partly`: The clinical and modeled preparations differ in intervention.
+  - weaker: "this finding is consistent with the negative outcomes of recent clinical studies targeting rotors to eliminate AF" (Ashikaga_James_2017.pdf, `may_explain_conflicting_clinical_evidence`)
+  - weaker: "This finding ... clinical studies targeting rotors to eliminate AF." (Ashikaga_James_2017.pdf, `may_explain_conflicting_clinical_evidence`)
+  - weaker: "This finding ... clinical studies targeting rotors to eliminate AF." (Ashikaga_James_2017.pdf, `may_explain_conflicting_clinical_evidence`)
+- **rel_5** (relationship), `partly`: continuous excitable medium supports rotors
+  - weaker: "Such media are susceptible to a self-sustaining high-frequency periodic mode of activity in the form of freely movable paired vortices in two dimensions or vortex filaments in three dimensions." (Winfree_1990.pdf, `excitable_media_support_vortices`)
+  - weaker: "Pinwheel experiments in any excitable medium result in a stable reentrant vortex unless the medium is too small to accommodate the vortex core." (Winfree_1990.pdf, `pinwheel_experiments_result_in_stable_reentrant_vortex`)
+  - weaker: "There is no question that vortices can be stable in the absence of any obstacle or hole in continuous uniform excitable media of unlimited size." (Winfree_1990.pdf, `vortices_stable_in_continuous_uniform_excitable_media`)
+- **rel_6** (mechanism step), `partly`: phase singularity organizes rotors
+  - weaker: "We defined the rotor of the spiral wave as a phase singularity" (Ashikaga_James_2017.pdf, `rotor_as_phase_singularity`)
+  - weaker: "Such a point lies at the center of any vortex." (Winfree_1990.pdf, `phase_singularity_center_of_vortex`)
+- **rel_7** (mechanism step), `partly`: phase singularity organizes rotors
+  - weaker: "We defined the rotor of the spiral wave as a phase singularity (Winfree, 1987) , where the phase is undefined because all phase values converge." (Ashikaga_James_2017.pdf, `rotor_as_phase_singularity`)
+  - weaker: "phase singularities and their surrounding vortices" (Winfree_1990.pdf, `phase_singularity_annihilation_defibrillation`)
+  - weaker: "Such a point lies at the center of any vortex." (Winfree_1990.pdf, `phase_singularity_center_of_vortex`)
+  - weaker: "The pivot about which a vortex rotates is a phase singularity in the rhythmic pattern of timing around it.4" (Winfree_1990.pdf, `vortex_pivot_is_phase_singularity`)
+- **rel_8** (relationship), `partly`: rotors may underlie reentrant tachycardias
+  - weaker: "reentrant tachycardias may consist of vortex filaments" (Winfree_1990.pdf, `reentrant_tachycardias_may_consist_of_vortex_filaments`)
+  - weaker: "Such vortices may underlie common reentrant tachycardias that degenerate into ventricular fibrillation" (Winfree_1990.pdf, `vortices_may_underlie_reentrant_tachycardias`)
+- **rel_14** (mechanism step), `partly`: macroscale descriptions use effective information
+  - weaker: "For the macro level, EI(S M ) = 1.55 bits, higher than EI(S m ) = 1.15 bits." (Hoel_et_al_2013.pdf, `macro_level_effective_information`)
+- **rel_22** (mechanism step), `partly`: modified FitzHugh-Nagumo model captures excitable and oscillatory behavior
+  - weaker: "a modified Fitzhugh-Nagumo model, which is a relatively simple model of excitable media" (Ashikaga_James_2017.pdf, `modified_fitzhugh_nagumo_model_used`)
+- **rel_26** (relationship), `partly`: modified FitzHugh-Nagumo model captures excitable and oscillatory behavior
+  - weaker: "a relatively simple model of excitable media" (Ashikaga_James_2017.pdf, `modified_fitzhugh_nagumo_model_used`)
+
+### Supported: a passage states it: 51
+
+- **claim_0** (claim), `supported`: In the Ashikaga modified FitzHugh-Nagumo cardiac model analyzed by renormalization-group coarse-graining, the association between rotor number and downward inter-scale transfer-entropy-based information flow is positive at finer scales.
+  - states: "At micro scales, higher numbers of rotors were associated with higher downward information flow." (Ashikaga_James_2017.pdf, `micro_scale_rotors_higher_downward_flow`)
+- **claim_0** (claim), `supported`: In the Ashikaga modified FitzHugh-Nagumo cardiac model analyzed by renormalization-group coarse-graining, the association between rotor number and downward inter-scale transfer-entropy-based information flow is negative at coarser scales.
+  - states: "As the system description became more macro-scale, higher numbers of rotors were associated with lower downward information flow." (Ashikaga_James_2017.pdf, `macro_scale_rotors_lower_downward_flow`)
+- **claim_1** (claim), `supported`: At the spatial scale considered in Winfree's ventricular preparation, healthy ventricular myocardium can be treated as a continuous excitable medium.
+  - states: "it behaves electrically so much like a continuous uniformly anisotropic excitable medium." (Winfree_1990.pdf, `healthy_myocardium_continuous_excitable_medium`)
+  - weaker: "its idiosyncrasies ... so dominate its gross behavior that the analogy is not informative." (Winfree_1990.pdf, `myocardial_idiosyncrasies_alternative`)
+  - weaker: "whether, at spatial resolution exceeding 1 mm (i.e., ignoring cellular structure), healthy mammalian ventricular myocardium can be usefully thought of as a typical excitable medium in respect to its electrical propagation behavior" (Winfree_1990.pdf, `spatial_resolution_exceeding_1mm`)
+- **claim_1** (claim), `supported`: Phase singularity creation is one supported route to tachycardia or fibrillation dynamics.
+  - weaker: "while possibly providing one mode of onset for fibrillation in special circumstances" (Winfree_1990.pdf, `mechanisms_not_principal_in_healthy_tissue`)
+  - states: "Creation of 2-dimensional or 3-dimensional phase singularities and their surrounding vortices corresponds to triggering the onset of fibrillation" (Winfree_1990.pdf, `phase_singularity_creation_onset_fibrillation`)
+- **claim_1** (claim), `supported`: Phase singularity annihilation is a supported excitable-medium/ventricular-vortex account of defibrillation.
+  - weaker: "defibrillation fails only if at least one area has been left fibrillating." (Winfree_1990.pdf, `defibrillation_fails_if_area_left_fibrillating`)
+  - states: "annihilation ... corresponds to defibrillation." (Winfree_1990.pdf, `phase_singularity_creation_onset_fibrillation`)
+- **claim_2** (claim), `supported`: In simple systems whose micro mechanisms are fixed, effective information can peak at a macro level in space and/or time.
+  - weaker: "EI can actually be maximal at a macro level, depending on the system's architecture." (Hoel_et_al_2013.pdf, `ei_can_be_maximal_at_macro_level`)
+  - states: "Although in the example systems the macro mechanisms are completely specified by their underlying micro mechanisms, EI can nevertheless peak at a macro spatiotemporal scale." (Hoel_et_al_2013.pdf, `ei_peaks_at_macro_scale`)
+  - weaker: "Examples with simulated systems demonstrate that, after coarse graining the micro mechanisms in both space and time, EI can be higher at a macro level than at a micro level." (Hoel_et_al_2013.pdf, `simulated_examples_show_higher_macro_ei`)
+- **claim_3** (claim), `supported`: In a modified FitzHugh-Nagumo model of a cardiac system with spiral waves analyzed at multiple scales by a renormalization group, transfer entropy quantified upward inter-scale information flow.
+  - weaker: "transfer entropy captures direct information transfer alone." (Ashikaga_James_2017.pdf, `te_equals_ite_between_scales`)
+  - weaker: "transfer entropy is synonymous with inter-scale information flow in this system" (Ashikaga_James_2017.pdf, `te_surrogate_downward_causation`)
+  - states: "We found that transfer entropy quantified the upward and downward inter-scale information flow between micro-and macro-scale descriptions of the cardiac system with spiral waves." (Ashikaga_James_2017.pdf, `transfer_entropy_quantified_upward_downward_flow`)
+- **claim_3** (claim), `supported`: In a modified FitzHugh-Nagumo model of a cardiac system with spiral waves analyzed at multiple scales by a renormalization group, transfer entropy quantified downward inter-scale information flow.
+  - weaker: "transfer entropy captures direct information transfer alone." (Ashikaga_James_2017.pdf, `te_equals_ite_between_scales`)
+  - weaker: "it is reasonable to interpret transfer entropy as information flow." (Ashikaga_James_2017.pdf, `te_reasonable_as_information_flow`)
+  - weaker: "transfer entropy is synonymous with inter-scale information flow in this system" (Ashikaga_James_2017.pdf, `te_surrogate_downward_causation`)
+  - states: "We found that transfer entropy quantified the upward and downward inter-scale information flow between micro-and macro-scale descriptions of the cardiac system with spiral waves." (Ashikaga_James_2017.pdf, `transfer_entropy_quantified_upward_downward_flow`)
+- **claim_3** (claim), `supported`: In the spiral-wave preparation, inter-scale information flow decreased with coarsening.
+  - states: "The mean of both upward and downward inter-scale information flow significantly decreased from micro-to macro-scale descriptions of the system" (Ashikaga_James_2017.pdf, `information_flow_decreases_toward_macro_scale`)
+- **claim_3** (claim), `supported`: In the Ashikaga model, inter-scale information flow was reported as significantly correlated with rotor number overall.
+  - states: "inter-scale information flow was significantly correlated with the number of rotors" (Ashikaga_James_2017.pdf, `flow_correlated_with_rotor_number`)
+- **claim_3** (claim), `supported`: In the Ashikaga model, the downward-flow-specific association between inter-scale information flow and rotor number was positive at finer scales.
+  - states: "At micro scales, higher numbers of rotors were associated with higher downward information flow." (Ashikaga_James_2017.pdf, `micro_scale_rotors_higher_downward_flow`)
+- **claim_3** (claim), `supported`: In the Ashikaga model, the downward-flow-specific association between inter-scale information flow and rotor number was negative at coarser scales.
+  - states: "As the system description became more macro-scale, higher numbers of rotors were associated with lower downward information flow." (Ashikaga_James_2017.pdf, `macro_scale_rotors_lower_downward_flow`)
+- **claim_4** (claim), `supported`: For some systems, only macroscale descriptions can fully use a system's causal capacity.
+  - weaker: "macroscales are error-correcting codes, and that many systems have a causal capacity that exceeds their microscale representations." (Hoel_2017.pdf, `causal_capacity_exceeds_microscale`)
+  - states: "For some systems, only macroscale descriptions use the full causal capacity." (Hoel_2017.pdf, `macroscale_descriptions_use_full_causal_capacity`)
+  - weaker: "the macroscale causal model (with its associated I D and E D ) with EI max is the one that most fully uses the causal capacity of the system." (Hoel_2017.pdf, `macroscale_model_maximizes_causal_capacity_use`)
+  - weaker: "a macroscale description of a system (a map) can be more informative than a fully detailed microscale description of the system (the territory)." (Hoel_2017.pdf, `map_more_informative_than_territory`)
+  - states: "for some systems only modeling at a macroscale uses the full causal capacity of the system; it is this way that higher scales can have causal influence above and beyond the microscale." (Hoel_2017.pdf, `only_macroscale_modeling_uses_full_causal_capacity`)
+- **claim_4** (claim), `supported`: For some systems, a macroscale model can be more causally informative than the full microscale description.
+  - weaker: "macroscales are error-correcting codes, and that many systems have a causal capacity that exceeds their microscale representations." (Hoel_2017.pdf, `causal_capacity_exceeds_microscale`)
+  - weaker: "For some systems, only macroscale descriptions use the full causal capacity." (Hoel_2017.pdf, `macroscale_descriptions_use_full_causal_capacity`)
+  - weaker: "the macroscale causal model (with its associated I D and E D ) with EI max is the one that most fully uses the causal capacity of the system." (Hoel_2017.pdf, `macroscale_model_maximizes_causal_capacity_use`)
+  - states: "a macroscale description of a system (a map) can be more informative than a fully detailed microscale description of the system (the territory)." (Hoel_2017.pdf, `map_more_informative_than_territory`)
+  - weaker: "for some systems only modeling at a macroscale uses the full causal capacity of the system; it is this way that higher scales can have causal influence above and beyond the microscale." (Hoel_2017.pdf, `only_macroscale_modeling_uses_full_causal_capacity`)
+- **claim_5** (claim), `supported`: The key Hodgkin-Huxley behaviors that the BVP/FitzHugh-Nagumo model lineage qualitatively reproduces include some impulse-train response features.
+  - weaker: "oscillations or infinite trains of responses" (FitzHugh_1961.pdf, `bvp_model_represents_excitable_oscillatory_systems`)
+  - states: "Impulse trains occur in the BVP and HH models for a range of constant applied currents" (FitzHugh_1961.pdf, `impulse_trains_in_bvp_and_hh`)
+  - weaker: "This approach is, however, not so informative in explaining how trains of im- pulses occur in the HH equations, where interactions between all four variables are essential." (FitzHugh_1961.pdf, `reduced_systems_less_informative_for_impulse_trains`)
+- **claim_5** (claim), `supported`: The key Hodgkin-Huxley behaviors that the BVP/FitzHugh-Nagumo model lineage qualitatively reproduces include some current-step response features.
+  - states: "effects of various steps and pulses of current; they corre- spond to Figs. 3 to 5 for the BVP model" (FitzHugh_1961.pdf, `hh_current_steps_pulses_correspond_bvp`)
+  - weaker: "Impulse trains occur in the BVP and HH models for a range of constant applied currents which make the singular point representing the resting state unstable" (FitzHugh_1961.pdf, `impulse_trains_in_bvp_and_hh`)
+- **claim_5** (claim), `supported`: The qualitative reproduction of key Hodgkin-Huxley behaviors by the BVP/FitzHugh-Nagumo model lineage does not imply a full derivation.
+  - states: "one cannot say that the (u, w) plane is simply a ... deformation of the (x, y) phase plane of the BVP model, and therefore that from the HH model can be derived a member of the class of two-dimensional excitable systems of which the BVP model is a representative." (FitzHugh_1961.pdf, `cannot_derive_bvp_class_from_hh`)
+  - weaker: "This approach is, however, not so informative in explaining how trains of im- pulses occur in the HH equations, where interactions between all four variables are essential." (FitzHugh_1961.pdf, `reduced_systems_less_informative_for_impulse_trains`)
+- **claim_6** (claim), `supported`: The scale-dependent rotor-information-flow pattern in the Ashikaga model is a speculative model-based context for mixed clinical rotor-targeting findings.
+  - weaker: "It is possible that our findings may not directly be extrapolated to a more realistic cardiac system with tissue heterogeneity and anisotropy." (Ashikaga_James_2017.pdf, `limited_extrapolation_to_realistic_cardiac_systems`)
+  - weaker: "this finding is consistent with the negative outcomes of recent clinical studies targeting rotors to eliminate AF" (Ashikaga_James_2017.pdf, `may_explain_conflicting_clinical_evidence`)
+  - states: "This finding ... may account for the conflicting evidence from clinical studies targeting rotors to eliminate AF." (Ashikaga_James_2017.pdf, `may_explain_conflicting_clinical_evidence`)
+  - states: "This finding ... may account for the conflicting evidence from clinical studies targeting rotors to eliminate AF." (Ashikaga_James_2017.pdf, `may_explain_conflicting_clinical_evidence`)
+- **rel_3** (mechanism step), `supported`: rotors was associated with downward inter-scale information flow
+  - weaker: "higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `higher_rotor_numbers_not_necessarily_higher_downward_flow`)
+  - states: "As the system description became more macro-scale, higher numbers of rotors were associated with lower downward information flow." (Ashikaga_James_2017.pdf, `macro_scale_rotors_lower_downward_flow`)
+  - states: "rotors are significantly associated with lower values of both upward and downward information flow." (Ashikaga_James_2017.pdf, `rotors_lower_information_flow_scale_4_5`)
+  - states: "Downward information flow from macro-to micro-scale descriptions of the cardiac system is significantly correlated with the number of rotors, but higher numbers of rotors are not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+  - weaker: "higher numbers of rotors were not necessarily associated with higher downward information flow." (Ashikaga_James_2017.pdf, `rotors_not_necessarily_higher_downward_flow`)
+- **rel_3** (mechanism step), `supported`: downward inter-scale information flow was used as causal power to maintain spiral waves
+  - states: "This downward causation is quantifiable as inter-scale information flow that can be used as a surrogate for the mechanism that maintains spiral waves." (Ashikaga_James_2017.pdf, `downward_causation_quantifiable_as_inter_scale_information_flow`)
+- **rel_4** (relationship), `supported`: healthy ventricular myocardium behaves electrically like continuous excitable medium
+  - states: "A remarkable feature of healthy ventricular myocardium, exposed by electrical stimulation and high-resolution mapping, is that, despite its gross nonuniformities and structural discontinuities on the submillimeter scale, it behaves electrically so much like a continuous uniformly anisotropic excitable medium." (Winfree_1990.pdf, `healthy_myocardium_continuous_excitable_medium`)
+  - weaker: "According to this analogy of myocardium to generic excitable media ... a large enough piece of continuous uniformly anisotropic medium" (Winfree_1990.pdf, `myocardium_as_continuous_uniformly_anisotropic_excitable_medium`)
+  - weaker: "myocardium behaves in many respects like generic excitable media" (Winfree_1990.pdf, `myocardium_like_excitable_media`)
+- **rel_5** (mechanism step), `supported`: spiral waves are organized around rotors
+  - states: "We defined the rotor of the spiral wave as a phase singularity" (Ashikaga_James_2017.pdf, `rotor_as_phase_singularity`)
+  - states: "spiral-shaped (2-dimensional) or scroll-shaped (3-dimensional) fronts radiating away from an all-or-none rotating vortex" (Winfree_1990.pdf, `spiral_scroll_fronts_radiate_from_rotating_vortex`)
+- **rel_6** (relationship), `supported`: phase singularity corresponds to the onset of fibrillation onset
+  - states: "Creation of 2-dimensional or 3-dimensional phase singularities and their surrounding vortices corresponds to triggering the onset of fibrillation" (Winfree_1990.pdf, `phase_singularity_creation_onset_fibrillation`)
+- **rel_7** (relationship), `supported`: phase singularity corresponds to defibrillation
+  - states: "Creation of 2-dimensional or 3-dimensional phase singularities and their surrounding vortices corresponds to triggering the onset of fibrillation, and annihilation (without a t the same time recreating others) corresponds to defibrillation." (Winfree_1990.pdf, `phase_singularity_annihilation_defibrillation`)
+- **rel_7** (mechanism step), `supported`: rotors when annihilated yields defibrillation
+  - states: "Creation of 2-dimensional or 3-dimensional phase singularities and their surrounding vortices corresponds to triggering the onset of fibrillation, and annihilation (without a t the same time recreating others) corresponds to defibrillation." (Winfree_1990.pdf, `phase_singularity_annihilation_defibrillation`)
+- **rel_9** (relationship), `supported`: reentrant tachycardias degenerate into ventricular fibrillation
+  - weaker: "reentrant tachycardia may deteriorate to fibrillation" (Winfree_1990.pdf, `greater_phase_singularity_profusion_speeds_fibrillation`)
+  - states: "common reentrant tachycardias that degenerate into ventricular fibrillation" (Winfree_1990.pdf, `reentrant_tachycardias_degenerate_into_vf`)
+  - weaker: "This is only tachycardia, not yet fibrillation, but ventricular tachycardia is lethal in itself and fibrillation usually follows promptly anyway." (Winfree_1990.pdf, `ventricular_tachycardia_precedes_fibrillation`)
+  - weaker: "In normal intact myocardium, ventricular fibrillation commonly ensues promptly after such a situation arises." (Winfree_1990.pdf, `vf_ensues_after_vortex_situation`)
+- **rel_9** (mechanism step), `supported`: reentrant tachycardias may involve rotors
+  - weaker: "Such vortices may underlie common reentrant tachycardias" (Winfree_1990.pdf, `reentrant_tachycardias_degenerate_into_vf`)
+  - states: "reentrant tachycardias may consist of vortex filaments" (Winfree_1990.pdf, `reentrant_tachycardias_may_consist_of_vortex_filaments`)
+- **rel_9** (mechanism step), `supported`: rotors can precede ventricular fibrillation
+  - states: "Such vortices may underlie common reentrant tachycardias that degenerate into ventricular fibrillation" (Winfree_1990.pdf, `reentrant_tachycardias_degenerate_into_vf`)
+  - weaker: "This is only tachycardia, not yet fibrillation, but ventricular tachycardia is lethal in itself and fibrillation usually follows promptly anyway." (Winfree_1990.pdf, `ventricular_tachycardia_precedes_fibrillation`)
+  - weaker: "In normal intact myocardium, ventricular fibrillation commonly ensues promptly after such a situation arises." (Winfree_1990.pdf, `vf_ensues_after_vortex_situation`)
+- **rel_10** (relationship), `supported`: macro level can maximize effective information
+  - states: "coarse graining, both in space and in time, can yield a higher value of EI." (Hoel_et_al_2013.pdf, `coarse_graining_yields_higher_ei`)
+  - states: "EI can actually be maximal at a macro level, depending on the system's architecture." (Hoel_et_al_2013.pdf, `ei_can_be_maximal_at_macro_level`)
+  - states: "EI can nevertheless peak at a macro spatiotemporal scale." (Hoel_et_al_2013.pdf, `ei_peaks_at_macro_scale`)
+  - weaker: "greater effectiveness stems from macro mechanisms constructed from their constituting micro mechanisms in such a way that, at the macro level, determinism is increased and/or degeneracy is decreased." (Hoel_et_al_2013.pdf, `macro_effectiveness_from_determinism_or_less_degeneracy`)
+  - states: "allowing the supervening macro EI to exceed the micro EI." (Hoel_et_al_2013.pdf, `macro_ei_can_exceed_micro_ei`)
+  - weaker: "EI (S M ) = 3 bits, and the macro emerges over the micro (CE = 0.57 bits)." (Hoel_et_al_2013.pdf, `macro_ei_exceeds_micro`)
+  - weaker: "by eliminating degeneracy ΔI Eff = 1.79 bits > -ΔI Size = 1.22 bits." (Hoel_et_al_2013.pdf, `macro_eliminates_degeneracy`)
+  - states: "This happens when coarse-grained macro mechanisms are more effective (more deterministic and/or less degenerate) than the underlying micro mechanisms, to an extent that overcomes the smaller state space." (Hoel_et_al_2013.pdf, `macro_mechanisms_more_effective`)
+  - states: "after coarse graining the micro mechanisms in both space and time, EI can be higher at a macro level than at a micro level." (Hoel_et_al_2013.pdf, `simulated_examples_show_higher_macro_ei`)
+- **rel_10** (mechanism step), `supported`: macro level contains macro mechanisms
+  - states: "the macro mechanisms are completely specified by their underlying micro mechanisms ... macro spatiotemporal scale." (Hoel_et_al_2013.pdf, `ei_peaks_at_macro_scale`)
+  - states: "macro mechanisms constructed from their constituting micro mechanisms ... at the macro level" (Hoel_et_al_2013.pdf, `macro_effectiveness_from_determinism_or_less_degeneracy`)
+  - weaker: "coarse-grained macro mechanisms are more effective ... than the underlying micro mechanisms" (Hoel_et_al_2013.pdf, `macro_mechanisms_more_effective`)
+- **rel_10** (mechanism step), `supported`: macro mechanisms increase effective information
+  - weaker: "the macro mechanisms are completely specified by their underlying micro mechanisms, EI can nevertheless peak at a macro spatiotemporal scale." (Hoel_et_al_2013.pdf, `ei_peaks_at_macro_scale`)
+  - weaker: "greater effectiveness stems from macro mechanisms constructed from their constituting micro mechanisms in such a way that, at the macro level, determinism is increased and/or degeneracy is decreased." (Hoel_et_al_2013.pdf, `macro_effectiveness_from_determinism_or_less_degeneracy`)
+  - weaker: "by eliminating degeneracy ΔI Eff = 1.79 bits > -ΔI Size = 1.22 bits." (Hoel_et_al_2013.pdf, `macro_eliminates_degeneracy`)
+  - states: "This happens when coarse-grained macro mechanisms are more effective (more deterministic and/or less degenerate) than the underlying micro mechanisms, to an extent that overcomes the smaller state space." (Hoel_et_al_2013.pdf, `macro_mechanisms_more_effective`)
+  - weaker: "after coarse graining the micro mechanisms in both space and time, EI can be higher at a macro level than at a micro level." (Hoel_et_al_2013.pdf, `simulated_examples_show_higher_macro_ei`)
+- **rel_11** (relationship), `supported`: effective information indicates causal emergence
+  - states: "leading to genuine causal emergence-the gain in EI when moving from a micro to a macro level of analysis." (Hoel_et_al_2013.pdf, `causal_emergence_gain_in_ei`)
+  - weaker: "Thus, CE(S) = 0.40 bits, demonstrating that in this case the macro S M beats the micro S m and constitutes the optimal causal model of system S." (Hoel_et_al_2013.pdf, `causal_emergence_macro_beats_micro`)
+  - states: "Genuine causal emergence can then be said to occur whenever there is a gain in EI (CE > 0) at the optimal macro level." (Hoel_et_al_2013.pdf, `causal_emergence_when_ei_gain_at_optimal_macro_level`)
+  - weaker: "EI can peak at a macro level in space and/or time." (Hoel_et_al_2013.pdf, `ei_peaks_at_macro_level`)
+  - weaker: "For the macro level, EI(S M ) = 1.55 bits, higher than EI(S m ) = 1.15 bits." (Hoel_et_al_2013.pdf, `macro_level_effective_information`)
+  - states: "Thus, if EI(S) is maximal for a macro-level S M rather than the micro-level S m , then CE > 0 and causal emergence occurs." (Hoel_et_al_2013.pdf, `macro_level_maximal_ei_implies_causal_emergence`)
+- **rel_11** (mechanism step), `supported`: effective information at a macro level yields macro level
+  - weaker: "the gain in EI when moving from a micro to a macro level of analysis." (Hoel_et_al_2013.pdf, `causal_emergence_gain_in_ei`)
+  - weaker: "the macro S M beats the micro S m and constitutes the optimal causal model of system S." (Hoel_et_al_2013.pdf, `causal_emergence_macro_beats_micro`)
+  - weaker: "there is a gain in EI (CE > 0) at the optimal macro level." (Hoel_et_al_2013.pdf, `causal_emergence_when_ei_gain_at_optimal_macro_level`)
+  - states: "EI can peak at a macro level in space and/or time." (Hoel_et_al_2013.pdf, `ei_peaks_at_macro_level`)
+  - weaker: "For the macro level, EI(S M ) = 1.55 bits, higher than EI(S m ) = 1.15 bits." (Hoel_et_al_2013.pdf, `macro_level_effective_information`)
+  - states: "if EI(S) is maximal for a macro-level S M rather than the micro-level S m , then CE > 0 and causal emergence occurs." (Hoel_et_al_2013.pdf, `macro_level_maximal_ei_implies_causal_emergence`)
+- **rel_11** (mechanism step), `supported`: macro level exhibits causal emergence
+  - states: "it can supersede it causally, leading to genuine causal emergence" (Hoel_et_al_2013.pdf, `causal_emergence_gain_in_ei`)
+  - weaker: "CE(S) = 0.40 bits, demonstrating that in this case the macro S M beats the micro S m and constitutes the optimal causal model of system S." (Hoel_et_al_2013.pdf, `causal_emergence_macro_beats_micro`)
+  - states: "Genuine causal emergence can then be said to occur whenever there is a gain in EI (CE > 0) at the optimal macro level." (Hoel_et_al_2013.pdf, `causal_emergence_when_ei_gain_at_optimal_macro_level`)
+  - weaker: "EI can peak at a macro level in space and/or time." (Hoel_et_al_2013.pdf, `ei_peaks_at_macro_level`)
+  - weaker: "For the macro level, EI(S M ) = 1.55 bits, higher than EI(S m ) = 1.15 bits." (Hoel_et_al_2013.pdf, `macro_level_effective_information`)
+  - states: "then CE > 0 and causal emergence occurs." (Hoel_et_al_2013.pdf, `macro_level_maximal_ei_implies_causal_emergence`)
+- **rel_12** (relationship), `supported`: macro mechanisms are more deterministic and/or less degenerate than micro mechanisms description
+  - weaker: "an increase in determinism that far outweighs a slight increase in degeneracy and the decrease in size" (Hoel_et_al_2013.pdf, `causal_emergence_due_to_determinism`)
+  - states: "greater effectiveness stems from macro mechanisms constructed from their constituting micro mechanisms in such a way that, at the macro level, determinism is increased and/or degeneracy is decreased" (Hoel_et_al_2013.pdf, `macro_effectiveness_from_determinism_or_less_degeneracy`)
+  - weaker: "Both macro and micro are deterministic, but by eliminating degeneracy ΔI Eff = 1.79 bits > -ΔI Size = 1.22 bits." (Hoel_et_al_2013.pdf, `macro_eliminates_degeneracy`)
+  - states: "coarse-grained macro mechanisms are more effective (more deterministic and/or less degenerate) than the underlying micro mechanisms, to an extent that overcomes the smaller state space." (Hoel_et_al_2013.pdf, `macro_mechanisms_more_effective`)
+- **rel_12** (mechanism step), `supported`: macro mechanisms occur at macro level
+  - states: "macro mechanisms constructed from their constituting micro mechanisms in such a way that, at the macro level, determinism is increased and/or degeneracy is decreased" (Hoel_et_al_2013.pdf, `macro_effectiveness_from_determinism_or_less_degeneracy`)
+  - weaker: "coarse-grained macro mechanisms are more effective (more deterministic and/or less degenerate) than the underlying micro mechanisms" (Hoel_et_al_2013.pdf, `macro_mechanisms_more_effective`)
+- **rel_12** (mechanism step), `supported`: macro level outperforms micro mechanisms description
+  - weaker: "spatiotemporal causal emergence [CE(S) = 2.92 bits] is due to an increase in determinism that far outweighs a slight increase in degeneracy and the decrease in size." (Hoel_et_al_2013.pdf, `causal_emergence_due_to_determinism`)
+  - weaker: "greater effectiveness stems from macro mechanisms constructed from their constituting micro mechanisms in such a way that, at the macro level, determinism is increased and/or degeneracy is decreased." (Hoel_et_al_2013.pdf, `macro_effectiveness_from_determinism_or_less_degeneracy`)
+  - weaker: "Both macro and micro are deterministic, but by eliminating degeneracy ΔI Eff = 1.79 bits > -ΔI Size = 1.22 bits." (Hoel_et_al_2013.pdf, `macro_eliminates_degeneracy`)
+  - states: "coarse-grained macro mechanisms are more effective (more deterministic and/or less degenerate) than the underlying micro mechanisms, to an extent that overcomes the smaller state space." (Hoel_et_al_2013.pdf, `macro_mechanisms_more_effective`)
+- **rel_13** (relationship), `supported`: macroscale descriptions can fully use causal capacity
+  - weaker: "macroscales are error-correcting codes, and that many systems have a causal capacity that exceeds their microscale representations." (Hoel_2017.pdf, `causal_capacity_exceeds_microscale`)
+  - weaker: "This can lead to a greater usage of the system's innate causal capacity than its microscale representation." (Hoel_2017.pdf, `higher_scale_models_greater_usage_causal_capacity`)
+  - states: "For some systems, only macroscale descriptions use the full causal capacity." (Hoel_2017.pdf, `macroscale_descriptions_use_full_causal_capacity`)
+  - weaker: "the macroscale causal model (with its associated I D and E D ) with EI max is the one that most fully uses the causal capacity of the system." (Hoel_2017.pdf, `macroscale_model_maximizes_causal_capacity_use`)
+  - weaker: "That is, a macroscale description of a system (a map) can be more informative than a fully detailed microscale description of the system (the territory)." (Hoel_2017.pdf, `map_more_informative_than_territory`)
+  - states: "for some systems only modeling at a macroscale uses the full causal capacity of the system" (Hoel_2017.pdf, `only_macroscale_modeling_uses_full_causal_capacity`)
+- **rel_13** (mechanism step), `supported`: macroscale descriptions can exceed full microscale description
+  - weaker: "many systems have a causal capacity that exceeds their microscale representations." (Hoel_2017.pdf, `causal_capacity_exceeds_microscale`)
+  - states: "This can lead to a greater usage of the system's innate causal capacity than its microscale representation." (Hoel_2017.pdf, `higher_scale_models_greater_usage_causal_capacity`)
+  - states: "For some systems, only macroscale descriptions use the full causal capacity." (Hoel_2017.pdf, `macroscale_descriptions_use_full_causal_capacity`)
+  - weaker: "the macroscale causal model (with its associated I D and E D ) with EI max is the one that most fully uses the causal capacity of the system." (Hoel_2017.pdf, `macroscale_model_maximizes_causal_capacity_use`)
+  - states: "That is, a macroscale description of a system (a map) can be more informative than a fully detailed microscale description of the system (the territory)." (Hoel_2017.pdf, `map_more_informative_than_territory`)
+  - states: "for some systems only modeling at a macroscale uses the full causal capacity of the system; it is this way that higher scales can have causal influence above and beyond the microscale." (Hoel_2017.pdf, `only_macroscale_modeling_uses_full_causal_capacity`)
+- **rel_13** (mechanism step), `supported`: full microscale description underuses causal capacity
+  - states: "many systems have a causal capacity that exceeds their microscale representations." (Hoel_2017.pdf, `causal_capacity_exceeds_microscale`)
+  - states: "This can lead to a greater usage of the system's innate causal capacity than its microscale representation." (Hoel_2017.pdf, `higher_scale_models_greater_usage_causal_capacity`)
+  - states: "For some systems, only macroscale descriptions use the full causal capacity." (Hoel_2017.pdf, `macroscale_descriptions_use_full_causal_capacity`)
+  - weaker: "That is, a macroscale description of a system (a map) can be more informative than a fully detailed microscale description of the system (the territory)." (Hoel_2017.pdf, `map_more_informative_than_territory`)
+  - states: "for some systems only modeling at a macroscale uses the full causal capacity of the system; it is this way that higher scales can have causal influence above and beyond the microscale." (Hoel_2017.pdf, `only_macroscale_modeling_uses_full_causal_capacity`)
+- **rel_14** (relationship), `supported`: macroscale descriptions can be more causally informative than full microscale description
+  - weaker: "In comparison, the theory of causal emergence can rigorously prove that macroscales are error-correcting codes, and that many systems have a causal capacity that exceeds their microscale representations." (Hoel_2017.pdf, `causal_capacity_exceeds_microscale`)
+  - weaker: "Therefore we can directly state how the macro beats the micro: while H(I D ) is necessarily decreasing at the macroscale, the conditional entropy H(I D |E D ) may be decreasing to a greater degree, making the total mutual information higher." (Hoel_2017.pdf, `macro_can_exceed_micro_mutual_information`)
+  - weaker: "For some systems, only macroscale descriptions use the full causal capacity." (Hoel_2017.pdf, `macroscale_descriptions_use_full_causal_capacity`)
+  - states: "That is, a macroscale description of a system (a map) can be more informative than a fully detailed microscale description of the system (the territory)." (Hoel_2017.pdf, `map_more_informative_than_territory`)
+  - states: "Thus, CE(S) = 0.40 bits, demonstrating that in this case the macro S M beats the micro S m and constitutes the optimal causal model of system S." (Hoel_et_al_2013.pdf, `causal_emergence_macro_beats_micro`)
+  - weaker: "For the macro level, EI(S M ) = 1.55 bits, higher than EI(S m ) = 1.15 bits." (Hoel_et_al_2013.pdf, `macro_level_effective_information`)
+- **rel_14** (mechanism step), `supported`: effective information exceeds that of full microscale description
+  - weaker: "Therefore we can directly state how the macro beats the micro: while H(I D ) is necessarily decreasing at the macroscale, the conditional entropy H(I D |E D ) may be decreasing to a greater degree, making the total mutual information higher." (Hoel_2017.pdf, `macro_can_exceed_micro_mutual_information`)
+  - weaker: "Thus, CE(S) = 0.40 bits, demonstrating that in this case the macro S M beats the micro S m and constitutes the optimal causal model of system S." (Hoel_et_al_2013.pdf, `causal_emergence_macro_beats_micro`)
+  - states: "For the macro level, EI(S M ) = 1.55 bits, higher than EI(S m ) = 1.15 bits." (Hoel_et_al_2013.pdf, `macro_level_effective_information`)
+- **rel_17** (relationship), `supported`: downward inter-scale information flow was used as downward causation surrogate
+  - states: "First, we evaluated the downward causation from macro-to micro-scale behaviors of a cardiac system as inter-scale information flow that can be used as a surrogate for the mechanism that maintains spiral waves." (Ashikaga_James_2017.pdf, `downward_causation_as_inter_scale_information_flow`)
+  - weaker: "This downward causation is quantifiable as inter-scale information flow that can be used as a surrogate for the mechanism that maintains spiral waves." (Ashikaga_James_2017.pdf, `downward_causation_quantifiable_as_inter_scale_information_flow`)
+  - weaker: "Therefore, transfer entropy is synonymous with inter-scale information flow in this system and can be used as a surrogate for the downward causation observed clinically." (Ashikaga_James_2017.pdf, `te_surrogate_downward_causation`)
+- **rel_18** (relationship), `supported`: multiple scales show downward inter-scale information flow
+  - states: "The mean of both upward and downward inter-scale information flow significantly decreased from micro-to macro-scale descriptions of the system" (Ashikaga_James_2017.pdf, `information_flow_decreases_toward_macro_scale`)
+  - weaker: "inter-scale information flow significantly decreased as the description of the system became more macro-scale" (Ashikaga_James_2017.pdf, `inter_scale_flow_decreases_macro_scale`)
+  - weaker: "inter-scale information flow significantly decreased as the description of the system became more macro-scale" (Ashikaga_James_2017.pdf, `inter_scale_flow_decreases_macro_scale`)
+- **rel_20** (relationship), `supported`: number of rotors is associated with higher downward inter-scale information flow
+  - states: "This indicates that higher numbers of rotors are significantly associated with higher values of both upward and downward information flow, but the scatter is large." (Ashikaga_James_2017.pdf, `higher_rotors_associated_with_higher_information_flow`)
+  - states: "At micro scales, higher numbers of rotors were associated with higher downward information flow." (Ashikaga_James_2017.pdf, `micro_scale_rotors_higher_downward_flow`)
+  - weaker: "For example, between scales 1 and 2, the correlation coefficient of the mean upward and downward information flow was 0.2690 and 0.2464, respectively." (Ashikaga_James_2017.pdf, `scale_1_2_correlation_coefficients`)
+- **rel_21** (relationship), `supported`: number of rotors is associated with lower downward inter-scale information flow
+  - states: "decreased further, and became negative between scales 4 and 5." (Ashikaga_James_2017.pdf, `correlation_decreases_at_macro_scales`)
+  - states: "As the system description became more macro-scale, higher numbers of rotors were associated with lower downward information flow." (Ashikaga_James_2017.pdf, `macro_scale_rotors_lower_downward_flow`)
+  - states: "rotors are significantly associated with lower values of both upward and downward information flow." (Ashikaga_James_2017.pdf, `rotors_lower_information_flow_scale_4_5`)
+  - states: "Downward r 0.2464 0.1499 0.090 -0.1448 p <0.001 <0.001 0.0068 <0.001" (Ashikaga_James_2017.pdf, `scale_4_vs_5_upward_correlation`)
+- **rel_22** (relationship), `supported`: BVP model qualitatively reproduces excitable and oscillatory behavior
+  - weaker: "it is meant rather to exhibit as clearly as possible those basic dynamic interrelationships between the variables of state which are responsible for the properties of threshold, refractori- ness, and finite and infinite trains of impulses." (FitzHugh_1961.pdf, `bvp_exhibits_basic_dynamic_interrelationships`)
+  - weaker: "it is meant rather to exhibit as clearly as possible those basic dynamic interrelationships between the variables of state which are responsible for the properties of threshold, refractori- ness, and finite and infinite trains of impulses." (FitzHugh_1961.pdf, `bvp_exhibits_basic_dynamic_interrelationships`)
+  - weaker: "with either a stable singular point or a limit cycle. The resulting "BVP model" has two variables of state, representing excitability and refractoriness" (FitzHugh_1961.pdf, `bvp_model_generalization`)
+  - states: "the BVP model can be taken as a representative of a still wider class of non-linear excitable-oscillatory systems which show threshold and refractory properties as well as oscillations or infinite trains of responses." (FitzHugh_1961.pdf, `bvp_model_represents_excitable_oscillatory_systems`)
+  - states: "This BVP model serves as a simple representative of a class of excitable-oscillatory systems including the Hodgkin-Huxley (HH) model of the squid giant axon." (FitzHugh_1961.pdf, `bvp_represents_excitable_oscillatory_systems`)
+- **rel_23** (mechanism step), `supported`: excitable and oscillatory behavior characterizes Hodgkin-Huxley model
+  - weaker: "Figs. 8 to 10 show the effects of various steps and pulses of current; they corre- spond to Figs. 3 to 5 for the BVP model." (FitzHugh_1961.pdf, `hh_current_steps_pulses_correspond_bvp`)
+  - states: "A similar physiological state diagram can also be derived mathematically from the HH model and relates the latter to the same class of excitable-oscillatory systems." (FitzHugh_1961.pdf, `hh_model_has_similar_state_diagram`)
+  - weaker: "Impulse trains occur in the BVP and HH models for a range of constant applied currents which make the singular point representing the resting state unstable." (FitzHugh_1961.pdf, `impulse_trains_in_bvp_and_hh`)
+- **rel_24** (relationship), `supported`: transfer entropy quantified downward inter-scale information flow
+  - states: "transfer entropy is an appropriate metric to quantify downward inter-scale information flow from macro-to micro-scale descriptions of the system." (Ashikaga_James_2017.pdf, `te_appropriate_for_downward_flow`)
+  - states: "transfer entropy captures the net information that flows from macro-to micro-scale behaviors of a cardiac system" (Ashikaga_James_2017.pdf, `te_captures_macro_to_micro_information`)
+  - weaker: "transfer entropy captures direct information transfer alone." (Ashikaga_James_2017.pdf, `te_equals_ite_between_scales`)
+  - weaker: "it is reasonable to interpret transfer entropy as information flow." (Ashikaga_James_2017.pdf, `te_reasonable_as_information_flow`)
+  - states: "We found that transfer entropy quantified the upward and downward inter-scale information flow between micro-and macro-scale descriptions of the cardiac system with spiral waves." (Ashikaga_James_2017.pdf, `transfer_entropy_quantified_upward_downward_flow`)
+- **rel_25** (relationship), `supported`: modified FitzHugh-Nagumo model was used in cardiac system
+  - weaker: "This model reproduces important properties of cardiac systems" (Ashikaga_James_2017.pdf, `model_reproduces_cardiac_properties`)
+  - states: "We used a modified Fitzhugh-Nagumo model to represent cardiac action potential" (Ashikaga_James_2017.pdf, `modified_fitzhugh_nagumo_model_used`)
+  - weaker: "We used a modified Fitzhugh-Nagumo model, which is a relatively simple model of excitable media, with a homogeneous and isotropic lattice." (Ashikaga_James_2017.pdf, `modified_fitzhugh_nagumo_model_used`)
+  - weaker: "We used a numerical model of a cardiac system" (Ashikaga_James_2017.pdf, `numerical_model_with_renormalization_group`)
+- **rel_26** (mechanism step), `supported`: BVP model qualitatively reproduces excitable and oscillatory behavior
+  - weaker: ""break reexcitation" in heart muscle ... seems to have a reasonable explanation in terms of BVP physiological state diagrams." (FitzHugh_1961.pdf, `break_reexcitation_explained_by_bvp_state_diagrams`)
+  - states: "it is meant rather to exhibit as clearly as possible those basic dynamic interrelationships between the variables of state which are responsible for the properties of threshold, refractori- ness, and finite and infinite trains of impulses." (FitzHugh_1961.pdf, `bvp_exhibits_basic_dynamic_interrelationships`)
+  - states: "it is meant rather to exhibit as clearly as possible those basic dynamic interrelationships between the variables of state which are responsible for the properties of threshold, refractori- ness, and finite and infinite trains of impulses." (FitzHugh_1961.pdf, `bvp_exhibits_basic_dynamic_interrelationships`)
+  - states: "either a stable singular point or a limit cycle. The resulting "BVP model" has two variables of state, representing excitability and refractoriness" (FitzHugh_1961.pdf, `bvp_model_generalization`)
+  - states: "the BVP model can be taken as a representative of a still wider class of non-linear excitable-oscillatory systems which show threshold and refractory properties as well as oscillations or infinite trains of responses." (FitzHugh_1961.pdf, `bvp_model_represents_excitable_oscillatory_systems`)
+  - states: "This BVP model serves as a simple representative of a class of excitable-oscillatory systems including the Hodgkin-Huxley (HH) model of the squid giant axon." (FitzHugh_1961.pdf, `bvp_represents_excitable_oscillatory_systems`)
+  - weaker: "This phenomenon would therefore be expected to result from any new theoretical model of heart muscle which belonged to the class of models being discussed." (FitzHugh_1961.pdf, `new_heart_muscle_models_expected_break_reexcitation`)
+
+### Openly untested (outside the ratio): 1
+
+- **rel_2** (relationship), `partly`: cardiac system exhibits specific macroscopic scale of peak causation
+  - weaker: "the downward causation from macro-to micro-scale behaviors of a cardiac system as inter-scale information flow" (Ashikaga_James_2017.pdf, `downward_causation_as_inter_scale_information_flow`)
+  - weaker: "transfer entropy quantified the upward and downward inter-scale information flow between micro-and macro-scale descriptions of the cardiac system with spiral waves." (Ashikaga_James_2017.pdf, `transfer_entropy_quantified_upward_downward_flow`)
+  - weaker: "one can ask at which level of {S} causation reaches a maximum." (Hoel_et_al_2013.pdf, `causation_reaches_maximum_across_coarse_grains`)
+  - weaker: "causal interactions can peak at a macro rather than at a micro spatiotemporal scale." (Hoel_et_al_2013.pdf, `ei_can_peak_at_macro_scale`)
+  - weaker: "assessing at which spatiotemporal grain size the causal interactions within a system reach a maximum." (Hoel_et_al_2013.pdf, `paper_assesses_peak_causal_grain_size`)
+
+### Contradictions inside the hypothesis: 1
+
+- rel_2 and claim_3: In the modeled spiral-wave preparation, the reported inter-scale transfer-entropy flow decreased with coarsening and was only an operational surrogate for causation, so it cannot simultaneously show a distinct macroscopic scale where causation peaks.
+
+### New relationships, by support
+
+- supported: none
+- partly: rel_26 (modified FitzHugh-Nagumo model captures excitable and oscillatory behavior); rel_2 (cardiac system exhibits specific macroscopic scale of peak causation)
+- unsupported: none
+- unjudged: none
+- openly_untested: rel_2 (cardiac system exhibits specific macroscopic scale of peak causation)
