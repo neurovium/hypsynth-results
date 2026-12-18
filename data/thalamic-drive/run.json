@@ -8,7 +8,7 @@
   "ended_at": "2026-12-15T18:02:38.334740+00:00",
   "rounds": 4,
   "convergence": "Still developing after round 4: 2 substantive changes.",
-  "total_cost_usd": 6.912972499999999,
+  "total_cost_usd": null,
   "papers": [
     {
       "code": "P1",
